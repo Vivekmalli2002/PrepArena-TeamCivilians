@@ -23,11 +23,13 @@ describe("civil chapter list", () => {
       expect(chs!.has(t.name) || chs!.has(plain) || plain === "Miscellaneous", `${t.subject}: ${t.name}`).toBe(true);
     }
   });
-  it("lists chapters in the order of the document", () => {
+  it("lists chapters in the order of the document inside each chapter group", () => {
     for (const s of chapters) {
       const topics = bank.topics.filter((t) => bank.subjects.find((x) => x.id === t.subject)?.name === s.name && t.unit != null);
-      const units = topics.map((t) => t.unit!);
-      expect(units).toEqual([...units].sort((a, b) => a - b));
+      // topics are grouped into book-style units (see data/chapter-groups.json); inside a group the book order is kept
+      const groups = new Map<string, number[]>();
+      for (const t of topics) groups.set(t.chapter ?? "", [...(groups.get(t.chapter ?? "") ?? []), t.unit!]);
+      for (const units of groups.values()) expect(units).toEqual([...units].sort((a, b) => a - b));
     }
   });
 });

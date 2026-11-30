@@ -37,7 +37,14 @@ export function CustomBuilder({
   const [weighted, setWeighted] = useState(false);
   const [how, setHow] = useState<"pooled" | "equal" | "ratio" | "exact">("pooled");
   const [values, setValues] = useState<Record<string, number>>({});
-  const hasWeights = useMemo(() => bank.topics.some((t) => chapterWeight(t.name) != null), [bank]);
+  // A chapter's past-paper weight is the total of its topics' weights.
+  const weightOf = (name: string) => {
+    const t = bank.topics.find((x) => x.name === name);
+    const parts = t?.chapter && t.subtopics.length > 1 ? t.subtopics.map((x) => chapterWeight(x.name)) : [chapterWeight(name)];
+    const known = parts.filter((w): w is number => w != null);
+    return known.length ? known.reduce((a, b) => a + b, 0) : undefined;
+  };
+  const hasWeights = useMemo(() => bank.topics.some((t) => weightOf(t.name) != null), [bank]); // eslint-disable-line react-hooks/exhaustive-deps -- weightOf only reads `bank`
 
   const available = useMemo(() => {
     const keep = poolFilter(pool, qstats, bookmarks);
@@ -225,7 +232,7 @@ export function CustomBuilder({
         className="w-full"
         disabled={!n}
         onClick={() =>
-          onStart(customTest(bank, { topics, count: n, minutes: timed ? n : 0, mode, schemeId, pool, weight: weighted && how === "pooled" ? chapterWeight : undefined, split: how === "pooled" ? undefined : { how, values: Object.fromEntries(chosen.map((t) => [t.name, valueOf(t.name)])) } }, qstats, bookmarks))
+          onStart(customTest(bank, { topics, count: n, minutes: timed ? n : 0, mode, schemeId, pool, weight: weighted && how === "pooled" ? weightOf : undefined, split: how === "pooled" ? undefined : { how, values: Object.fromEntries(chosen.map((t) => [t.name, valueOf(t.name)])) } }, qstats, bookmarks))
         }
       >
         <Sparkles size={18} /> {n ? `Build test · ${n} questions` : "No questions match"}

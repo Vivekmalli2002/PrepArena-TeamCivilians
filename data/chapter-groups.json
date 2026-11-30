@@ -272,5 +272,351 @@
  "numericals": {
   "split": " · ",
   "prefix": "Numericals: "
- }
+ },
+ "civil-fm": [
+  {
+   "chapter": "Fluid properties, pressure & buoyancy",
+   "match": "^(Properties of Fluids|Pressure Measurement|Buoyancy)"
+  },
+  {
+   "chapter": "Fluid kinematics, energy & momentum",
+   "match": "^(Fluid Kinematics|Energy Equation|Momentum Equation)"
+  },
+  {
+   "chapter": "Flow through pipes, laminar & turbulent flow",
+   "match": "^(Flow Through Pipes|Laminar Flow|Elementary Turbulent)"
+  },
+  {
+   "chapter": "Orifices, mouthpieces, notches & weirs",
+   "match": "^(Flow Through Orifices|Flow Over Notches)"
+  },
+  {
+   "chapter": "Compressible flow & dimensional analysis",
+   "match": "^(Compressible Flow|Dimensional Analysis)"
+  },
+  {
+   "chapter": "Open channel flow",
+   "match": "^Open Channel Flow"
+  },
+  {
+   "chapter": "Boundary layer, drag & lift",
+   "match": "^Boundary Layer"
+  }
+ ],
+ "mech-mat": [
+  {
+   "chapter": "Material properties & structure",
+   "match": "^(Material Properties|Atomic Structures)"
+  },
+  {
+   "chapter": "Testing & heat treatment",
+   "match": "^(Mechanical Testing|Heat Treatment)"
+  },
+  {
+   "chapter": "Engineering & construction materials",
+   "match": "^(Engineering Materials|Materials of Construction)"
+  }
+ ],
+ "civil-som": [
+  {
+   "chapter": "Stresses, strains & theories of failure",
+   "match": "^(Simple Stresses|Complex Stresses|Strain Energy|Theories of Failures)"
+  },
+  {
+   "chapter": "Beams: shear force, bending moment & section properties",
+   "match": "^(Shear Force and Bending|Centre of Gravity)"
+  },
+  {
+   "chapter": "Bending & shear stresses in beams",
+   "match": "^(Theory of Simple Bending|Shear Stress Distribution|Shear Centre)"
+  },
+  {
+   "chapter": "Torsion & springs",
+   "match": "^(Torsion|Springs)"
+  },
+  {
+   "chapter": "Deflection, propped & fixed beams",
+   "match": "^(Slopes and Deflection|Propped Beams)"
+  },
+  {
+   "chapter": "Columns, struts & thin cylinders",
+   "match": "^(Columns and Struts|Thin Cylinders)"
+  }
+ ],
+ "civil-ee": [
+  {
+   "chapter": "Water demand, sources & quality",
+   "match": "^(Population Forecasting|Sources and Conveyance|Quality of Water)"
+  },
+  {
+   "chapter": "Water treatment",
+   "match": "^(Plain Sedimentation|Coagulation|Filtration|Disinfection|Miscellaneous Water Treatment)"
+  },
+  {
+   "chapter": "Water distribution & supply",
+   "match": "^(Distribution System|Water Supply Arrangements)"
+  },
+  {
+   "chapter": "Sewage: quantity, sewers & characteristics",
+   "match": "^(Introduction to Waste Water|Design of Sewers|Characteristics of Sewage)"
+  },
+  {
+   "chapter": "Sewage treatment & disposal",
+   "match": "^(Treatment of Sewage|Sludge Digestion|Septic Tanks|Trickling Filters|Activated Sludge|Oxidation Ponds|Disposal of Sewage)"
+  },
+  {
+   "chapter": "Solid waste, air & noise pollution",
+   "match": "^(Solid Waste Management|Air Pollution and Control|Noise Pollution)"
+  },
+  {
+   "chapter": "House drainage & environmental impact assessment",
+   "match": "^(House Drainage|Environmental Impact)"
+  }
+ ],
+ "civil-bm": [
+  {
+   "chapter": "Cement, aggregates, mortar & concrete",
+   "match": "^(Cement|Aggregates|Concrete|Cement Mortar)"
+  },
+  {
+   "chapter": "Bricks, stones & masonry",
+   "match": "^(Bricks|Stones)"
+  },
+  {
+   "chapter": "Timber, paints, tiles & miscellaneous",
+   "match": "^(Timber|Paints|Tiles|Miscellaneous)"
+  }
+ ],
+ "civil-irr": [
+  {
+   "chapter": "Crop water requirements & irrigation methods",
+   "match": "^(Water Requirements|Methods of Irrigation|Quality of Irrigation)"
+  },
+  {
+   "chapter": "Dams & spillways",
+   "match": "^(Spillways|Dams)"
+  },
+  {
+   "chapter": "Head works, canals & cross-drainage works",
+   "match": "^(Diversion Head|Design of Unlined|Cross Drainage|Canal Regulation|Canals)"
+  },
+  {
+   "chapter": "Drainage & power plants",
+   "match": "^(Water Logging|Power Plants)"
+  }
+ ],
+ "civil-rcc": [
+  {
+   "chapter": "Materials & design methods (limit state, working stress)",
+   "match": "^(Materials, Workmanship|Limit State Design Method|Basic Concepts)"
+  },
+  {
+   "chapter": "Flexure: singly, doubly reinforced & flanged beams",
+   "match": "^(Limit State . Singly|Doubly Reinforced|Limit State Design . Flanged)"
+  },
+  {
+   "chapter": "Shear, bond & torsion",
+   "match": "^(Limit State of Collapse . Shear|Bond Limit State|Limit State of Collapse . Torsion)"
+  },
+  {
+   "chapter": "Slabs, columns & footings",
+   "match": "^(Slabs|Limit State of Collapse . Compression|Footings)"
+  },
+  {
+   "chapter": "Serviceability & miscellaneous",
+   "match": "^(Limit State of Serviceability|Miscellaneous \\(Reinforced)"
+  },
+  {
+   "chapter": "Prestressed concrete",
+   "match": "Prestressed"
+  }
+ ],
+ "civil-hm": [
+  {
+   "chapter": "Introduction & hydro-electric power plants",
+   "match": "^(Introduction to Hydraulic|Hydro-Electric)"
+  },
+  {
+   "chapter": "Turbines",
+   "match": "^(Water Turbines|Reaction Turbines|Governing|Specific Speed|Cavitation)"
+  },
+  {
+   "chapter": "Pumps & hydraulic valves",
+   "match": "^(Centrifugal|Reciprocating|Miscellaneous Pumps|Hydraulic Directional|Hydraulic Pressure)"
+  }
+ ],
+ "civil-sa": [
+  {
+   "chapter": "Structures, indeterminacy & trusses",
+   "match": "^(Introduction to Structures|Kinematic Indeterminacy|Analysis of Trusses)"
+  },
+  {
+   "chapter": "Basic & energy methods of analysis",
+   "match": "^(Basic Methods|Strain Energy)"
+  },
+  {
+   "chapter": "Moment distribution, slope-deflection, Kani & column analogy",
+   "match": "^(Moment Distribution|Slope Deflection|Kani|Column Analogy)"
+  },
+  {
+   "chapter": "Moving loads, influence lines & arches",
+   "match": "^(Moving Loads|Arches)"
+  },
+  {
+   "chapter": "Plastic theory",
+   "match": "^Plastic Theory"
+  }
+ ],
+ "civil-tra": [
+  {
+   "chapter": "Highway planning & alignment",
+   "match": "^(Highway Development|Highway Alignment)"
+  },
+  {
+   "chapter": "Highway geometric design",
+   "match": "^(Highway Geometric|Horizontal Curves)"
+  },
+  {
+   "chapter": "Highway materials & pavements",
+   "match": "^(Highway Materials|Flexible Pavements|Rigid Pavements)"
+  },
+  {
+   "chapter": "Traffic engineering, construction & maintenance",
+   "match": "^(Traffic Engineering|Highway Construction)"
+  },
+  {
+   "chapter": "Railway & airport engineering",
+   "match": "^(Railway|Airport Engineering)"
+  }
+ ],
+ "drawing-survey": [
+  {
+   "chapter": "Drawing basics: layout, lines, dimensioning & scales",
+   "match": "^(Sheet Layout|Types of Lines|Dimensioning|Scales)"
+  },
+  {
+   "chapter": "Engineering curves",
+   "match": "^(Conic Sections|Cycloid)"
+  },
+  {
+   "chapter": "Projection of points, lines, planes & orthographic views",
+   "match": "^(Orthographic|Projection of Points|Projection of Planes)"
+  },
+  {
+   "chapter": "Solids, sections & development",
+   "match": "^(Projection of Solids|Sections of Solids|Development of)"
+  },
+  {
+   "chapter": "Isometric & computer-aided drawing",
+   "match": "^(Isometric|Computer Aided)"
+  }
+ ],
+ "mech-thermo": [
+  {
+   "chapter": "Thermodynamics: concepts & laws",
+   "match": "^(Basic Concepts . Zeroth|First Law|Second Law|Entropy|Availability)"
+  },
+  {
+   "chapter": "Properties of substances & thermodynamic relations",
+   "match": "^(Properties of Pure|Thermodynamic Relations|Pure Substances and Equations)"
+  },
+  {
+   "chapter": "Process calculations: units & material/energy balances",
+   "match": "^(Units and Dimensions|Basic Chemical Calc|Material Balance|Energy Balance)"
+  },
+  {
+   "chapter": "Solution thermodynamics",
+   "match": "^Solution Thermodynamics"
+  }
+ ],
+ "civil-geo": [
+  {
+   "chapter": "Soil origin, properties & classification",
+   "match": "^(Origin of Soils|Definitions and Properties|Soil Structures|Index Properties|Soil Classification)"
+  },
+  {
+   "chapter": "Permeability, seepage & effective stress",
+   "match": "^(Permeability|Effective Stress|Seepage)"
+  },
+  {
+   "chapter": "Stress distribution, consolidation & compaction",
+   "match": "^(Stress Distribution|Consolidation|Compaction)"
+  },
+  {
+   "chapter": "Shear strength, earth pressure & slope stability",
+   "match": "^(Shear Strength|Earth Pressure|Stability of Slopes)"
+  },
+  {
+   "chapter": "Foundations: bearing capacity, piles & exploration",
+   "match": "^(Bearing Capacity|Pile Foundation|Soil Exploration|Sheet Piles|Foundations in Expansive)"
+  }
+ ],
+ "civil-sur": [
+  {
+   "chapter": "Fundamentals, chain & compass surveying",
+   "match": "^(Fundamental Concepts|Linear Measurements|Compass Survey)"
+  },
+  {
+   "chapter": "Theodolite, traverse & tacheometry",
+   "match": "^(Theodolite|Traverse|Tacheometry)"
+  },
+  {
+   "chapter": "Levelling, contours, curves, areas & volumes",
+   "match": "^(Levelling|Curves|Contours|Areas and Volumes)"
+  },
+  {
+   "chapter": "Plane table survey",
+   "match": "^Plane Table"
+  },
+  {
+   "chapter": "Modern surveying: GPS, remote sensing, total station & errors",
+   "match": "^(Global Positioning|Photogrammetric|Remote Sensing|Theory of Errors|Total Station)"
+  }
+ ],
+ "civil-ss": [
+  {
+   "chapter": "Connections: riveted, bolted & welded",
+   "match": "^(Riveted|Welded|Eccentric)"
+  },
+  {
+   "chapter": "Tension & compression members, column bases",
+   "match": "^(Tension Members|Compression Members|Column Bases)"
+  },
+  {
+   "chapter": "Beams, plate girders & gantry girders",
+   "match": "^(Beams|Plate Girders|Gantry Girders)"
+  },
+  {
+   "chapter": "Roof trusses",
+   "match": "^Roof Trusses"
+  }
+ ],
+ "civil-hyd": [
+  {
+   "chapter": "Precipitation & rainfall analysis",
+   "match": "^(Precipitation|Mean Precipitation|Frequency of Point)"
+  },
+  {
+   "chapter": "Evaporation, infiltration & runoff",
+   "match": "^(Evaporation|Infiltration|Runoff|Catchment)"
+  },
+  {
+   "chapter": "Hydrographs, floods & flood routing",
+   "match": "^(Hydrographs|Maximum Flood|Flood Routing)"
+  },
+  {
+   "chapter": "Groundwater & river gauging",
+   "match": "^(Well Hydraulics|River Gauging)"
+  }
+ ],
+ "civil-est": [
+  {
+   "chapter": "Estimation, specifications & earthwork",
+   "match": "^(Types of Estimation|General Specification|Estimation of Civil|Computation of Earth)"
+  },
+  {
+   "chapter": "Contracts, tenders & valuation",
+   "match": "^(Contracts|Valuations)"
+  }
+ ]
 }

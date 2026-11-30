@@ -9,7 +9,7 @@ const ch = chaptersBank(bank);
 describe("topics are grouped into a short list of book-style chapters", () => {
   it("shows far fewer entries to pick from than there are topics", () => {
     expect(bank.topics.length).toBeGreaterThan(600);
-    expect(ch.topics.length).toBeLessThan(360);
+    expect(ch.topics.length).toBeLessThan(220);
     // the general-studies subjects, where the clutter was, shrink the most
     const gs = (list: { subject: string }[]) => list.filter((t) => ["polity", "history", "geography", "economy", "scitech", "society", "current", "mental", "env", "numericals"].includes(t.subject)).length;
     expect(gs(bank.topics)).toBeGreaterThan(450);
@@ -34,12 +34,24 @@ describe("topics are grouped into a short list of book-style chapters", () => {
     expect(ch.topics.find((t) => t.name === "Ancient India")!.subtopics.some((s) => s.name === "Mauryan Empire & Ashoka")).toBe(true);
     expect(ch.topics.find((t) => t.name === "Physics")!.subtopics.length).toBeGreaterThan(5);
   });
-  it("groups the numericals by their source subject and leaves chapter-based subjects alone", () => {
+  it("groups the numericals by their source subject", () => {
     const num = ch.topics.filter((t) => t.subject === "numericals");
     expect(num.length).toBeLessThanOrEqual(20);
     expect(num.every((t) => t.name.startsWith("Numericals: "))).toBe(true);
-    const civil = ch.topics.filter((t) => t.subject === "civil-geo").map((t) => t.name).sort();
-    expect(civil).toEqual(bank.topics.filter((t) => t.subject === "civil-geo").map((t) => t.name).sort());
+  });
+  it("groups the engineering book chapters into a handful of units per subject, in book order", () => {
+    for (const s of ["civil-fm", "civil-som", "civil-ee", "civil-geo", "civil-sur", "civil-tra", "civil-rcc", "drawing-survey", "mech-thermo"]) {
+      const own = ch.topics.filter((t) => t.subject === s);
+      expect(own.length, s).toBeGreaterThanOrEqual(4);
+      expect(own.length, s).toBeLessThanOrEqual(8);
+      expect(own.reduce((n, t) => n + t.count, 0)).toBe(bank.topics.filter((t) => t.subject === s).reduce((n, t) => n + t.count, 0));
+    }
+    const geo = ch.topics.filter((t) => t.subject === "civil-geo");
+    expect(geo[0].name).toBe("Soil origin, properties & classification");
+    expect(geo[0].subtopics.map((x) => x.name)).toEqual(["Origin of Soils", "Definitions and Properties of Soils", "Soil Structures and Clay Mineralogy", "Index Properties of Soils", "Soil Classification"]);
+    expect(ch.topics.filter((t) => t.subject === "civil-ee").map((t) => t.name)[1]).toBe("Water treatment");
+    // subjects with no more than a few chapters (Engineering Mechanics, Geology, …) are shown as they are
+    expect(ch.topics.filter((t) => t.subject === "civil-em").map((t) => t.name)).toEqual(["Engineering Mechanics"]);
   });
   it("sorts chapters in rule order inside a subject", () => {
     const hist = ch.topics.filter((t) => t.subject === "history").map((t) => t.name);
