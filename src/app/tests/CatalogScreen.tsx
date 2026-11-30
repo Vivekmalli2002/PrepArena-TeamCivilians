@@ -14,7 +14,7 @@ import { PatternMocks } from "@/components/PatternMocks";
 import { ProgressRing } from "@/components/ProgressRing";
 import { useStartTest } from "@/components/useStartTest";
 import { Button, Card, Chip, PageSkeleton, Segmented, SectionTitle, Sheet, cx, enter } from "@/components/ui";
-import { scopeBank, type TopicInfo } from "@/lib/bank";
+import { chaptersBank, scopeBank, type TopicInfo } from "@/lib/bank";
 
 type Tab = "topics" | "mocks" | "custom";
 
@@ -36,7 +36,8 @@ export function CatalogScreen() {
 
   if (error) return <p className="text-bad">{error}</p>;
   if (!hydrated || !examBank) return <PageSkeleton />;
-  const bank = subjectId === "all" ? examBank : scopeBank(examBank, [subjectId]);
+  // Chapters, not every topic: a chapter's topics are listed as its sub-topics when it is opened.
+  const bank = chaptersBank(subjectId === "all" ? examBank : scopeBank(examBank, [subjectId]));
 
   const topics = bank.topics.filter((t) => t.name.toLowerCase().includes(query.trim().toLowerCase()));
   const seenIn = (qids: number[]) => qids.filter((id) => qstats[id]).length;
@@ -69,7 +70,7 @@ export function CatalogScreen() {
         value={tab}
         onChange={setTab}
         options={[
-          { value: "topics", label: "Topics" },
+          { value: "topics", label: "Chapters" },
           { value: "mocks", label: "Mock tests" },
           { value: "custom", label: "Custom" },
         ]}
@@ -82,8 +83,8 @@ export function CatalogScreen() {
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search topics"
-              aria-label="Search topics"
+              placeholder="Search chapters"
+              aria-label="Search chapters"
               className="h-full flex-1 bg-transparent text-base outline-none placeholder:text-faint"
             />
           </label>
@@ -108,9 +109,13 @@ export function CatalogScreen() {
                     <span className="text-xs font-bold tabular">{Math.round((seen / t.count) * 100)}%</span>
                   </ProgressRing>
                   <div className="min-w-0 flex-1">
+                    {subjectId === "all" && bank.subjects.length > 1 && (
+                      <div className="text-[11px] font-semibold uppercase tracking-wide text-faint">{bank.subjects.find((x) => x.id === t.subject)?.name}</div>
+                    )}
                     <div className="font-semibold leading-snug">{t.name}</div>
                     <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted">
                       <span>{t.count} Q</span>
+                      {t.subtopics.length > 1 && <span>{t.subtopics.length} topics</span>}
                       <span>{topicSets(t.qids).length} sets</span>
                       {best != null && (
                         <span className="flex items-center gap-1 font-semibold text-good">
@@ -123,7 +128,7 @@ export function CatalogScreen() {
                 </motion.button>
               );
             })}
-            {!topics.length && <p className="text-muted">No topic matches “{query}”.</p>}
+            {!topics.length && <p className="text-muted">No chapter matches “{query}”.</p>}
           </motion.div>
         </>
       )}
@@ -139,7 +144,7 @@ export function CatalogScreen() {
                 {FULL_MOCK.count} questions · {FULL_MOCK.minutes} minutes
               </h2>
               <p className="mt-1 text-sm text-muted">
-                Drawn from all {bank.topics.length} topics in proportion · exam mode · negative marking
+                Drawn from all {bank.topics.length} chapters in proportion · exam mode · negative marking
               </p>
               <div className="mt-4 flex items-center gap-3">
                 <Button onClick={() => start(fullMock(bank, schemeId, undefined, undefined, qstats))}>
@@ -152,7 +157,7 @@ export function CatalogScreen() {
               </div>
             </Card>
           </motion.div>
-          <SectionTitle>Topic mocks</SectionTitle>
+          <SectionTitle>Chapter mocks</SectionTitle>
           <div className="grid gap-3 sm:grid-cols-2">
             {bank.topics.map((t) => {
               const best = byKey.get(`topic-mock:${t.name}`);
@@ -161,6 +166,9 @@ export function CatalogScreen() {
                 <motion.div key={t.name} variants={enter.item}>
                   <Card className="flex items-center gap-3 p-4">
                     <div className="min-w-0 flex-1">
+                      {subjectId === "all" && bank.subjects.length > 1 && (
+                        <div className="text-[11px] font-semibold uppercase tracking-wide text-faint">{bank.subjects.find((x) => x.id === t.subject)?.name}</div>
+                      )}
                       <div className="font-semibold leading-snug">{t.name}</div>
                       <div className="text-xs text-muted">
                         {n} Q · {n} min{best != null && <> · <b className="text-good">Best {pct(best)}</b></>}
@@ -235,7 +243,7 @@ function TopicDetail({
 
       {topic.subtopics.length > 0 && (
         <>
-          <h3 className="mt-5 text-sm font-bold uppercase tracking-wider text-faint">Sub-topics</h3>
+          <h3 className="mt-5 text-sm font-bold uppercase tracking-wider text-faint">Topics in this chapter</h3>
           <div className="mt-2 grid gap-2 sm:grid-cols-2">
             {topic.subtopics.map((s) => (
               <button

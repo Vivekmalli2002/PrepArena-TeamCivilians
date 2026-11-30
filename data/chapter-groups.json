@@ -1,0 +1,276 @@
+{
+ "history": [
+  {
+   "chapter": "Ancient India",
+   "match": "^(Prehistory|Indus|Vedic|Mahajanapadas|Mauryan|Post-Mauryan|Gupta|Harsha|Sangam|Buddhism$|Jainism$|Literature, inscriptions|Ancient & medieval India: other|Indian history: ancient)"
+  },
+  {
+   "chapter": "Medieval India",
+   "match": "^(Arab & Turkish|Delhi Sultanate|Early medieval dynasties|Vijayanagara, Bahmani|Mughal Empire|Marathas|Bhakti & Sufi|Medieval administration|Art & architecture|Indian history: medieval)"
+  },
+  {
+   "chapter": "Modern India: British rule, reforms & revolts",
+   "match": "^(British|Revolt of 1857|Advent of Europeans|Education, press|Socio-religious|Peasant|Governors-General|Constitutional developments|Women, social|Modern India: other|Indian history: modern|Indian history: other)"
+  },
+  {
+   "chapter": "Modern India: freedom struggle (1885–1947)",
+   "match": "^(Rise of nationalism|Home Rule|Civil Disobedience|Quit India|Revolutionary|Communal politics|Personalities of|Books, journals)"
+  },
+  {
+   "chapter": "AP history: ancient Andhra",
+   "match": "^(1\\.\\d+ |AP: prehistoric|AP: ancient)"
+  },
+  {
+   "chapter": "AP history: medieval Andhra",
+   "match": "^(2\\.[1-5] |AP: medieval|AP: Kakatiyas)"
+  },
+  {
+   "chapter": "AP history: Telugu literature, art & culture",
+   "match": "^2\\.[6-8] "
+  },
+  {
+   "chapter": "AP history: colonial rule & freedom struggle",
+   "match": "^(3\\.\\d+ |AP: Europeans|AP: colonial)"
+  },
+  {
+   "chapter": "AP history: Andhra movement & formation of AP",
+   "match": "^([45]\\.\\d+ |AP: Andhra movement|AP: formation)"
+  },
+  {
+   "chapter": "AP history: other questions",
+   "match": "^AP history: other"
+  }
+ ],
+ "geography": [
+  {
+   "chapter": "Universe, Earth & maps",
+   "match": "^(Universe|Latitude|Earth:|Geomorphology|Plate tectonics|General & physical)"
+  },
+  {
+   "chapter": "Atmosphere, oceans & world climate",
+   "match": "^(Atmosphere|Oceans|World climate)"
+  },
+  {
+   "chapter": "India: physical geography",
+   "match": "^(India: |Indian rivers|Indian climate|Soils of India|Natural vegetation|Physiography|Rivers, dams)"
+  },
+  {
+   "chapter": "India: economic geography",
+   "match": "^(Agriculture|Irrigation|Minerals|Industries|Transport|Economic & human)"
+  },
+  {
+   "chapter": "Population & human geography",
+   "match": "^Population"
+  },
+  {
+   "chapter": "World geography",
+   "match": "^(World geography|World & India)"
+  },
+  {
+   "chapter": "Andhra Pradesh geography",
+   "match": "^Andhra Pradesh geography"
+  },
+  {
+   "chapter": "Geography: other questions",
+   "match": "^Geography: other"
+  }
+ ],
+ "economy": [
+  {
+   "chapter": "Basics: Indian economy, theory, planning & national income",
+   "match": "^([1-4]\\. |National income|Features of Indian|Economic development|Planning|Development, poverty|Sectors & capital)"
+  },
+  {
+   "chapter": "Agriculture, industry, services & infrastructure",
+   "match": "^([5-7]\\. |12\\. |Indian agriculture, industry|Agriculture & reforms|Infrastructure)"
+  },
+  {
+   "chapter": "Money, banking & insurance",
+   "match": "^(8\\. |9\\. |Money, banking)"
+  },
+  {
+   "chapter": "Public finance & foreign sector",
+   "match": "^(10\\. |11\\. |Public finance, budget)"
+  },
+  {
+   "chapter": "Social sector, demographics & international organisations",
+   "match": "^(13\\. |14\\. |15\\. )"
+  },
+  {
+   "chapter": "Andhra Pradesh economy",
+   "match": "^AP "
+  },
+  {
+   "chapter": "Current affairs economy & miscellaneous",
+   "match": "^(Current affairs economy|16\\. |Indian economy: other)"
+  }
+ ],
+ "scitech": [
+  {
+   "chapter": "Physics",
+   "match": "^Physics"
+  },
+  {
+   "chapter": "Chemistry",
+   "match": "^Chemistry"
+  },
+  {
+   "chapter": "Biology & human body",
+   "match": "^(Biology|Human body|General science: biology)"
+  },
+  {
+   "chapter": "Health, nutrition & diseases",
+   "match": "^(Diseases|Nutrition|Health|Human health)"
+  },
+  {
+   "chapter": "Environment & ecology (science)",
+   "match": "^Ecology"
+  },
+  {
+   "chapter": "Space, defence & nuclear technology",
+   "match": "^(Space|Defence|Nuclear)"
+  },
+  {
+   "chapter": "Computers, IT & biotechnology",
+   "match": "^(Computers|ICT|Biotechnology)"
+  },
+  {
+   "chapter": "Inventions, S&T policies & other",
+   "match": "^(Inventions|S&T policies|General science: other)"
+  }
+ ],
+ "polity": [
+  {
+   "chapter": "Constitution: making, features & rights",
+   "match": "^(1\\.\\d+ |Constitutional development|Making of|Fundamental rights, DPSP)"
+  },
+  {
+   "chapter": "Union & State executive, parliament & judiciary",
+   "match": "^(2\\.\\d+ |Legislature, executive|Union & State governments)"
+  },
+  {
+   "chapter": "Federalism, emergency & constitutional bodies",
+   "match": "^(3\\.\\d+ |Union–State powers|Constitutional bodies)"
+  },
+  {
+   "chapter": "Elections, parties & reforms",
+   "match": "^(4\\.\\d+ |Centre–State reforms)"
+  },
+  {
+   "chapter": "Amendments & local government",
+   "match": "^(5\\.\\d+ |Amendments|Local government)"
+  },
+  {
+   "chapter": "Weaker sections, welfare & administration",
+   "match": "^(6\\.\\d+ |7\\.\\d+ |Welfare of weaker|Government policies)"
+  },
+  {
+   "chapter": "Polity: other questions",
+   "match": "^Polity: other"
+  }
+ ],
+ "society": [
+  {
+   "chapter": "Structure of Indian society",
+   "match": "^(1\\.\\d+ |Structure:)"
+  },
+  {
+   "chapter": "Social issues",
+   "match": "^(2\\.\\d+ |Social issues:)"
+  },
+  {
+   "chapter": "Welfare mechanisms & safeguards",
+   "match": "^(3\\.\\d+ |Welfare mechanisms)"
+  },
+  {
+   "chapter": "Society: other questions",
+   "match": "^Society: other"
+  }
+ ],
+ "current": [
+  {
+   "chapter": "National & international events",
+   "match": "^1\\.(3|4|12|13) "
+  },
+  {
+   "chapter": "Awards, sports, books & culture",
+   "match": "^1\\.(1|2|10) "
+  },
+  {
+   "chapter": "Economy, science & environment",
+   "match": "^1\\.(6|7|8) "
+  },
+  {
+   "chapter": "Government, defence & states",
+   "match": "^1\\.(5|9|11) "
+  },
+  {
+   "chapter": "Current affairs: other questions",
+   "match": "^Current affairs: other"
+  }
+ ],
+ "mental": [
+  {
+   "chapter": "Reasoning",
+   "match": "^(1\\.\\d+ |Coding|Number series)"
+  },
+  {
+   "chapter": "Quantitative aptitude",
+   "match": "^(2\\.\\d+ |Quantitative|GATE ES|Percentages|Ratio|Time|Averages|Simple)"
+  },
+  {
+   "chapter": "Mental ability: other questions",
+   "match": "^Reasoning & aptitude"
+  }
+ ],
+ "env": [
+  {
+   "chapter": "1. Ecosystem structure & functions",
+   "match": "^(1\\.\\d+ |Ecosystem structure|GATE ES: (?:Nitrogen|Microbiology))"
+  },
+  {
+   "chapter": "2. Biodiversity & biotic resources",
+   "match": "^(2\\.\\d+ )"
+  },
+  {
+   "chapter": "3. Natural resources & energy management",
+   "match": "^(3\\.\\d+ )"
+  },
+  {
+   "chapter": "4. Environmental pollution & control technologies",
+   "match": "^(4\\.\\d+ |Environmental pollution|GATE ES: (?:Air|Wastewater|Water|Noise|Environmental chemistry))"
+  },
+  {
+   "chapter": "5. Solid, industrial & e-waste management",
+   "match": "^(5\\.\\d+ |Solid, industrial|GATE ES: Solid)"
+  },
+  {
+   "chapter": "6. Climate change & global environmental issues",
+   "match": "^(6\\.\\d+ )"
+  },
+  {
+   "chapter": "7. Environmental policies, conventions & laws",
+   "match": "^(7\\.\\d+ |Environmental policies)"
+  },
+  {
+   "chapter": "8. EIA, sustainability & social issues",
+   "match": "^(8\\.\\d+ |EIA, sustainability|GATE ES: Sustainable)"
+  },
+  {
+   "chapter": "9. Human population, health & environment",
+   "match": "^(9\\.\\d+ )"
+  },
+  {
+   "chapter": "10. Disaster management",
+   "match": "^(10\\.\\d+ )"
+  },
+  {
+   "chapter": "Other environment questions",
+   "match": "^(Environment: unclassified|GATE ES)"
+  }
+ ],
+ "numericals": {
+  "split": " · ",
+  "prefix": "Numericals: "
+ }
+}

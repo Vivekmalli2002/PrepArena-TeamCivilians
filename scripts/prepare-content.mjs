@@ -237,6 +237,19 @@ const ENV_TOPICS = existsSync(ENV_TOPICS_FILE) ? JSON.parse(readFileSync(ENV_TOP
 // re-filed under syllabus chapters (scripts/extract/subject_chapters.py -> data/subject-topics.json: id -> [chapter, unit|null]).
 const SUBJECT_TOPICS_FILE = join(root, "data/subject-topics.json");
 const SUBJECT_TOPICS = existsSync(SUBJECT_TOPICS_FILE) ? JSON.parse(readFileSync(SUBJECT_TOPICS_FILE, "utf8")) : {};
+// Topics are grouped into book-style chapters (data/chapter-groups.json: first matching rule wins, rule order = display order) so the quiz
+// pickers can show a short list of chapters per subject instead of every topic.
+const CHAPTER_RULES = JSON.parse(readFileSync(join(root, "data/chapter-groups.json"), "utf8"));
+const chapterOf = (subject, name) => {
+  const r = CHAPTER_RULES[subject];
+  if (!r) return null;
+  if (r.split) {
+    const i = name.indexOf(r.split);
+    return i > 0 ? { chapter: r.prefix + name.slice(0, i), order: 0 } : null;
+  }
+  const k = r.findIndex((x) => new RegExp(x.match, "i").test(name));
+  return k >= 0 ? { chapter: r[k].chapter, order: k } : { chapter: `${subject}: other topics`, order: r.length };
+};
 const HOLD = new Set(["source-only", "conflict-trusted-explanation", "key-overridden-by-science", "time-sensitive", "source-key-as-printed"]);
 // Symbol-font glyphs come through PDF text as private-use code points (U+F0xx/U+F8xx) that browsers draw as boxes.
 const GREEK_LO = "αβχδεφγηιϕκλμνοπθρστυϖωξψζ";
@@ -364,7 +377,7 @@ for (const q of all) {
   }
 }
 
-const version = createHash("sha256").update(rawText).update(fixText).update(authoredText.join("")).update(structuredText.join("")).update(JSON.stringify(NUMERICALS)).update(JSON.stringify(GS_TOPICS)).update(JSON.stringify(ENV_TOPICS)).update(JSON.stringify(SUBJECT_TOPICS)).update("stem-cleanup-v2").digest("hex").slice(0, 12);
+const version = createHash("sha256").update(rawText).update(fixText).update(authoredText.join("")).update(structuredText.join("")).update(JSON.stringify(NUMERICALS)).update(JSON.stringify(GS_TOPICS)).update(JSON.stringify(ENV_TOPICS)).update(JSON.stringify(SUBJECT_TOPICS)).update(JSON.stringify(CHAPTER_RULES)).update("stem-cleanup-v2").digest("hex").slice(0, 12);
 const slug = (s) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const byTopic = new Map();
 for (const q of all) {
@@ -386,9 +399,11 @@ for (const [key, qs] of [...byTopic].sort((a, b) => b[1].length - a[1].length)) 
   const file = `q/${subject}/${slug(name)}.${createHash("sha256").update(body).digest("hex").slice(0, 10)}.json`;
   mkdirSync(join(OUT, "q", subject), { recursive: true });
   writeFileSync(join(OUT, file), body);
+  const ch = chapterOf(subject, name);
   topics.push({
     name,
     subject,
+    ...(ch ? { chapter: ch.chapter, chapterOrder: ch.order } : {}),
     unit: unitOf.get(qs[0].id) ?? null,
     file,
     qids: out.filter((q) => !q.status).map((q) => q.id),
@@ -402,7 +417,7 @@ for (const [key, qs] of [...byTopic].sort((a, b) => b[1].length - a[1].length)) 
 // Chapters follow the syllabus order inside each subject (unit = chapter number); other topics keep size order.
 const subjectRank = new Map([...new Set(topics.map((t) => t.subject))].map((id, i) => [id, i]));
 const chapterNo = (n) => { const m = /^(\d+)\.(\d+) /.exec(n); return m ? Number(m[1]) * 100 + Number(m[2]) : 1e6; };
-topics.sort((a, b) => subjectRank.get(a.subject) - subjectRank.get(b.subject) || (a.unit ?? 1e6) - (b.unit ?? 1e6) || chapterNo(a.name) - chapterNo(b.name));
+topics.sort((a, b) => subjectRank.get(a.subject) - subjectRank.get(b.subject) || (a.chapterOrder ?? 0) - (b.chapterOrder ?? 0) || (a.unit ?? 1e6) - (b.unit ?? 1e6) || chapterNo(a.name) - chapterNo(b.name));
 const active = topics.reduce((n, t) => n + t.qids.length, 0);
 const subjectList = [...subjects.values()].map((s) => ({
   ...s,
