@@ -159,10 +159,10 @@ pending, and "Continue" jumps to the first unfinished day.
 
 The YCT history, geography, science and environment books used to sit in a few coarse topics. `scripts/extract/gs_topics.py` re-files each YCT question into a finer chapter (keyword scoring on question, options and explanation) and writes `data/gs-topics.json` (question id → chapter); `scripts/prepare-content.mjs` applies it. Only YCT books are touched: Shyam mock-test, TSPSC and other sources keep their own topics. Questions that match no chapter go to an "other questions" bucket. Re-run `python3 -I scripts/extract/gs_topics.py` after editing the patterns.
 
-## Daily timetable
-
-The Calendar tab opens on a full-day study timetable for every date from 18 Nov to 31 Dec 2026 (`src/lib/timetable.ts`): seven study blocks (SOM, ASWO, Mental Ability, Environmental Science, Prelims Subjects, PCB & PR Extra, Current Affairs) plus meals and breaks, in a Normal (7:30 AM start) or Early (5:00 AM start) version chosen per day. Ticks are stored per date and block (`tt`) and the chosen day type in `ttEarly`; both are in the backup. Progress shows per day, per week, overall, by subject, and as a streak. Change the plan in `PLANS`; `BLOCK_MINUTES` must stay equal in both versions (a test checks it).
-
 ## Environmental Science chapters
 
 Every Environmental Science question is filed under a numbered chapter of the PCB AEE Paper-II / consolidated syllabus (10 units, e.g. "4.7 Wastewater treatment: ASP, trickling filters, oxidation ponds, septic tanks, sludge"). `scripts/extract/env_chapters.py` scores each question's text against the chapter keyword lists and writes `data/env-topics.json` (question id → [chapter, unit]); `scripts/prepare-content.mjs` applies it and keeps the source's own topic as `srcTopic`. Chapters sort in syllabus order inside their unit, and the unit is what the exam filter uses. After adding a book run `node scripts/prepare-content.mjs`, then `python3 -I scripts/extract/env_chapters.py`, then `node scripts/prepare-content.mjs` again.
+
+## Chapters for the other general-studies subjects
+
+Polity, History, Economy, Geography, Science & Technology, Society, Mental Ability and Current Affairs each had a large catch-all topic (e.g. 860 questions in "Indian polity & constitution"). `scripts/extract/subject_chapters.py` re-files those questions under syllabus chapters (e.g. "1.3 Fundamental Rights", "5.2 Panchayati Raj (73rd Amendment)", "2.4 Vijayanagara Empire & Krishnadevaraya") and writes `data/subject-topics.json`; `scripts/prepare-content.mjs` applies it and keeps the old topic as `srcTopic`. History, Geography, Science and Economy questions go into the chapters those subjects already had, so nothing is duplicated; topics that already were chapters are untouched. Order: `node scripts/prepare-content.mjs`, `python3 -I scripts/extract/subject_chapters.py`, `node scripts/prepare-content.mjs`.

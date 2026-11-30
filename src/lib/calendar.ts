@@ -1,5 +1,5 @@
 /**
- * Exam calendar: month grids from today to the last announced exam, the 60-day Mains plan laid onto its dates, the exam dates
+ * Exam calendar: month grids from today to the last exam (announced or tentative), exam countdowns, the 60-day Mains plan laid onto its dates, the exam dates
  * announced so far, and what counts as a completed day (the plan day is fully ticked in the Group-I Mains checklist, or the
  * learner marked the date done themselves).
  */
@@ -24,6 +24,63 @@ export const fmtDay = (key: string) => {
 
 export const announced = (): (ExamDate & { date: string })[] => EXAM_DATES.filter((e): e is ExamDate & { date: string } => !!e.date).sort((a, b) => a.date.localeCompare(b.date));
 export const notAnnounced = () => EXAM_DATES.filter((e) => !e.date);
+/** Exams without an exact date that are expected in a given month (YYYY-MM). */
+export const tentative = (): (ExamDate & { month: string })[] => EXAM_DATES.filter((e): e is ExamDate & { month: string } => !e.date && !!e.month).sort((a, b) => a.month.localeCompare(b.month));
+const lastDayOf = (month: string) => {
+  const [y, m] = month.split("-").map(Number);
+  return keyOf(y, m - 1, new Date(Date.UTC(y, m, 0)).getUTCDate());
+};
+export const monthTitle = (month: string) => {
+  const [y, m] = month.split("-").map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+};
+
+export interface Countdown {
+  id: string;
+  kind: "date" | "month";
+  title: string;
+  /** The exams behind this countdown (several CBRT exams share one tentative month). */
+  exams: ExamDate[];
+  /** Announced day, or for a tentative month its first day; and the last day of the window. */
+  start: string;
+  end: string;
+  /** "March 2027" for a tentative month. */
+  monthLabel?: string;
+  daysToStart: number;
+  status: "upcoming" | "today" | "window" | "held";
+}
+
+/** One countdown per announced exam, then one per tentative month (the exams expected in it are grouped), soonest first. */
+export function countdowns(today: string): Countdown[] {
+  const out: Countdown[] = announced().map((e) => ({
+    id: e.id,
+    kind: "date",
+    title: e.name,
+    exams: [e],
+    start: e.date,
+    end: e.date,
+    daysToStart: daysBetween(today, e.date),
+    status: e.date < today ? "held" : e.date === today ? "today" : "upcoming",
+  }));
+  const months = [...new Set(tentative().map((e) => e.month))];
+  for (const month of months) {
+    const exams = tentative().filter((e) => e.month === month);
+    const start = `${month}-01`;
+    const end = lastDayOf(month);
+    out.push({
+      id: `month-${month}`,
+      kind: "month",
+      title: exams.length > 1 ? "CBRT exams" : exams[0].name,
+      exams,
+      start,
+      end,
+      monthLabel: monthTitle(month),
+      daysToStart: daysBetween(today, start),
+      status: today < start ? "upcoming" : today <= end ? "window" : "held",
+    });
+  }
+  return out.sort((a, b) => a.start.localeCompare(b.start) || a.id.localeCompare(b.id));
+}
 
 const PLAN_BY_DATE = new Map(DAYS.map((d) => [d.date, d]));
 export const planDayOn = (key: string): ScheduleDay | undefined => PLAN_BY_DATE.get(key);
@@ -40,6 +97,8 @@ export interface MonthGrid {
   title: string;
   /** Weeks (Sunday first); null pads the first and last week. */
   weeks: (Cell | null)[][];
+  /** Exams expected in this month without an exact date yet. */
+  tentative: ExamDate[];
 }
 
 export function buildMonth(year: number, month0: number): MonthGrid {
@@ -54,12 +113,13 @@ export function buildMonth(year: number, month0: number): MonthGrid {
   while (cells.length % 7) cells.push(null);
   const weeks: (Cell | null)[][] = [];
   for (let i = 0; i < cells.length; i += 7) weeks.push(cells.slice(i, i + 7));
-  return { year, month0, title: `${MONTHS[month0]} ${year}`, weeks };
+  const key = `${year}-${String(month0 + 1).padStart(2, "0")}`;
+  return { year, month0, title: `${MONTHS[month0]} ${year}`, weeks, tentative: tentative().filter((e) => e.month === key) };
 }
 
-/** Months from the one containing `from` to the one containing the last announced exam. */
+/** Months from the one containing `from` to the one containing the last exam, announced or tentative. */
 export function monthsToShow(from: string): { year: number; month0: number }[] {
-  const last = announced().at(-1)?.date ?? from;
+  const last = [announced().at(-1)?.date, tentative().at(-1) ? lastDayOf(tentative().at(-1)!.month) : undefined].filter((x): x is string => !!x).sort().at(-1) ?? from;
   const [fy, fm] = parts(from);
   const [ly, lm] = parts(last < from ? from : last);
   const out: { year: number; month0: number }[] = [];
