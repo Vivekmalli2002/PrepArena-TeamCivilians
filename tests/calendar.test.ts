@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { makeBackup, parseBackup } from "@/lib/backup";
-import { announced, buildMonth, dateDone, daysBetween, fmtDay, monthsToShow, notAnnounced, planDayOn, remaining, weekdayOf } from "@/lib/calendar";
+import { announced, buildMonth, countdowns, dateDone, daysBetween, fmtDay, monthTitle, monthsToShow, notAnnounced, planDayOn, remaining, tentative, weekdayOf } from "@/lib/calendar";
 import { DAYS, itemKeys } from "@/lib/schedule";
 
 describe("exam calendar", () => {
@@ -18,9 +18,38 @@ describe("exam calendar", () => {
     expect(daysBetween("2027-01-25", "2027-01-24")).toBe(-1);
     expect(weekdayOf("2026-11-11")).toBe(3); // Wednesday
   });
-  it("shows the months from today to the last announced exam", () => {
-    expect(monthsToShow("2026-11-11").map((m) => `${m.year}-${m.month0 + 1}`)).toEqual(["2026-11", "2026-12", "2027-1", "2027-2"]);
-    expect(monthsToShow("2027-03-05")).toEqual([{ year: 2027, month0: 2 }]);
+  it("shows the months from today to the last exam, tentative ones included (May 2027)", () => {
+    expect(monthsToShow("2026-11-11").map((m) => `${m.year}-${m.month0 + 1}`)).toEqual(["2026-11", "2026-12", "2027-1", "2027-2", "2027-3", "2027-4", "2027-5"]);
+    expect(monthsToShow("2027-03-05").map((m) => m.month0)).toEqual([2, 3, 4]);
+    expect(monthsToShow("2027-06-05")).toEqual([{ year: 2027, month0: 5 }]);
+  });
+  it("lists the tentative exams: CBRT exams in March 2027, Group-2 Mains in April, Group-1 Mains in May", () => {
+    expect(tentative().map((e) => [e.id, e.month])).toEqual([
+      ["aee-pcb", "2027-03"], ["aee-prtw", "2027-03"], ["aee-rbi", "2027-03"], ["aswo", "2027-03"], ["eo", "2027-03"], ["draughtsman", "2027-03"],
+      ["group2-mains", "2027-04"], ["group1-mains", "2027-05"],
+    ]);
+    expect(tentative().every((e) => e.date === null)).toBe(true);
+    expect(monthTitle("2027-03")).toBe("March 2027");
+    expect(buildMonth(2027, 2).tentative).toHaveLength(6);
+    expect(buildMonth(2027, 3).tentative.map((e) => e.name)).toEqual(["Group-2 Mains"]);
+    expect(buildMonth(2027, 4).tentative.map((e) => e.name)).toEqual(["Group-1 Mains"]);
+    expect(buildMonth(2027, 1).tentative).toHaveLength(0);
+  });
+  it("counts down to every exam: the two prelims by day, tentative months to their first day", () => {
+    const c = countdowns("2026-11-30");
+    expect(c.map((x) => [x.title, x.kind, x.start, x.daysToStart, x.status])).toEqual([
+      ["Group-1 Prelims", "date", "2027-01-24", 55, "upcoming"],
+      ["Group-2 Prelims", "date", "2027-02-21", 83, "upcoming"],
+      ["CBRT exams", "month", "2027-03-01", 91, "upcoming"],
+      ["Group-2 Mains", "month", "2027-04-01", 122, "upcoming"],
+      ["Group-1 Mains", "month", "2027-05-01", 152, "upcoming"],
+    ]);
+    expect(c[2].exams.map((e) => e.id)).toEqual(["aee-pcb", "aee-prtw", "aee-rbi", "aswo", "eo", "draughtsman"]);
+    expect(c[2].end).toBe("2027-03-31");
+    expect(countdowns("2027-03-15").find((x) => x.id === "month-2027-03")!.status).toBe("window");
+    expect(countdowns("2027-04-01").find((x) => x.id === "month-2027-03")!.status).toBe("held");
+    expect(countdowns("2027-01-24")[0].status).toBe("today");
+    expect(countdowns("2027-02-22").slice(0, 2).every((x) => x.status === "held")).toBe(true);
   });
   it("lays the grid out Sunday-first with the exam and plan days on their dates", () => {
     const jan = buildMonth(2027, 0);
