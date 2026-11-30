@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { BookmarkCheck, Check, ChevronDown, Eye, Play, RefreshCw, RotateCcw, Shuffle } from "lucide-react";
 import { useMemo, useState } from "react";
 import { examById } from "@/content/catalog";
-import { useQuestions, type LoadedBank } from "@/lib/bank";
+import { chaptersBank, useQuestions, type LoadedBank } from "@/lib/bank";
 import { useExamBank } from "@/lib/useExamBank";
 import { LETTERS } from "@/lib/format";
 import { shuffle } from "@/lib/random";
@@ -82,7 +82,9 @@ export function LearnScreen() {
 
 type DeckId = "all" | "bookmarks" | "due" | `topic:${string}`;
 
-function Flashcards({ bank, bookmarks, due }: { bank: LoadedBank; bookmarks: number[]; due: number[] }) {
+function Flashcards({ bank: rawBank, bookmarks, due }: { bank: LoadedBank; bookmarks: number[]; due: number[] }) {
+  const chapters = useMemo(() => chaptersBank(rawBank), [rawBank]);
+  const bank = chapters;
   const [deckId, setDeckId] = useState<DeckId>(due.length ? "due" : "all");
   const [nonce, setNonce] = useState(0);
   const [pos, setPos] = useState(0);
@@ -123,7 +125,7 @@ function Flashcards({ bank, bookmarks, due }: { bank: LoadedBank; bookmarks: num
 
   const decks: { id: DeckId; label: string; n: number }[] = [
     { id: "due", label: "Due for review", n: due.length },
-    { id: "all", label: "All topics", n: bank.total },
+    { id: "all", label: "All chapters", n: bank.total },
     { id: "bookmarks", label: "Saved", n: bookmarks.length },
     ...bank.topics.map((t) => ({ id: `topic:${t.name}` as DeckId, label: t.name, n: t.count })),
   ];

@@ -3,7 +3,8 @@ import { hashString, mulberry32, shuffle } from "./random";
 import { inRevision } from "./srs";
 import type { Mode, QStat, TestConfig } from "./types";
 
-export const SET_SIZE = 25;
+/** Every practice set has this many questions (the last set of a chapter holds what is left). */
+export const SET_SIZE = 30;
 export const DAILY_SIZE = 10;
 export const SLOT_SIZE = 10;
 export const FULL_MOCK = { count: 50, minutes: 50 };
@@ -25,11 +26,6 @@ export function preferFresh(ids: readonly number[], qstats: Record<number, QStat
 export function topicSets(qids: number[], size = SET_SIZE): number[][] {
   const sets: number[][] = [];
   for (let i = 0; i < qids.length; i += size) sets.push(qids.slice(i, i + size));
-  // Fold a tiny last set into the previous one so no set is a 2-question stub.
-  if (sets.length > 1 && sets[sets.length - 1].length < size / 2) {
-    const last = sets.pop()!;
-    sets[sets.length - 1].push(...last);
-  }
   return sets;
 }
 

@@ -44,10 +44,15 @@ describe("test builders", () => {
     expect(bank.total).toBe(bank.allActive.length);
     expect(new Set(bank.allActive).size).toBe(bank.total);
   });
-  it("splits topics into sets without tiny stubs", () => {
-    const sets = topicSets(Array.from({ length: 52 }, (_, i) => i));
+  it("splits topics into practice sets of 30 questions, the last one holding what is left", () => {
+    expect(topicSets(Array.from({ length: 52 }, (_, i) => i)).map((s) => s.length)).toEqual([30, 22]);
+    expect(topicSets(Array.from({ length: 60 }, (_, i) => i)).map((s) => s.length)).toEqual([30, 30]);
+    expect(topicSets(Array.from({ length: 12 }, (_, i) => i)).map((s) => s.length)).toEqual([12]);
     expect(topicSets(bank.topics[0].qids).flat()).toEqual(bank.topics[0].qids);
-    expect(sets.map((s) => s.length)).toEqual([25, 27]);
+    for (const t of bank.topics.slice(0, 40)) {
+      const sets = topicSets(t.qids);
+      for (const s of sets.slice(0, -1)) expect(s.length).toBe(30);
+    }
   });
   it("full mock has 50 unique questions spread across topics", () => {
     const m = fullMock(bank, "appsc");

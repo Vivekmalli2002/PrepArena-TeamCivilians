@@ -20,6 +20,8 @@ export interface TopicInfo {
   all: number[];
   subtopics: { name: string; qids: number[] }[];
   count: number;
+  /** Book-style chapter this topic belongs to (data/chapter-groups.json); absent when the subject is not grouped. */
+  chapter?: string;
 }
 
 export interface SubjectInfo {
@@ -57,6 +59,34 @@ export function scopeBank(bank: LoadedBank, subjectIds: string[], keepTopic: (t:
   const allActive = topics.flatMap((t) => t.qids);
   const active = new Set(allActive);
   return { ...bank, subjects, topics, allActive, total: allActive.length, isActive: (id) => active.has(id) };
+}
+
+/**
+ * The same bank with its topics merged into chapters, for the screens where a student picks what to practise (a short list of chapters
+ * instead of every topic). A chapter's former topics become its sub-topics. Topics of subjects that are not grouped stay as they are.
+ * Question lookups (`topicOf`) still point at the real topics.
+ */
+export function chaptersBank(bank: LoadedBank): LoadedBank {
+  const groups = new Map<string, TopicInfo[]>();
+  for (const t of bank.topics) {
+    const key = `${t.subject}\u0000${t.chapter ?? `\u0000${t.name}`}`;
+    groups.set(key, [...(groups.get(key) ?? []), t]);
+  }
+  const topics: TopicInfo[] = [...groups.values()].map((g) => {
+    const first = g[0];
+    if (!first.chapter) return first;
+    const qids = g.flatMap((t) => t.qids);
+    return {
+      ...first,
+      name: first.chapter,
+      unit: null,
+      qids,
+      all: g.flatMap((t) => t.all),
+      count: qids.length,
+      subtopics: g.length > 1 ? g.map((t) => ({ name: t.name, qids: t.qids })) : first.subtopics,
+    };
+  });
+  return { ...bank, topics };
 }
 
 export function indexBank(raw: Omit<BankIndex, "topics"> & { topics: Omit<TopicInfo, "count">[] }): LoadedBank {
