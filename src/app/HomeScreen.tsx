@@ -21,7 +21,7 @@ import { fmtClock, pct } from "@/lib/format";
 import { dayKey } from "@/lib/random";
 import { isDue } from "@/lib/srs";
 import { currentStreak, useApp, useHydrated, useSession } from "@/lib/store";
-import { fullMock, FULL_MOCK, topicSets, topicSetTest } from "@/lib/tests";
+import { fullMock, FULL_MOCK } from "@/lib/tests";
 import { ExamPicker } from "@/components/ExamPicker";
 import { PapersSection } from "@/components/PapersSection";
 import { ToolsCards } from "@/components/ToolsCards";
@@ -70,17 +70,6 @@ function Dashboard() {
     return { seen, accuracy: n ? c / n : 0, tests: attempts.length };
   }, [qstats, attempts.length]);
 
-  /** Next set in the topic the student last worked on. */
-  const nextUp = useMemo(() => {
-    if (!bank) return null;
-    const last = [...attempts].reverse().find((a) => a.config.topic);
-    const topic = bank.topics.find((t) => t.name === last?.config.topic) ?? bank.topics[0];
-    const sets = topicSets(topic.qids);
-    const idx = sets.findIndex((s) => s.some((id) => !qstats[id]));
-    const i = idx === -1 ? 0 : idx;
-    return { topic, i, set: sets[i], total: sets.length };
-  }, [bank, attempts, qstats]);
-
   const [now] = useState(() => Date.now());
   const dueCount = useMemo(() => Object.values(qstats).filter((s) => isDue(s, now)).length, [qstats, now]);
 
@@ -109,6 +98,7 @@ function Dashboard() {
       </motion.div>
 
       {/* Continue */}
+      {inProgress && (
       <motion.div variants={enter.item} className="mt-5">
         {inProgress ? (
           <Card strong className="relative overflow-hidden p-5">
@@ -129,32 +119,12 @@ function Dashboard() {
               <Play size={18} /> Resume test
             </ButtonLink>
           </Card>
-        ) : nextUp ? (
-          <Card strong className="relative overflow-hidden p-5">
-            <div className="absolute -right-10 -top-10 size-40 rounded-full bg-primary/15 blur-2xl" />
-            <p className="text-xs font-bold uppercase tracking-wider text-primary">
-              {attempts.length ? "Up next" : "Start here"}
-            </p>
-            <h2 className="mt-1 font-display text-xl font-bold">
-              {nextUp.topic.name} · Set {nextUp.i + 1}
-            </h2>
-            <p className="mt-1 text-sm text-muted">
-              {nextUp.set.length} questions · practice mode · set {nextUp.i + 1} of {nextUp.total}
-            </p>
-            <Button
-              className="mt-4 w-full sm:w-auto"
-              onClick={() => start(topicSetTest(nextUp.topic.name, nextUp.i, nextUp.set, "practice", schemeId))}
-            >
-              <Play size={18} /> Start practising
-            </Button>
-          </Card>
-        ) : (
-          <div className="skeleton h-40 rounded-3xl" />
-        )}
+        ) : null}
       </motion.div>
+      )}
 
       {/* Study slots + Mock */}
-      <motion.div variants={enter.item} className="mt-3">
+      <motion.div variants={enter.item} className={inProgress ? "mt-3" : "mt-5"}>
         <StudySlots bank={bank} attempts={attempts} qstats={qstats} day={today} schemeId={schemeId} start={start} />
       </motion.div>
       <div className="mt-3 grid gap-3 sm:grid-cols-2">

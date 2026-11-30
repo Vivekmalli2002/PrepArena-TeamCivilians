@@ -5,6 +5,7 @@ import { BookOpen, CalendarDays, House, Landmark, LayoutGrid } from "lucide-reac
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useApp, useHydrated } from "@/lib/store";
+import { ExamPopup } from "./ExamPopup";
 import { ThemeToggle } from "./ThemeToggle";
 import { cx } from "./ui";
 
@@ -68,6 +69,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
+      <ExamPopup />
       <main className="flex-1 px-4 pb-28 pt-3 sm:px-6 sm:pb-12">{children}</main>
 
       <nav

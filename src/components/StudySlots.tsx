@@ -1,16 +1,16 @@
 "use client";
 
-import { Check, MoonStar, Plus, Search, Sun } from "lucide-react";
+import { Check, MoonStar, Plus, Sun } from "lucide-react";
 import { useMemo, useState } from "react";
-import type { LoadedBank, TopicInfo } from "@/lib/bank";
+import { chaptersBank, type LoadedBank, type TopicInfo } from "@/lib/bank";
 import { DAY_TARGET, dayTotal, ROUND_LABEL, SLOT_ROUND_MAX, SLOTS, sleepAttempt, sleepQuiz, slotQuiz, slotState } from "@/lib/slots";
 import { scoreAttempt } from "@/lib/scoring";
 import type { Attempt, QStat, TestConfig } from "@/lib/types";
 import { Button, ButtonLink, Card, Sheet } from "./ui";
 
 /**
- * Five study slots a day. Before each study block the student picks the topic they are about to study and gets
- * 10 practice questions on it; a last round before sleep revises the day's mistakes.
+ * Five study slots a day. Before each study block the student chooses a subject and a chapter (two drop-downs, nothing is
+ * recommended) and gets 10 practice questions on it; a last round before sleep revises the day's mistakes.
  */
 export function StudySlots({
   bank,
@@ -28,32 +28,29 @@ export function StudySlots({
   start: (c: TestConfig | null) => void;
 }) {
   const [pick, setPick] = useState<number | null>(null);
-  const [query, setQuery] = useState("");
-  const [subject, setSubject] = useState("all");
+  const [subject, setSubject] = useState("");
   const [chosen, setChosen] = useState<TopicInfo | null>(null);
+  // Chapters (not every topic) are what the student picks from.
+  const chapters = useMemo(() => (bank ? chaptersBank(bank) : null), [bank]);
 
   const states = SLOTS.map((s) => slotState(attempts, day, s.id));
   const total = dayTotal(attempts, day);
   const sleep = sleepAttempt(attempts, day);
   const sleepCfg = bank ? sleepQuiz(attempts, day, schemeId, bank.isActive) : null;
 
-  const topics = useMemo(() => {
-    if (!bank) return [];
-    const q = query.trim().toLowerCase();
-    return bank.topics.filter((t) => t.qids.length > 0 && (subject === "all" || t.subject === subject) && (!q || t.name.toLowerCase().includes(q)));
-  }, [bank, query, subject]);
+  const topics = useMemo(() => (chapters && subject ? chapters.topics.filter((t) => t.subject === subject && t.qids.length > 0) : []), [chapters, subject]);
 
   const open = (slot: number) => {
     const st = states[slot - 1];
     // After study: same topic, fresh questions, no need to pick again.
-    if (st.topic && bank) {
-      const same = bank.topics.find((t) => t.name === st.topic);
+    if (st.topic && chapters) {
+      const same = chapters.topics.find((t) => t.name === st.topic);
       const cfg = same ? slotQuiz(same, attempts, qstats, day, slot, schemeId) : null;
       if (cfg) return start(cfg);
     }
-    const last = st.topic ? bank?.topics.find((t) => t.name === st.topic) ?? null : null;
+    const last = st.topic ? chapters?.topics.find((t) => t.name === st.topic) ?? null : null;
     setChosen(last);
-    setQuery("");
+    setSubject(last?.subject ?? "");
     setPick(slot);
   };
 
@@ -65,14 +62,12 @@ export function StudySlots({
     start(cfg);
   };
 
-  const subjectName = (id: string) => bank?.subjects.find((s) => s.id === id)?.name ?? id;
-
   return (
     <Card className="p-4">
       <div className="flex items-start justify-between gap-3">
         <div>
           <h3 className="font-display font-bold">Today&apos;s study slots</h3>
-          <p className="text-sm text-muted">Pick the topic you are about to study. 10 questions before you sit down and 10 after you get up, in five slots.</p>
+          <p className="text-sm text-muted">Choose the subject and chapter you are about to study. 10 questions before you sit down and 10 after you get up, in five slots.</p>
         </div>
         <div className="shrink-0 text-right">
           <div className="font-display text-xl font-bold">{total}</div>
@@ -115,7 +110,7 @@ export function StudySlots({
                       <Plus size={14} /> {ROUND_LABEL[1]}
                     </>
                   ) : (
-                    "Pick topic"
+                    "Choose chapter"
                   )}
                 </Button>
               ) : null}
@@ -144,55 +139,47 @@ export function StudySlots({
         </li>
       </ul>
 
-      <Sheet open={pick != null} onClose={() => setPick(null)} title={pick != null ? `${SLOTS[pick - 1].label}: choose a topic` : ""} wide>
-        <div className="flex gap-2">
-          <div className="relative flex-1">
-            <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" />
-            <input
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search a topic or chapter"
-              className="h-11 w-full rounded-2xl border border-hairline bg-glass pl-9 pr-3 text-sm outline-none focus:border-primary"
-            />
-          </div>
-          <select
-            value={subject}
-            onChange={(e) => setSubject(e.target.value)}
-            aria-label="Subject"
-            className="h-11 max-w-[45%] rounded-2xl border border-hairline bg-glass px-3 text-sm outline-none focus:border-primary"
-          >
-            <option value="all">All subjects</option>
-            {bank?.subjects.map((s) => (
-              <option key={s.id} value={s.id}>
-                {s.name}
-              </option>
-            ))}
-          </select>
+      <Sheet open={pick != null} onClose={() => setPick(null)} title={pick != null ? `${SLOTS[pick - 1].label}: choose subject and chapter` : ""}>
+        <div className="grid gap-3">
+          <label className="block">
+            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-faint">Subject</span>
+            <select
+              value={subject}
+              onChange={(e) => {
+                setSubject(e.target.value);
+                setChosen(null);
+              }}
+              aria-label="Subject"
+              className="h-12 w-full rounded-2xl border border-hairline bg-glass px-3 text-base outline-none focus:border-primary"
+            >
+              <option value="">Select subject</option>
+              {bank?.subjects.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="block">
+            <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-faint">Chapter</span>
+            <select
+              value={chosen && chosen.subject === subject ? chosen.name : ""}
+              onChange={(e) => setChosen(topics.find((t) => t.name === e.target.value) ?? null)}
+              disabled={!subject}
+              aria-label="Chapter"
+              className="h-12 w-full rounded-2xl border border-hairline bg-glass px-3 text-base outline-none focus:border-primary disabled:opacity-50"
+            >
+              <option value="">{subject ? "Select chapter" : "Choose a subject first"}</option>
+              {topics.map((t) => (
+                <option key={t.name} value={t.name}>
+                  {t.name} · {t.qids.length} Q
+                </option>
+              ))}
+            </select>
+          </label>
         </div>
-        <ul className="mt-3 grid max-h-[46dvh] grid-cols-[minmax(0,1fr)] gap-1.5 overflow-y-auto pr-1">
-          {topics.slice(0, 120).map((t) => {
-            const on = chosen?.name === t.name && chosen.subject === t.subject;
-            return (
-              <li key={`${t.subject}:${t.name}`}>
-                <button
-                  onClick={() => setChosen(t)}
-                  aria-pressed={on}
-                  className={`flex w-full items-center justify-between gap-3 rounded-2xl border px-3 py-2.5 text-left transition ${on ? "border-primary bg-primary-soft" : "border-hairline hover:border-primary/40"}`}
-                >
-                  <span className="min-w-0">
-                    <span className="block truncate text-sm font-semibold">{t.name}</span>
-                    <span className="block truncate text-xs text-muted">{subjectName(t.subject)}</span>
-                  </span>
-                  <span className="shrink-0 text-xs text-muted">{t.qids.length} Q</span>
-                </button>
-              </li>
-            );
-          })}
-          {topics.length === 0 && <li className="p-4 text-center text-sm text-muted">No topic matches. Try another word.</li>}
-          {topics.length > 120 && <li className="p-2 text-center text-xs text-muted">Showing 120 of {topics.length}. Search to narrow down.</li>}
-        </ul>
-        <Button className="mt-4 w-full" disabled={!chosen} onClick={go}>
-          <Sun size={16} /> {chosen ? `Start 10 questions before study · ${chosen.name}` : "Choose a topic first"}
+        <Button className="mt-5 w-full" disabled={!chosen || chosen.subject !== subject} onClick={go}>
+          <Sun size={16} /> {chosen && chosen.subject === subject ? "Start 10 questions before study" : "Choose a subject and chapter"}
         </Button>
       </Sheet>
     </Card>
