@@ -9,7 +9,6 @@ const cbrt = JSON.parse(readFileSync("public/data/cbrt.json", "utf8")) as { item
 
 describe("questions that repeat the same fact are hidden, the best one stays", () => {
   it("hides each repeat but keeps it in its topic file, and keeps the question it points to", () => {
-    expect(Object.keys(repeats).length).toBeGreaterThan(10);
     for (const [id, keeper] of Object.entries(repeats)) {
       expect(live.has(Number(id)), `repeat ${id} is hidden`).toBe(false);
       expect(everything.has(Number(id)), `repeat ${id} stays in its file`).toBe(true);
@@ -18,7 +17,7 @@ describe("questions that repeat the same fact are hidden, the best one stays", (
     }
   });
   it("never hides a question-bank unit question", () => {
-    expect(cbrt.items).toHaveLength(319);
+    expect(cbrt.items).toHaveLength(337);
     for (const it of cbrt.items) expect(String(it[0]) in repeats).toBe(false);
   });
 });

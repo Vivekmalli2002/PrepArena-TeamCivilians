@@ -17,7 +17,7 @@ let bank: LoadedBank;
 let byId: Map<number, Question>;
 beforeAll(async () => {
   bank = await loadBank();
-  byId = await loadQuestions(bank.topics.flatMap((t) => t.all));
+  byId = await loadQuestions([...bank.topicOf.keys()]); // every id, retired ones included
 });
 
 describe("scoring", () => {

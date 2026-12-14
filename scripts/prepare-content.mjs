@@ -254,6 +254,10 @@ const chapterOf = (subject, name) => {
 // The repeats are hidden as duplicates; they stay in their topic file so older results still open.
 const REPEATS_FILE = join(root, "data/repeats.json");
 const REPEATS = existsSync(REPEATS_FILE) ? JSON.parse(readFileSync(REPEATS_FILE, "utf8")) : {};
+// Subjects whose old questions are replaced by a new question bank (data/retired.json): every question whose source does not start with one of
+// `keepSources` is withdrawn (kept in its topic file, so old results still open, but never shown in practice).
+const RETIRED_FILE = join(root, "data/retired.json");
+const RETIRED = existsSync(RETIRED_FILE) ? JSON.parse(readFileSync(RETIRED_FILE, "utf8")) : {};
 const HOLD = new Set(["source-only", "conflict-trusted-explanation", "key-overridden-by-science", "time-sensitive", "source-key-as-printed"]);
 // Symbol-font glyphs come through PDF text as private-use code points (U+F0xx/U+F8xx) that browsers draw as boxes.
 const GREEK_LO = "αβχδεφγηιϕκλμνοπθρστυϖωξψζ";
@@ -303,6 +307,7 @@ if (existsSync(DATA)) {
       if (d.flag && /^(resolved|stem-corrected|supported|solution)/.test(d.keyCheck ?? "")) q.revised = d.flag;
       structured.push(q);
       if (d.qb) QB.set(q.id, d.qb);
+      if (d.qb?.pyq) q.pyq = true;
       subjectOf.set(q.id, d.subjectId ?? subj);
       unitOf.set(q.id, Number.isInteger(d.unit) ? d.unit : (TOPIC_UNIT[q.topic] ?? null));
       if (GS_TOPICS[d.id]) q.topic = GS_TOPICS[d.id];
@@ -385,9 +390,13 @@ for (const q of all) {
   }
 }
 
+for (const q of all) {
+  const r = RETIRED[subjectOf.get(q.id)];
+  if (r && !r.keepSources.some((p) => (q.source ?? "").startsWith(p))) quarantine[q.id] ??= r.note;
+}
 for (const [id, keeper] of Object.entries(REPEATS)) if (!quarantine[id] && !duplicateOf[id]) duplicateOf[id] = keeper;
 
-const version = createHash("sha256").update(rawText).update(fixText).update(authoredText.join("")).update(structuredText.join("")).update(JSON.stringify(NUMERICALS)).update(JSON.stringify(GS_TOPICS)).update(JSON.stringify(ENV_TOPICS)).update(JSON.stringify(SUBJECT_TOPICS)).update(JSON.stringify(CHAPTER_RULES)).update(JSON.stringify(REPEATS)).update("stem-cleanup-v2").digest("hex").slice(0, 12);
+const version = createHash("sha256").update(rawText).update(fixText).update(authoredText.join("")).update(structuredText.join("")).update(JSON.stringify(NUMERICALS)).update(JSON.stringify(GS_TOPICS)).update(JSON.stringify(ENV_TOPICS)).update(JSON.stringify(SUBJECT_TOPICS)).update(JSON.stringify(CHAPTER_RULES)).update(JSON.stringify(REPEATS)).update(JSON.stringify(RETIRED)).update("stem-cleanup-v2").digest("hex").slice(0, 12);
 const slug = (s) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const byTopic = new Map();
 for (const q of all) {

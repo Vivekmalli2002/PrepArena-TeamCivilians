@@ -122,7 +122,7 @@ export function OmrConsole({ session, byId }: { session: Session; byId: Map<numb
                 <div className="flex gap-3">
                   <span className="font-display text-lg font-bold">{i + 1}.</span>
                   <div className="min-w-0 flex-1">
-                    <QuestionText text={q.question} className="text-base" />
+                    <QuestionText pyq={q.pyq} text={q.question} className="text-base" />
                     {q.image && (
                       // eslint-disable-next-line @next/next/no-img-element
                       <img src={q.image} alt="Figure for the question" className="mt-2 max-h-64 rounded-xl" />

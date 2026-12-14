@@ -12,7 +12,7 @@ describe("topics are grouped into a short list of book-style chapters", () => {
     expect(ch.topics.length).toBeLessThan(220);
     // the general-studies subjects, where the clutter was, shrink the most
     const gs = (list: { subject: string }[]) => list.filter((t) => ["polity", "history", "geography", "economy", "scitech", "society", "current", "mental", "env", "numericals"].includes(t.subject)).length;
-    expect(gs(bank.topics)).toBeGreaterThan(450);
+    expect(gs(bank.topics)).toBeGreaterThan(400);
     expect(gs(ch.topics)).toBeLessThan(110);
   });
   it("keeps every question and never repeats a chapter name", () => {
@@ -23,14 +23,15 @@ describe("topics are grouped into a short list of book-style chapters", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
   it("gives each general-studies subject about 3–12 chapters, with the former topics as sub-topics", () => {
-    for (const s of ["polity", "history", "geography", "economy", "scitech", "society", "current", "mental", "env"]) {
+    for (const s of ["history", "geography", "economy", "scitech", "society", "current", "mental", "env"]) {
       const own = ch.topics.filter((t) => t.subject === s);
       expect(own.length, s).toBeGreaterThanOrEqual(3);
       expect(own.length, s).toBeLessThanOrEqual(14);
       for (const t of own) if (bank.topics.filter((x) => x.subject === s && x.chapter === t.name).length > 1) expect(t.subtopics.reduce((n, x) => n + x.qids.length, 0)).toBe(t.count);
     }
+    // Polity's old questions were retired (data/retired.json); only the new Unit 10 question bank is live
     const polity = ch.topics.filter((t) => t.subject === "polity").map((t) => t.name);
-    expect(polity[0]).toBe("Constitution: making, features & rights");
+    expect(polity).toEqual(["Amendments & local government"]);
     expect(ch.topics.find((t) => t.name === "Ancient India")!.subtopics.some((s) => s.name === "Mauryan Empire & Ashoka")).toBe(true);
     expect(ch.topics.find((t) => t.name === "Physics")!.subtopics.length).toBeGreaterThan(5);
   });

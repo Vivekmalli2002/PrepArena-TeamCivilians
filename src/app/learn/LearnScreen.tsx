@@ -183,7 +183,7 @@ function Flashcards({ bank: rawBank, bookmarks, due }: { bank: LoadedBank; bookm
                     </p>
                     {!flipped ? (
                       <>
-                        <QuestionText text={q.question} className="mt-3" />
+                        <QuestionText pyq={q.pyq} text={q.question} className="mt-3" />
                         <ol className="mt-4 space-y-2">
                           {q.options.map((o, i) => (
                             <li key={i} className="flex gap-2.5">

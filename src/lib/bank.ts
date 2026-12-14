@@ -90,9 +90,11 @@ export function chaptersBank(bank: LoadedBank): LoadedBank {
 }
 
 export function indexBank(raw: Omit<BankIndex, "topics"> & { topics: Omit<TopicInfo, "count">[] }): LoadedBank {
-  const topics = raw.topics.map((t) => ({ ...t, count: t.qids.length }));
+  const every = raw.topics.map((t) => ({ ...t, count: t.qids.length }));
   const topicOf = new Map<number, TopicInfo>();
-  for (const t of topics) for (const id of t.all) topicOf.set(id, t);
+  // a topic whose questions were all retired is not offered for practice, but its ids still resolve (old results)
+  for (const t of every) for (const id of t.all) topicOf.set(id, t);
+  const topics = every.filter((t) => t.count > 0);
   const allActive = topics.flatMap((t) => t.qids);
   const active = new Set(allActive);
   return { ...raw, topics, topicOf, allActive, isActive: (id) => active.has(id) };
