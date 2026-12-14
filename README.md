@@ -182,3 +182,7 @@ The questions come from the unit PDFs of the "YUDDAM 2027 / Last Minute IAS" que
 3. `node scripts/prepare-content.mjs` publishes them: the questions join the normal bank (e.g. under Polity → Panchayati Raj) and `public/data/cbrt.json` lists them for the CBRT screen.
 
 Unit questions are never hidden as duplicates of older questions, so a unit always practises in full.
+
+## Hiding repeated questions
+
+`scripts/extract/concept_repeats.py` finds questions that test the same fact in other words (TF-IDF similarity of the stem plus the correct answer) and hides all but the best of each group: question-bank units first, then our own APPSC-pattern questions, then Shyam Group-2 mocks, then the rest, preferring the fullest explanation. `--apply` writes `data/repeats.json` (hidden id → kept id); `scripts/prepare-content.mjs` marks them "duplicate" (still in the topic file, so old results open). Without `--apply` it only reports how many each subject would lose. Question-bank unit questions are never hidden. Applied so far: Polity (threshold 0.5).
