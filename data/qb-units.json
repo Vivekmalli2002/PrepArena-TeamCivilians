@@ -34,5 +34,77 @@
     "chapterNo": 95
    }
   }
+ },
+ "polity-unit6": {
+  "subjectId": "polity",
+  "subjectName": "Indian Constitution, Polity & Welfare",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "index": true
+ },
+ "polity-unit7": {
+  "subjectId": "polity",
+  "subjectName": "Indian Constitution, Polity & Welfare",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "index": true
+ },
+ "polity-unit8": {
+  "subjectId": "polity",
+  "subjectName": "Indian Constitution, Polity & Welfare",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "index": true
+ },
+ "polity-unit9": {
+  "subjectId": "polity",
+  "subjectName": "Indian Constitution, Polity & Welfare",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "index": true,
+  "partChapters": [
+   [
+    "Foreign policy now",
+    [
+     89
+    ]
+   ],
+   [
+    "Neighbourhood, security",
+    [
+     89
+    ]
+   ],
+   [
+    "Elections 2024",
+    [
+     81,
+     82
+    ]
+   ],
+   [
+    "Jammu and Kashmir and Ladakh after 2019",
+    [
+     41,
+     78
+    ]
+   ]
+  ]
  }
 }

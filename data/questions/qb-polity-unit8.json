@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "QB-polity-unit8-001",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "The Parliament can make laws on subjects enumerated in the State list in the following conditions A. On the request of two or more States. B. The Rajya Sabha passes a resolution with at least two-thirds of the members present and voting, authorizing the Parliament to make laws on the subject in the national interest. C. Proclamation of International Agreements. D. The Lok Sabha passes a resolution with at least two-thirds of the members present and voting, authorizing the Parliament to make laws on the subject in the national interest.",
+  "options": [
+   "A, B, C and D",
+   "A, B and D only",
+   "A, B and C only",
+   "A and C only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement D is wrong. It says the Lok Sabha passes the resolution. In fact, under Article 249 only the Rajya Sabha, which represents the States, can pass a resolution by two-thirds of the members present and voting to let Parliament legislate on a State subject in the national interest.\n\nStatements A, B and C are correct. Article 252 allows Parliament to legislate when two or more State legislatures pass resolutions requesting it, and Article 253 allows Parliament to make any law to implement international treaties, agreements and conventions. The other situations are a National Emergency (Article 250) and President's Rule.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q1 · PYQ APPSC G2 Mains 2025 · Q97",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-002",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Which of the following statements is/are correct? A. Residuary powers of legislation are included in Article 248 of the Constitution of India. B. The Union Parliament has exclusive powers over any item not covered in the State or Concurrent Lists.",
+  "options": [
+   "Only A",
+   "Only B",
+   "Both A and B",
+   "None"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both statements are correct.\n\nArticle 248 gives Parliament exclusive power to make laws on any matter not listed in the State List or the Concurrent List, including taxes not mentioned there. Entry 97 of the Union List repeats this. In the United States and Australia the residuary power is with the states, while India followed Canada in giving it to the Centre. Whether a matter is residuary is finally decided by the courts.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q2 · PYQ APPSC G2 Mains 2025 · Q103",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-003",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Match List-I (Subject) with List-II (List). a. Organisation of High Courts — i. Concurrent List b. Taxes on Mineral Rights — ii. Union List c. Education — iii. State List",
+  "options": [
+   "a-ii, b-iii, c-i",
+   "a-iii, b-ii, c-i",
+   "a-ii, b-i, c-iii",
+   "a-i, b-ii, c-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct matching is a-ii, b-iii, c-i.\n\nThe constitution and organisation of High Courts is in the Union List. Taxes on mineral rights, subject to limits imposed by Parliament, are in the State List. Education was moved from the State List to the Concurrent List by the 42nd Amendment of 1976, along with forests, weights and measures, protection of wild animals and birds, and administration of justice.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q3 · PYQ APPSC G2 Mains 2025 · Q110",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-004",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements in connection with the distribution of tax revenues between the Centre and the States: I. The proceeds of the surcharges that are levied on taxes and duties referred to in Article 269 and Article 270 of the Constitution of India, would be shared between the Centre and the States. II. Article 268A and Article 272 of the Constitution of India were both repealed by same Constitutional Amendment Act. III. Tax on the sale of petroleum crude is levied by the Centre but collected by the States. IV. The net proceeds of tax categories that are falling under Article 269 of the Constitution of India, do not form a part of the Consolidated Fund of India. Which of the above statement/statements is/are valid?",
+  "options": [
+   "II and IV",
+   "Only IV",
+   "Only III",
+   "I and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only Statement IV is valid. The net proceeds of taxes under Article 269 (levied and collected by the Centre but assigned to the States, such as taxes on inter-State sale and consignment of goods) are not part of the Consolidated Fund of India.\n\nStatement I is wrong because surcharges under Article 271 go exclusively to the Centre and are not shared with the States.\n\nStatement II is wrong because Article 272 was repealed by the 80th Amendment of 2000, while Article 268-A was repealed by the 101st Amendment of 2016.\n\nStatement III is wrong because tax on the sale of petroleum crude is outside GST and is levied by the States themselves under the State List; it is not a Central tax collected by States.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q4 · PYQ APPSC G1 Prelims 2023 · Q38",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-005",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Which entry of the Union List deals with institutions for scientific or technical education financed by the Government of India, wholly or in part, and declared by Parliament by law to be institutions of national importance? (The 2022 booklet shows only the keyed answer; the other options are reconstructed.)",
+  "options": [
+   "Entry 63",
+   "Entry 64",
+   "Entry 65",
+   "Entry 66"
+  ],
+  "answerIndex": 1,
+  "explanation": "The official key gives Entry 64 of the Union List.\n\nNearby entries are also asked: Entry 63 covers Banaras Hindu University, Aligarh Muslim University, Delhi University and other institutions declared to be of national importance; Entry 65 covers Union agencies for professional, vocational or technical training and promotion of research; and Entry 66 covers coordination and determination of standards in higher education and research.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q5 · PYQ APPSC G1 Prelims 2022 · Q42",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-006",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Which of the following statements, with reference to the Legislative relations in Constitution between the Union and the States, is/are correct? 1. The Union Government has exclusive powers to make laws on any matter mentioned in the Union List. 2. The State Legislature has exclusive powers to make laws on any matter mentioned in the State list. 3. In case of a conflict between the Union and State laws on a subject in the Concurrent List, the Union law always prevails.",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only Statement 1 is correct. Parliament has exclusive power over the Union List.\n\nStatement 2 is wrong because the State power over the State List is \"exclusive\" only in normal times; Parliament can legislate on State subjects under Articles 249, 250, 252, 253 and 356.\n\nStatement 3 is wrong because the Union law does not \"always\" prevail. Under Article 254(2), if a State law on a Concurrent subject is reserved for the President and gets his assent, the State law prevails in that State, though Parliament can later override it.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q6 · PYQ NTR UHS JA 2025 · Q106",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 6,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-007",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Which of the following statements is correct regarding the mutual delegation of functions between the Centre and the States?",
+  "options": [
+   "The Centre can delegate its Legislative powers to a State only with the previous consent of the State Government.",
+   "The President of India has the authority to delegate the executive functions of the Central Government to a State Government, even without the consent of the State.",
+   "The Governor of a state has the power to delegate any of the state's executive functions to the Central Government.",
+   "The Sarkaria Commission in 1988 recommended that a state legislature should not delegate its executive functions to the Central Government without acquiring the consent of the Centre."
+  ],
+  "answerIndex": 2,
+  "explanation": "The third statement is correct according to the key. Under Article 258-A, the Governor may, with the consent of the Central government, entrust to it any of the executive functions of the State.\n\nThe first statement is wrong because the distribution of legislative powers is rigid; one level cannot delegate its legislative powers to the other.\n\nThe second statement is wrong because under Article 258(1) the President can entrust Central executive functions to a State only with the consent of the State government. (Parliament, under Article 258(2), can do so without consent.)\n\nThe fourth statement wrongly attributes a recommendation to the Sarkaria Commission.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q7 · PYQ NTR UHS JA 2025 · Q114",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-008",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "With respect to the Indian federalism, which of the following statements about the 'Doctrine of Territorial Nexus' is correct?",
+  "options": [
+   "The Doctrine of Territorial Nexus has been used in the cases to decide questions of competency to enact a law.",
+   "The Doctrine of Territorial Nexus is based on the concept of equity and fairness in legal proceedings.",
+   "The doctrine implies that what cannot be done directly should not be done indirectly.",
+   "It determines the scope of state legislatures' extra-territorial power to enact laws."
+  ],
+  "answerIndex": 3,
+  "explanation": "The fourth statement is correct. Article 245 says Parliament can make laws for the whole or any part of India, and its laws are not invalid because they have extra-territorial operation. A State law, however, is valid outside the State only if there is a sufficient territorial nexus between the State and the object of the law. This was applied in State of Bombay v. R.M.D. Chamarbaugwala (1957).\n\nThe first option describes the doctrine of pith and substance; the third describes the doctrine of colourable legislation; and the second is not a doctrine of this kind.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q8 · PYQ NTR UHS JA 2025 · Q115",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 8,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-009",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "In the context of Indian polity, which of the following statements about the Union List is INCORRECT?",
+  "options": [
+   "Central sector schemes are mainly formulated on subjects from the Union List.",
+   "The Constitution divided the powers between the Centre and the states in terms of the Union List, State List, and Concurrent List in the Seventh Schedule.",
+   "The Union List includes subjects like Cyber Laws, Agriculture, Agricultural land, Forests, and Trade Unions.",
+   "The Union List has more subjects as compared to the State List."
+  ],
+  "answerIndex": 2,
+  "explanation": "The third statement is incorrect. Agriculture and agricultural land are in the State List, while forests and trade unions are in the Concurrent List. Cyber laws are not named in any list; they are made by Parliament under its residuary and Union List powers.\n\nThe other statements are correct. The Union List (98 subjects) has more subjects than the State List (59 subjects).",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q9 · PYQ NTR UHS JA 2025 · Q116",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-010",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Match the Article with the situation in which Parliament can legislate on State List subjects: Article Situation a. Article 249 i. To implement international agreements b. Article 250 ii. Rajya Sabha resolution in the national interest c. Article 252 iii. During a National Emergency d. Article 253 iv. Resolution of two or more State legislatures Codes:",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "Under Article 249, the Rajya Sabha passes a resolution by two-thirds of the members present and voting.\n\nThe resolution remains in force for one year and can be renewed any number of times, but not more than one year at a time. Laws made under it cease six months after the resolution ends.\n\nUnder Article 250, Parliament can legislate on State subjects while a National Emergency is in operation; such laws cease six months after the emergency ends.\n\nUnder Article 252, a law made at the request of two or more States applies only to those States, and other States may adopt it later by resolution. Only Parliament can amend or repeal such a law. Examples include the Wild Life (Protection) Act, 1972 and the Water (Prevention and Control of Pollution) Act, 1974.\n\nUnder Article 253, Parliament can legislate on any subject to implement international treaties, such as the United Nations (Privileges and Immunities) Act, 1947 and the Geneva Conventions Act, 1960.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q10 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 10,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-011",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements about a law made by Parliament under Article 252: 1. It applies only to the States that passed the resolution requesting it. 2. Other States can adopt it afterwards by passing a similar resolution. 3. The State legislatures that requested it can amend or repeal it. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 3 is wrong. It says the requesting States can amend or repeal the law. In fact, once two or more States have surrendered the subject by their resolutions, the law can be amended or repealed only by Parliament, not by the State legislatures.\n\nStatements 1 and 2 are correct. By passing the resolution, the State loses its power to legislate on that subject, which is treated as removed from the State List for that State.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-012",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements about the reservation of State bills: 1. The Governor can reserve certain State bills for the consideration of the President. 2. The President enjoys an absolute veto over such bills. 3. A State law on a Concurrent subject that is repugnant to a Central law prevails in that State if it was reserved and received the President's assent. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "1, 2 and 3",
+   "1 and 3 only",
+   "2 and 3 only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three statements are correct.\n\nUnder Article 200 the Governor can reserve State bills, and under Article 201 the President can withhold assent even after the bill is reconsidered by the State legislature, so he has an absolute veto over them.\n\nUnder Article 254(2), a reserved State law on a Concurrent subject that gets the President's assent prevails in that State, but Parliament can later override it by a fresh law on the same matter. Bills on certain subjects, such as restrictions on trade under Article 304(b), need the President's previous sanction before introduction.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q12 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 12,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-013",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements about administrative relations: 1. Article 256 obliges every State to exercise its executive power so as to ensure compliance with laws made by Parliament. 2. Under Article 257, the Centre can give directions to a State on the construction and maintenance of means of communication of national or military importance. 3. Under Article 365, if a State fails to comply with Central directions, the President may hold that a situation has arisen in which the government of the State cannot be carried on according to the Constitution. Which of the above is/are correct?",
+  "options": [
+   "1, 2 and 3",
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three statements are correct.\n\nThe Centre can also direct States on protecting railways within their territory, on mother-tongue instruction at the primary stage for linguistic minorities (Article 350-A), and on welfare schemes for Scheduled Tribes. Non-compliance with such directions can lead to President's Rule under Article 365.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q13 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 13,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-014",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements about the All-India Services: 1. Article 312 empowers Parliament to create new All-India Services if the Rajya Sabha passes a resolution to that effect. 2. At present there are three All-India Services: the IAS, the IPS and the Indian Forest Service. 3. The Indian Forest Service was created in 1966. 4. All-India Service officers are recruited and trained by the States. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement 4 is wrong. It says the States recruit and train All-India Service officers. In fact, they are recruited and trained by the Central government and allotted to State cadres. The Centre has ultimate control over them, while the States have immediate control.\n\nStatements 1, 2 and 3 are correct. The IAS and IPS were recognised as All-India Services in the Constitution in 1950, and the Indian Forest Service was created in 1966. The Rajya Sabha resolution needs a two-thirds majority of members present and voting.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q14 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 14,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-015",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Match the Article with the category of tax: Article Category List-I a. Article 268 b. Article 269 c. Article 270 d. Article 271 List-II i. Levied and collected by the Centre but assigned to the States, such as taxes on inter-State sale of goods ii. Levied by the Centre but collected and appropriated by the States, such as stamp duties iii. Surcharges on taxes, exclusively for the Centre iv. Levied and collected by the Centre and distributed between the Centre and the States",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Under Article 268, duties such as stamp duties on bills of exchange and cheques are levied by the Centre but collected and kept by the States.\n\nUnder Article 269, taxes on the sale and consignment of goods in inter-State trade are levied and collected by the Centre but assigned to the States; they do not form part of the Consolidated Fund of India.\n\nUnder Article 270, all taxes and duties in the Union List (except those under Articles 268, 269 and 269-A, surcharges and cesses) are distributed between the Centre and the States on the Finance Commission's recommendation. This scheme was introduced by the 80th Amendment of 2000 on the basis of the 10th Finance Commission's report.\n\nUnder Article 271, Parliament can levy surcharges on certain taxes, and their proceeds go only to the Centre.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-016",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements about grants-in-aid: 1. Statutory grants under Article 275 are charged on the Consolidated Fund of India and are given on the recommendation of the Finance Commission. 2. Discretionary grants under Article 282 can be given by both the Centre and the States for any public purpose. 3. Discretionary grants form the smaller part of Central transfers to States. Which of the above is/are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement 3 is wrong. It says discretionary grants are smaller. In fact, Laxmikanth notes that discretionary grants under Article 282 have formed the larger part of Central grants to States, which is why critics said the Finance Commission's role was reduced.\n\nStatements 1 and 2 are correct. Article 275 grants go to States in need of assistance, and specific grants are also given for the welfare of Scheduled Tribes and for raising the level of administration of Scheduled Areas.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q16 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 16,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-017",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements about borrowing: 1. The Central government can borrow within or outside India on the security of the Consolidated Fund of India, within limits fixed by Parliament. 2. A State government can borrow outside India. 3. A State that is indebted to the Centre must take the Centre's consent before raising a fresh loan. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 3 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement 2 is wrong. It says a State can borrow outside India. In fact, under Article 293 a State can borrow only within India; it cannot borrow from abroad.\n\nStatements 1 and 3 are correct. Article 292 covers Central borrowing, and Article 293 requires the Centre's consent if the State still owes money to the Centre. Parliament has passed the Fiscal Responsibility and Budget Management Act, 2003 to limit Central borrowing.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q17 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 17,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-018",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Which of the following statements about the Goods and Services Tax under the 101st Amendment Act, 2016 are correct? 1. Article 246-A gives Parliament and the State legislatures concurrent power to make laws on GST. 2. Parliament alone can make laws on GST in inter-State trade, under Article 269-A. 3. Petroleum crude, diesel, petrol, natural gas and aviation turbine fuel are outside GST until the GST Council recommends otherwise. 4. Alcoholic liquor for human consumption is within GST. Select the correct answer:",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 1,
+  "explanation": "Item 4 is wrong. Alcoholic liquor for human consumption is kept completely outside GST by the Constitution itself, and States continue to tax it.\n\nItems 1, 2 and 3 are correct. GST came into force on 1 July 2017. The five petroleum products are constitutionally within GST but will be taxed under it only from a date recommended by the GST Council.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q18 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 18,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-019",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+  "unit": null,
+  "question": "Consider the following statements about the 16th Finance Commission: 1. It was chaired by Dr. Arvind Panagariya, a former Vice-Chairman of NITI Aayog. 2. Its report for 2026–31 was tabled in Parliament on 1 February 2026. 3. It raised the States' share in the divisible pool of Central taxes from 41 per cent to 50 per cent. 4. Contribution to GDP was introduced as a new criterion for horizontal devolution. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 3 is wrong. It says the share was raised to 50 per cent. In fact, the 16th Finance Commission retained the States' share at 41 per cent, the same as the 15th Finance Commission, even though many States had asked for 50 per cent. The government accepted this recommendation.\n\nStatements 1, 2 and 4 are correct. The report covers 2026–27 to 2030–31. The horizontal criteria include income distance, population (2011 census), demographic performance, area, forest cover and the new criterion of contribution to GDP. The report was laid with an Action Taken Memorandum under Article 281.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q19 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part 1 · Legislative, administrative and financial relations (Chapter 15)",
+   "no": 19,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-020",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 45 · Inter-State Relations (LK 16)",
+  "subtopic": "Part 2 · Inter-State relations (Chapter 16)",
+  "unit": null,
+  "question": "Consider the following statements about inter-State water disputes: 1. Article 262 empowers Parliament to provide for the adjudication of disputes over inter-State rivers. 2. Parliament may by law exclude the jurisdiction of the Supreme Court over such disputes. 3. Parliament has enacted the Inter-State River Water Disputes Act, 1956 and the River Boards Act, 1956. 4. A tribunal's decision under the 1956 Act is advisory and can be appealed in the High Court. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2 and 3 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 4 is wrong. It says the tribunal's decision is advisory. In fact, the Inter-State River Water Disputes Act provides that the tribunal's decision is final and binding on the parties, and courts other than in the manner allowed cannot interfere; after a 2002 amendment, the decision has the same force as an order of the Supreme Court once published.\n\nStatements 1, 2 and 3 are correct. Under the 1956 Act the Central government sets up an ad hoc tribunal at the request of a State.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q20 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 45 · Inter-State Relations (LK 16)",
+   "chapterNo": 45,
+   "part": "Part 2 · Inter-State relations (Chapter 16)",
+   "no": 20,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-021",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 45 · Inter-State Relations (LK 16)",
+  "subtopic": "Part 2 · Inter-State relations (Chapter 16)",
+  "unit": null,
+  "question": "Match the water disputes tribunal with the States party to it: Tribunal States List-I a. Krishna Water Disputes Tribunal (2004) i. Andhra Pradesh and Odisha b. Godavari Water Disputes Tribunal (1969) ii. Goa, Karnataka and Maharashtra c. Mahadayi Water Disputes Tribunal (2010) d. Vansadhara Water Disputes Tribunal (2010) List-II iii. Maharashtra, Karnataka, Andhra Pradesh and Telangana iv. Maharashtra, Karnataka, Andhra Pradesh, Madhya Pradesh and Odisha",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-iv, c-iii, d-i",
+   "a-iii, b-iv, c-ii, d-i"
+  ],
+  "answerIndex": 3,
+  "explanation": "The second Krishna Water Disputes Tribunal (2004) covers Maharashtra, Karnataka and Andhra Pradesh, and after 2014 Telangana as well.\n\nThe Godavari Water Disputes Tribunal (1969) covered Maharashtra, Karnataka, Andhra Pradesh, Madhya Pradesh and Odisha.\n\nThe Mahadayi (Mandovi) Water Disputes Tribunal (2010) covers Goa, Karnataka and Maharashtra.\n\nThe Vansadhara Water Disputes Tribunal (2010) covers Andhra Pradesh and Odisha.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q21 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 45 · Inter-State Relations (LK 16)",
+   "chapterNo": 45,
+   "part": "Part 2 · Inter-State relations (Chapter 16)",
+   "no": 21,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-022",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 45 · Inter-State Relations (LK 16)",
+  "subtopic": "Part 2 · Inter-State relations (Chapter 16)",
+  "unit": null,
+  "question": "Consider the following statements about the Inter-State Council: 1. It was set up in 1990 by a Presidential Order under Article 263. 2. It is chaired by the Prime Minister and includes the Chief Ministers of all States and of Union Territories with legislatures. 3. Its recommendations are binding on the Centre and the States. 4. A Standing Committee of the Council is chaired by the Union Home Minister. Which of the above are correct?",
+  "options": [
+   "1, 2 and 4 only",
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement 3 is wrong. It says the recommendations are binding. In fact, the Inter-State Council is a recommendatory body; its decisions are not binding.\n\nStatements 1, 2 and 4 are correct. The Council also includes administrators of Union Territories without legislatures, Governors of States under President's Rule, and six Union Cabinet Ministers including the Home Minister. It must meet at least three times a year, in camera, and decisions are taken by consensus. Separately, the President can set up councils for specific fields, such as the Central Council of Health.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q22 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 45 · Inter-State Relations (LK 16)",
+   "chapterNo": 45,
+   "part": "Part 2 · Inter-State relations (Chapter 16)",
+   "no": 22,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-023",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 45 · Inter-State Relations (LK 16)",
+  "subtopic": "Part 2 · Inter-State relations (Chapter 16)",
+  "unit": null,
+  "question": "Consider the following statements about the Zonal Councils: 1. They are constitutional bodies created under Article 263. 2. They were set up under the States Reorganisation Act, 1956, and there are five of them. 3. The Union Home Minister is the common chairman of all five Zonal Councils. 4. Andhra Pradesh and Telangana are members of the Southern Zonal Council. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3 only",
+   "1, 2, 3 and 4",
+   "2, 3 and 4 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement 1 is wrong. It says the Zonal Councils are constitutional bodies. In fact, they are statutory bodies created by the States Reorganisation Act, 1956; they are advisory only.\n\nStatements 2, 3 and 4 are correct. The Chief Ministers of the member States act as vice-chairman by rotation, each for one year. The Southern Zonal Council comprises Andhra Pradesh, Karnataka, Kerala, Tamil Nadu, Telangana and Puducherry. The North-Eastern Council was created separately by the North-Eastern Council Act, 1971.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q23 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 45 · Inter-State Relations (LK 16)",
+   "chapterNo": 45,
+   "part": "Part 2 · Inter-State relations (Chapter 16)",
+   "no": 23,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-024",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 45 · Inter-State Relations (LK 16)",
+  "subtopic": "Part 2 · Inter-State relations (Chapter 16)",
+  "unit": null,
+  "question": "Consider the following statements about inter-State comity and trade: 1. Under Article 261, full faith and credit is to be given throughout India to public acts, records and judicial proceedings of the Centre and every State. 2. Final judgments of civil courts in any part of India can be executed anywhere in India. 3. Under Article 301, trade, commerce and intercourse throughout India are free, but Parliament can impose restrictions in the public interest. 4. A State can impose reasonable restrictions on trade in the public interest only after getting the President's prior sanction for the bill. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All four statements are correct.\n\nArticle 261 applies to civil judgments only, not criminal ones. Articles 302 to 305 allow restrictions on the freedom of trade, and Article 304(b) requires the President's previous sanction for a State bill imposing such restrictions. Article 307 lets Parliament appoint an authority to carry out these provisions; no such authority has been set up so far.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q24 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 45 · Inter-State Relations (LK 16)",
+   "chapterNo": 45,
+   "part": "Part 2 · Inter-State relations (Chapter 16)",
+   "no": 24,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-025",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 46 · Election Commission (LK 43)",
+  "subtopic": "Part 1 · Election Commission (Chapter 43)",
+  "unit": null,
+  "question": "Which of the following statement(s) is/are true relating to Election Commission of India? A. The Election Commission of India is a three member Body. B. The Chief Election Commissioner is appointed by the Chief Justice of the Supreme Court of India. C. Election Commission of India is a Constitutional Body.",
+  "options": [
+   "A and B",
+   "A and C",
+   "B and C",
+   "A, B and C"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement B is wrong. It says the Chief Justice appoints the Chief Election Commissioner. In fact, the Chief Election Commissioner and the Election Commissioners are appointed by the President. Since the 2023 Act, the President acts on the recommendation of a Selection Committee of the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the Prime Minister.\n\nStatements A and C are correct. The Election Commission is a constitutional body under Article 324 and has been a three-member body since 1993 (it was briefly multi-member in 1989–90).",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q25 · PYQ APPSC G2 Mains 2025 · Q120",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 46 · Election Commission (LK 43)",
+   "chapterNo": 46,
+   "part": "Part 1 · Election Commission (Chapter 43)",
+   "no": 25,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-026",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 46 · Election Commission (LK 43)",
+  "subtopic": "Part 1 · Election Commission (Chapter 43)",
+  "unit": null,
+  "question": "Consider the following statements with reference to the Election Commission of India: I. The Constitution of India has debarred the retiring Election Commissioners from any further appointment by the government. II. In 'Anoop Baranwal Case' (2023), the Supreme Court has directed the Government to treat the Regional Commissioners on par with the Election Commissioners (other than the Chief Election Commissioner), as far as removal from office is concerned. III. Since its inception, the Election Commission had functioned as a multi-member body. IV. The power of superintendence, direction and control of elections to the office of Vice- President of India is vested in the Election Commission. Which of the above statement/statements is/are valid?",
+  "options": [
+   "II and III",
+   "Only IV",
+   "Only II",
+   "I, II and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only Statement IV is valid. Article 324 vests in the Election Commission the superintendence, direction and control of elections to Parliament, State legislatures and the offices of President and Vice-President.\n\nStatement I is wrong because the Constitution does not debar retiring Election Commissioners from further government appointment; Laxmikanth lists this as a flaw.\n\nStatement II is wrong because the Anoop Baranwal judgment dealt with the procedure for appointing the Chief Election Commissioner and Election Commissioners, not with Regional Commissioners.\n\nStatement III is wrong because the Commission was a single-member body from 1950 to October 1989, and became a three-member body permanently only from October 1993.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q26 · PYQ APPSC G1 Prelims 2023 · Q36",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 46 · Election Commission (LK 43)",
+   "chapterNo": 46,
+   "part": "Part 1 · Election Commission (Chapter 43)",
+   "no": 26,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-027",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 46 · Election Commission (LK 43)",
+  "subtopic": "Part 1 · Election Commission (Chapter 43)",
+  "unit": null,
+  "question": "The powers of the Election Commission include which of the following? I. The Election Commission takes decisions on every aspect of conduct and control of elections from the announcement of elections to the declaration of results. II. During the election period, the Election Commission can order the Government to dismiss some government officials. III. When on election duty, Government officers work under the control of the Election Commission. (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives I and III only.\n\nStatement II is wrong because the Commission cannot order the government to dismiss officials. It can direct transfers of officials and recommend disciplinary action, but dismissal is for the appointing authority.\n\nStatements I and III are correct. From the announcement of the schedule to the declaration of results, the Commission controls every aspect of elections, and officers on election duty are deemed to be on deputation to it and work under its control.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q27 · PYQ APPSC G1 Prelims 2022 · Q36",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 46 · Election Commission (LK 43)",
+   "chapterNo": 46,
+   "part": "Part 1 · Election Commission (Chapter 43)",
+   "no": 27,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-028",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 46 · Election Commission (LK 43)",
+  "subtopic": "Part 1 · Election Commission (Chapter 43)",
+  "unit": null,
+  "question": "With reference to the Election Commission of India, which Article of the Indian Constitution empowers the Election Commission of India with the power of superintendence, direction and control of conducting the elections to the Lok Sabha and State Legislative Assemblies?",
+  "options": [
+   "Article 280",
+   "Article 314",
+   "Article 326",
+   "Article 324"
+  ],
+  "answerIndex": 3,
+  "explanation": "Article 324 vests the superintendence, direction and control of elections in the Election Commission.\n\nArticle 280 deals with the Finance Commission, Article 326 with adult suffrage, and Article 314 was a provision about officers of the former Secretary of State's services, since repealed.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q28 · PYQ NTR UHS JA 2025 · Q107",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 46 · Election Commission (LK 43)",
+   "chapterNo": 46,
+   "part": "Part 1 · Election Commission (Chapter 43)",
+   "no": 28,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-029",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 46 · Election Commission (LK 43)",
+  "subtopic": "Part 1 · Election Commission (Chapter 43)",
+  "unit": null,
+  "question": "Consider the following statements about the Election Commission: 1. The Chief Election Commissioner can be removed only in the same manner and on the same grounds as a judge of the Supreme Court. 2. An Election Commissioner cannot be removed except on the recommendation of the Chief Election Commissioner. 3. The Constitution does not prescribe the qualifications or the term of the members. 4. Decisions of the Commission are taken by majority, and the Chief Election Commissioner has no overriding vote. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All four statements are correct.\n\nThe members hold office for six years or until the age of 65, whichever is earlier, under the law. The Chief Election Commissioner and the Election Commissioners have equal powers and equal salary. The Commission also has advisory jurisdiction in post-election disqualification of members of Parliament and State legislatures.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q29 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 46 · Election Commission (LK 43)",
+   "chapterNo": 46,
+   "part": "Part 1 · Election Commission (Chapter 43)",
+   "no": 29,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-030",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 47 · Union Public Service Commission (LK 44)",
+  "subtopic": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+  "unit": null,
+  "question": "Assertion (A): The UPSC is the Central recruiting agency in India. Reason (R): It is an independent recruiting constitutional body.",
+  "options": [
+   "Both (A) and (R) are True and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are True and (R) is not a correct explanation of (A)",
+   "(A) is True but (R) is False",
+   "(A) is False but (R) is True"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both statements are correct, but the Reason does not explain the Assertion.\n\nThe UPSC is the central recruiting agency because Article 320 entrusts it with conducting examinations for appointments to the All-India Services and the Central services. Its independent constitutional status under Articles 315 to 323 is a separate feature that ensures fairness; it is not the reason why it recruits.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q30 · PYQ APPSC G2 Mains 2025 · Q127",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 47 · Union Public Service Commission (LK 44)",
+   "chapterNo": 47,
+   "part": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+   "no": 30,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-031",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 47 · Union Public Service Commission (LK 44)",
+  "subtopic": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+  "unit": null,
+  "question": "Which of the following is not a function of the Union Public Service Commission (UPSC)? (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "Conducting examinations for appointment to All-India and Central services",
+   "Advising on methods of recruitment to civil services and posts",
+   "Advising on disciplinary matters affecting a civil servant",
+   "Deciding the manner of reservation of posts for backward classes"
+  ],
+  "answerIndex": 3,
+  "explanation": "The official key gives \"manner of reservation\". The UPSC is not consulted on making reservations for backward classes in appointments and posts, or on taking the claims of Scheduled Castes and Scheduled Tribes into consideration; these are decided by the government.\n\nThe other three are functions of the UPSC under Article 320.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q31 · PYQ APPSC G1 Prelims 2022 · Q51",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 47 · Union Public Service Commission (LK 44)",
+   "chapterNo": 47,
+   "part": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+   "no": 31,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-032",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 47 · Union Public Service Commission (LK 44)",
+  "subtopic": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+  "unit": null,
+  "question": "Consider the following statements about the UPSC: 1. The chairman and members are appointed by the President, and the Constitution does not specify the strength of the Commission. 2. They hold office for six years or until the age of 65, whichever is earlier. 3. On ceasing to hold office, the chairman is eligible for further employment in the Government of India. 4. The President can remove a member for misbehaviour only after an inquiry by the Supreme Court, whose advice is binding. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 3 is wrong. It says the chairman can take further government employment. In fact, the chairman of the UPSC is not eligible for further employment under the Government of India or a State. A member of the UPSC can, however, become chairman of the UPSC or of a State PSC.\n\nStatements 1, 2 and 4 are correct. The usual strength has been nine to eleven including the chairman, and half the members must have held office under the government for at least ten years. The Supreme Court's advice in a misbehaviour inquiry is binding on the President.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q32 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 47 · Union Public Service Commission (LK 44)",
+   "chapterNo": 47,
+   "part": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+   "no": 32,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-033",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 48 · State Public Service Commission (LK 45)",
+  "subtopic": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+  "unit": null,
+  "question": "Consider the following statements about State Public Service Commissions: 1. The chairman and members are appointed by the Governor but can be removed only by the President. 2. They hold office for six years or until the age of 62, whichever is earlier. 3. Under Article 315, a Joint State Public Service Commission for two or more States can be created by Parliament at the request of the States concerned. 4. A Joint State PSC is a constitutional body. Which of the above are correct?",
+  "options": [
+   "1, 2 and 3 only",
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement 4 is wrong. It says a Joint State PSC is a constitutional body. In fact, a Joint State Public Service Commission is a statutory body, because it is created by an Act of Parliament, even though the Constitution provides for it.\n\nStatements 1, 2 and 3 are correct. The members of a Joint PSC are appointed by the President. The UPSC can also serve the needs of a State at the request of the Governor and with the President's approval.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q33 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 48 · State Public Service Commission (LK 45)",
+   "chapterNo": 48,
+   "part": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+   "no": 33,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-034",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 59 · Public Services (LK 75)",
+  "subtopic": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+  "unit": null,
+  "question": "Consider the following statements about the public services under Part XIV: 1. Under Article 311, a civil servant cannot be dismissed or removed by an authority subordinate to the one that appointed him. 2. He must be given a reasonable opportunity of being heard before dismissal, removal or reduction in rank. 3. These safeguards apply to members of the defence services. 4. The doctrine of pleasure under Article 310 is derived from English law. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 4 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement 3 is wrong. It says the Article 311 safeguards apply to the defence services. In fact, they apply only to civil servants of the Union and the States, members of All-India Services and holders of civil posts; members of the defence services are not covered.\n\nStatements 1, 2 and 4 are correct. The hearing can be dispensed with in three cases: conviction on a criminal charge, impracticability of holding an inquiry, or where security of the State requires it. Under the doctrine of pleasure, civil servants hold office during the pleasure of the President or the Governor.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q34 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 59 · Public Services (LK 75)",
+   "chapterNo": 59,
+   "part": "Part 2 · UPSC, State PSCs and public services (Chapters 44, 45, 75)",
+   "no": 34,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-035",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 49 · Finance Commission (LK 46)",
+  "subtopic": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+  "unit": null,
+  "question": "Which of the following statements is incorrect regarding Finance Commission?",
+  "options": [
+   "Finance Commission is a Quasi-judicial Body",
+   "Finance Commission consists of a Chairman and four other members",
+   "Finance Commission plays advisory role",
+   "Article 290 provides for the Constitution of Finance Commission"
+  ],
+  "answerIndex": 3,
+  "explanation": "The fourth statement is incorrect. The Finance Commission is provided for in Article 280, not Article 290. (Article 290 deals with adjustment of pension charges.)\n\nThe other three statements are correct. It is a quasi-judicial body consisting of a chairman and four other members appointed by the President, and its recommendations are only advisory.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q35 · PYQ APPSC G2 Mains 2025 · Q107",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 49 · Finance Commission (LK 46)",
+   "chapterNo": 49,
+   "part": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+   "no": 35,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-036",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 49 · Finance Commission (LK 46)",
+  "subtopic": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+  "unit": null,
+  "question": "Which of the bodies recommends the distribution of the net proceeds of taxes to be shared between the Centre and the States, and allocation between the States, the respective shares of such proceeds? (The 2022 booklet shows only the keyed answer; the other options are reconstructed.)",
+  "options": [
+   "Finance Commission of India",
+   "NITI Aayog",
+   "GST Council",
+   "Inter-State Council"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Finance Commission, under Article 280(3)(a), recommends both the vertical distribution of the net proceeds of divisible taxes between the Centre and the States and their horizontal allocation among the States.\n\nNITI Aayog is a non-constitutional think tank, the GST Council recommends on GST matters, and the Inter-State Council deals with coordination; none of them recommends tax devolution.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q36 · PYQ APPSC G1 Prelims 2022 · Q49",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 49 · Finance Commission (LK 46)",
+   "chapterNo": 49,
+   "part": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+   "no": 36,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-037",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 50 · GST Council (LK 47)",
+  "subtopic": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+  "unit": null,
+  "question": "With reference to the financial relations between the Union and the States in India, which of the following statements are correct? 1. The Finance Commission is constituted by the President every fifth year or even earlier to recommend the distribution of the net proceeds of taxes to be shared between the Centre and the states, the allocation between the states and the respective shares of such proceeds. 2. The 101st Amendment was enacted to give effect to the recommendations of the 15th Finance Commission. 3. The Constitution envisages the Finance Commission as the balancing wheel of fiscal federalism in India.",
+  "options": [
+   "1, 2 and 3",
+   "Only 2 and 3",
+   "Only 1 and 3",
+   "Only 1 and 2"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 2 is wrong. The 101st Amendment of 2016 introduced the Goods and Services Tax; it had nothing to do with the 15th Finance Commission.\n\nStatements 1 and 3 are correct. Laxmikanth describes the Finance Commission as the balancing wheel of fiscal federalism in India.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q37 · PYQ NTR UHS JA 2025 · Q117",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 50 · GST Council (LK 47)",
+   "chapterNo": 50,
+   "part": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+   "no": 37,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-038",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 50 · GST Council (LK 47)",
+  "subtopic": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+  "unit": null,
+  "question": "In connection with the Goods and Services Tax (GST) Council, which of the following statement/ statements is/are valid? I. The GST Council was established as a Statutory body, but it was later turned into a Constitutional federal body by an amendment of the Constitution. II. The proceedings of the GST Council will be invalidated in the eventuality of any defect in the appointment of a person as a member of the Council. III. In the event of any dispute between more than two states over GST issues, the GST Council has to refer the matter to be adjudicated by the Public Accounts Committee of the Parliament. IV. The GST Council is required to make recommendations to the Centre and the States on the threshold limit of turnover below which goods and services may be exempted from GST.",
+  "options": [
+   "II and III",
+   "I and IV",
+   "Only IV",
+   "Only II"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only Statement IV is valid. Article 279-A requires the Council to recommend the threshold limit of turnover below which goods and services may be exempted.\n\nStatement I is wrong because the GST Council was created directly as a constitutional body by the 101st Amendment (Article 279-A); it was never a statutory body.\n\nStatement II is wrong because Article 279-A expressly provides that no act or proceeding of the Council is invalid merely because of a vacancy or a defect in its constitution or in the appointment of a member.\n\nStatement III is wrong because the Council itself is to establish a mechanism to adjudicate disputes; the Public Accounts Committee has no such role.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q38 · PYQ APPSC G1 Prelims 2023 · Q35",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 50 · GST Council (LK 47)",
+   "chapterNo": 50,
+   "part": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+   "no": 38,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-039",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 50 · GST Council (LK 47)",
+  "subtopic": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+  "unit": null,
+  "question": "Consider the following statements regarding GST: I. GST will bring more transparency to direct tax laws. II. GST was the 122nd Constitutional Amendment Bill introduced in the Parliament. III. GST is a destination-based tax. (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives II and III only.\n\nStatement I is wrong because GST is an indirect tax; it replaced indirect taxes such as excise, service tax and VAT, and does not deal with direct tax laws.\n\nStatements II and III are correct. The GST bill was introduced as the 122nd Constitution Amendment Bill and became the 101st Amendment Act. GST is levied where goods or services are consumed (destination-based).",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q39 · PYQ APPSC G1 Prelims 2022 · Q48",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 50 · GST Council (LK 47)",
+   "chapterNo": 50,
+   "part": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+   "no": 39,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-040",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 49 · Finance Commission (LK 46)",
+  "subtopic": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+  "unit": null,
+  "question": "Consider the following statements about the Finance Commission: 1. The chairman should be a person with experience in public affairs, and the four members are chosen from specified categories laid down by Parliament. 2. The members are eligible for reappointment. 3. The recommendations are binding on the Central government. 4. The First Finance Commission was headed by K.C. Neogy. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 4 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement 3 is wrong. It says the recommendations are binding. In fact, the recommendations are only advisory; the President lays them before Parliament with an explanatory memorandum of the action taken, and the government is not bound to accept them.\n\nStatements 1, 2 and 4 are correct. The members are chosen from a High Court judge or one qualified to be one, persons with knowledge of government finance, wide experience in financial administration, or special knowledge of economics. The qualifications are in the Finance Commission (Miscellaneous Provisions) Act, 1951.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q40 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 49 · Finance Commission (LK 46)",
+   "chapterNo": 49,
+   "part": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+   "no": 40,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-041",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 50 · GST Council (LK 47)",
+  "subtopic": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+  "unit": null,
+  "question": "Consider the following statements about the GST Council: 1. It is chaired by the Union Finance Minister. 2. The Centre's vote has a weightage of one-third and all the States together have two-thirds of the votes cast. 3. A decision needs a majority of not less than three-fourths of the weighted votes of the members present and voting. 4. The quorum is one-half of the total members. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3 only",
+   "1, 2, 3 and 4",
+   "2, 3 and 4 only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All four statements are correct.\n\nThe Council also includes the Union Minister of State for Finance and the Finance or Taxation Ministers of all States. Because the Centre has one-third and needs three-fourths support, neither the Centre alone nor the States alone can push a decision through. The 56th meeting in September 2025 approved the move to a two-slab structure of 5 and 18 per cent, with a special 40 per cent rate for luxury and sin goods.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q41 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 50 · GST Council (LK 47)",
+   "chapterNo": 50,
+   "part": "Part 3 · Finance Commission and GST Council (Chapters 46–47)",
+   "no": 41,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-042",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 54 · Special Officer for Linguistic Minorities (LK 51)",
+  "subtopic": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+  "unit": null,
+  "question": "In the list given below, how many are Constitutional Bodies? a. NITI Aayog b. National Commission for Minorities c. Special Officer for Linguistic Minorities d. National Human Rights Commission",
+  "options": [
+   "4",
+   "1",
+   "3",
+   "2"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only one of them, the Special Officer for Linguistic Minorities, is a constitutional body; it is provided for in Article 350-B, added by the 7th Amendment of 1956.\n\nNITI Aayog was created by an executive resolution in 2015, so it is neither constitutional nor statutory.\n\nThe National Commission for Minorities is statutory (1992 Act), and the National Human Rights Commission is statutory (Protection of Human Rights Act, 1993).",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q42 · PYQ APPSC G2 Mains 2025 · Q108",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 54 · Special Officer for Linguistic Minorities (LK 51)",
+   "chapterNo": 54,
+   "part": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+   "no": 42,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-043",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 51 · National Commission for SCs (LK 48)",
+  "subtopic": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+  "unit": null,
+  "question": "Match List-I (National Commission) with List-II (Name of First Chairperson). List-I: a. National Commission for STs b. National Commission for Minorities c. National Commission for SCs d. National Commission for BCs List-II: i. Justice R. N. Prasad ii. Kunwar Singh iii. Justice Mohammad Sardar Ali Khan iv. Suraj Bhan",
+  "options": [
+   "a-iv, b-iii, c-ii, d-i",
+   "a-ii, b-iii, c-i, d-iv",
+   "a-i, b-iii, c-ii, d-iv",
+   "a-ii, b-iii, c-iv, d-i"
+  ],
+  "answerIndex": 3,
+  "explanation": "The correct matching is a-ii, b-iii, c-iv, d-i.\n\nKunwar Singh was the first chairperson of the National Commission for Scheduled Tribes (2004). Justice Mohammad Sardar Ali Khan was the first chairperson of the statutory National Commission for Minorities (1993). Suraj Bhan was the first chairperson of the separate National Commission for Scheduled Castes (2004). Justice R.N. Prasad was the first chairperson of the National Commission for Backward Classes (1993).",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q43 · PYQ APPSC G2 Mains 2025 · Q128",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 51 · National Commission for SCs (LK 48)",
+   "chapterNo": 51,
+   "part": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+   "no": 43,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-044",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 51 · National Commission for SCs (LK 48)",
+  "subtopic": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+  "unit": null,
+  "question": "The National Commission for Scheduled Castes, while investigating any matter or inquiring into any complaint, has the powers on the following matters: I. It can receive evidences on affidavits. II. It can requisition any public record from any court or office. III. It can issue summons for the examination of witnesses and documents. (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "I only",
+   "I and II only",
+   "II and III only",
+   "All of the above"
+  ],
+  "answerIndex": 3,
+  "explanation": "The official key gives all three.\n\nWhile investigating a matter or inquiring into a complaint, the Commission has all the powers of a civil court trying a suit, including summoning and examining persons on oath, requiring documents, receiving evidence on affidavits, requisitioning public records and issuing commissions for examining witnesses.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q44 · PYQ APPSC G1 Prelims 2022 · Q39",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 51 · National Commission for SCs (LK 48)",
+   "chapterNo": 51,
+   "part": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+   "no": 44,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-045",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 51 · National Commission for SCs (LK 48)",
+  "subtopic": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+  "unit": null,
+  "question": "Which of the following is not a function of the National Commission for Scheduled Castes? (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "To submit a report to the Prime Minister related to the protection of Scheduled Castes",
+   "To investigate and monitor matters relating to constitutional safeguards for Scheduled Castes",
+   "To inquire into specific complaints of deprivation of rights of Scheduled Castes",
+   "To participate and advise on the planning process of socio-economic development of Scheduled Castes"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives the first option. The Commission presents its annual reports to the President, not the Prime Minister. The President places them before Parliament with a memorandum on the action taken.\n\nThe other three are functions of the Commission under Article 338.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q45 · PYQ APPSC G1 Prelims 2022 · Q50",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 51 · National Commission for SCs (LK 48)",
+   "chapterNo": 51,
+   "part": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+   "no": 45,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-046",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 53 · National Commission for BCs (LK 50)",
+  "subtopic": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+  "unit": null,
+  "question": "Consider the following statements: 1. The 65th Amendment of 1990 replaced the Special Officer for SCs and STs with a multi-member National Commission for SCs and STs. 2. The 89th Amendment of 2003 bifurcated it into a National Commission for Scheduled Castes (Article 338) and a National Commission for Scheduled Tribes (Article 338-A). 3. The 102nd Amendment of 2018 gave constitutional status to the National Commission for Backward Classes under Article 338-B. 4. The 105th Amendment of 2021 restored the power of States to prepare their own lists of socially and educationally backward classes. Which of the above are correct?",
+  "options": [
+   "1, 2, 3 and 4",
+   "1 and 2 only",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All four statements are correct.\n\nThe National Commission for Backward Classes had been a statutory body under a 1993 Act before 2018.\n\nAfter the Supreme Court held in the Maratha reservation case (2021) that only the Centre could identify backward classes under the 102nd Amendment, the 105th Amendment restored this power to the States.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q46 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 53 · National Commission for BCs (LK 50)",
+   "chapterNo": 53,
+   "part": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+   "no": 46,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-047",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 54 · Special Officer for Linguistic Minorities (LK 51)",
+  "subtopic": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+  "unit": null,
+  "question": "Consider the following statements about the Special Officer for Linguistic Minorities: 1. The office was created by the 7th Amendment Act of 1956, which inserted Article 350-B. 2. The Special Officer is appointed by the President. 3. The Commissioner reports to the President through the Union Minister of Minority Affairs. 4. The Constitution prescribes the qualifications and tenure of the Special Officer. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement 4 is wrong. It says the Constitution prescribes the qualifications and tenure. In fact, the Constitution does not specify the qualifications, tenure, salary or removal procedure of the Special Officer.\n\nStatements 1, 2 and 3 are correct. The office is called the Commissioner for Linguistic Minorities, with headquarters at New Delhi (now Prayagraj for the main office). The idea came from the States Reorganisation Commission.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q47 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 54 · Special Officer for Linguistic Minorities (LK 51)",
+   "chapterNo": 54,
+   "part": "Part 4 · Commissions for SCs, STs, BCs and the Special Officer for Linguistic Minorities (Chapters 48–51)",
+   "no": 47,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-048",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 56 · Attorney General of India (LK 53)",
+  "subtopic": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+  "unit": null,
+  "question": "Which of the following statements about the Attorney General of India is/are correct? i. The President shall appoint a person who is qualified to be appointed a Judge of the Supreme Court to be Attorney General of India. ii. He shall have right of audience in all courts in the territory of India. iii. He shall hold office during the pleasure of the Prime Minister. iv. He shall receive remuneration as the Parliament may determine.",
+  "options": [
+   "Only i and ii",
+   "Only i",
+   "Only i and iii",
+   "All of the above"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement iii is wrong. It says the Attorney General holds office during the pleasure of the Prime Minister. In fact, under Article 76 he holds office during the pleasure of the President.\n\nStatement iv is wrong. It says his remuneration is determined by Parliament. In fact, he receives such remuneration as the President may determine.\n\nStatements i and ii are correct. The Attorney General has the right of audience in all courts in India and the right to speak and take part in the proceedings of both Houses of Parliament, but without a right to vote.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q48 · PYQ APPSC G2 Mains 2025 · Q84",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 56 · Attorney General of India (LK 53)",
+   "chapterNo": 56,
+   "part": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+   "no": 48,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-049",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 55 · Comptroller and Auditor General (LK 52)",
+  "subtopic": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+  "unit": null,
+  "question": "Consider the following statements in connection with the office of Comptroller and Auditor General of India (CAG): I. CAG can be removed by the President only in accordance with the procedure mentioned in the Constitution but this does not mean that the CAG can be impeached from office in the same manner as a Judge of the Supreme Court. II. Some public corporations are audited exclusively by private professional auditors, and the CAG may have no involvement at all. III. The CAG can conduct legal, regulatory and propriety audit but not performance audit. IV. The Constitution of India has not specified any criterion for the appointment of CAG. Which of the above statement/statements is/are valid?",
+  "options": [
+   "I and III",
+   "Only IV",
+   "II and III",
+   "II and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statements II and IV are valid.\n\nStatement II is correct because some corporations, such as the Life Insurance Corporation and the Reserve Bank of India, are audited entirely by private professional auditors without any role for the CAG.\n\nStatement IV is correct because the Constitution does not lay down qualifications for the CAG.\n\nStatement I is wrong because the CAG is removed by the President on the same grounds and in the same manner as a judge of the Supreme Court.\n\nStatement III is wrong because the CAG conducts performance (efficiency) audits as well; propriety audit is discretionary, while legal and regulatory audit is obligatory.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q49 · PYQ APPSC G1 Prelims 2023 · Q34",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 55 · Comptroller and Auditor General (LK 52)",
+   "chapterNo": 55,
+   "part": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+   "no": 49,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-050",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 55 · Comptroller and Auditor General (LK 52)",
+  "subtopic": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+  "unit": null,
+  "question": "As per the Constitution of India, which of the following statements is INCORRECT about the Comptroller and Auditor General of India (CAG)?",
+  "options": [
+   "The Comptroller and Auditor General of India is to audit the accounts of the Central and State Governments.",
+   "The Comptroller and Auditor General of India (CAG) is represented by the Finance Minister in the Parliament.",
+   "The social auditing standards for MGNREGA were laid down by the Comptroller and Auditor General of India.",
+   "The Second Schedule of the Indian Constitution contains the provisions relating to the emoluments, allowances and privileges of the Comptroller and Auditor General of India."
+  ],
+  "answerIndex": 1,
+  "explanation": "The second statement is incorrect. No minister can represent the CAG in Parliament; the CAG is independent of the executive, and no minister can be called upon to take responsibility for his actions.\n\nThe other statements are correct according to the key. The CAG audits the accounts of the Centre and the States, and his salary and conditions are in the Second Schedule (his salary equals that of a Supreme Court judge).",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q50 · PYQ NTR UHS JA 2025 · Q119",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 55 · Comptroller and Auditor General (LK 52)",
+   "chapterNo": 55,
+   "part": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+   "no": 50,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-051",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 55 · Comptroller and Auditor General (LK 52)",
+  "subtopic": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+  "unit": null,
+  "question": "Consider the following statements about the Comptroller and Auditor General: 1. He holds office for six years or until the age of 65, whichever is earlier. 2. He is not eligible for further office under the Government of India or of any State after he ceases to hold office. 3. His salary and service conditions cannot be altered to his disadvantage after appointment. 4. Dr. B.R. Ambedkar described the CAG as the most important officer under the Constitution. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four statements are correct.\n\nThe CAG's administrative expenses are charged on the Consolidated Fund of India. He submits audit reports on the Centre to the President, who places them before Parliament, and on the States to the Governor. The Public Accounts Committee examines his reports, and he acts as its \"friend, philosopher and guide\". K. Sanjay Murthy became CAG in November 2024.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q51 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 55 · Comptroller and Auditor General (LK 52)",
+   "chapterNo": 55,
+   "part": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+   "no": 51,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-052",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 56 · Attorney General of India (LK 53)",
+  "subtopic": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+  "unit": null,
+  "question": "Consider the following statements about the Attorney General and the Advocate General: 1. The Attorney General is not a member of the Union Cabinet, and the Law Minister handles legal matters at the government level. 2. The Attorney General is not a full-time counsel for the government and can have private legal practice, subject to restrictions. 3. The Advocate General of a State is appointed by the Governor and must be qualified to be a High Court judge. 4. The Advocate General can speak in the State legislature and has the right to vote there. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement 4 is wrong. It says the Advocate General can vote in the State legislature. In fact, under Article 177 he can speak and take part in proceedings of the State legislature but has no right to vote, just like the Attorney General in Parliament.\n\nStatements 1, 2 and 3 are correct. The Attorney General (Article 76) is assisted by the Solicitor General and Additional Solicitors General, who are not constitutional offices. The Advocate General is provided for in Article 165 and holds office during the pleasure of the Governor.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q52 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 56 · Attorney General of India (LK 53)",
+   "chapterNo": 56,
+   "part": "Part 5 · CAG, Attorney General and Advocate General (Chapters 52–54)",
+   "no": 52,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-053",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 60 · NITI Aayog (LK 56)",
+  "subtopic": "Part 1 · NITI Aayog (Chapter 56)",
+  "unit": null,
+  "question": "Assertion (A): NITI Aayog is a Non-Constitutional Advisory Body. Reason (R): One of the objectives of NITI Aayog is to develop mechanisms to formulate credible plans at the village level and aggregate these progressively at higher levels of government.",
+  "options": [
+   "Both (A) and (R) are True and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are True but (R) is not the correct explanation of (A)",
+   "(A) is True but (R) is False",
+   "(A) is False but (R) is True"
+  ],
+  "answerIndex": 1,
+  "explanation": "Both statements are true, but the Reason does not explain the Assertion.\n\nNITI Aayog is non-constitutional and advisory because it was created on 1 January 2015 by a resolution of the Union Cabinet, not by the Constitution or an Act. Building village-level plans and aggregating them upward is one of its objectives (the bottom-up approach), but that objective is not the reason it is a non-constitutional advisory body.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q53 · PYQ APPSC G2 Mains 2025 · Q132",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 60 · NITI Aayog (LK 56)",
+   "chapterNo": 60,
+   "part": "Part 1 · NITI Aayog (Chapter 56)",
+   "no": 53,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-054",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 60 · NITI Aayog (LK 56)",
+  "subtopic": "Part 1 · NITI Aayog (Chapter 56)",
+  "unit": null,
+  "question": "Consider the following statements about NITI Aayog: 1. It replaced the Planning Commission, which had been set up in 1950 by an executive resolution. 2. The Prime Minister is its ex-officio chairperson, and its Governing Council includes the Chief Ministers of all States and Union Territories with legislatures. 3. It allocates funds to States and Ministries. 4. It follows a bottom-up approach based on cooperative federalism. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 3 is wrong. It says NITI Aayog allocates funds. In fact, NITI Aayog is a think tank with only advisory functions; it has no power to allocate funds, which the Planning Commission used to do. Funds are now allocated by the Finance Ministry.\n\nStatements 1, 2 and 4 are correct. The Governing Council also includes the Lieutenant Governors of other Union Territories. Regional Councils are formed for specific issues, and the Vice-Chairperson is appointed by the Prime Minister.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q54 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 60 · NITI Aayog (LK 56)",
+   "chapterNo": 60,
+   "part": "Part 1 · NITI Aayog (Chapter 56)",
+   "no": 54,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-055",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 61 · National Human Rights Commission (LK 57)",
+  "subtopic": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+  "unit": null,
+  "question": "When was the Human Rights Commission of India constituted?",
+  "options": [
+   "1992",
+   "1994",
+   "1993",
+   "1990"
+  ],
+  "answerIndex": 2,
+  "explanation": "The National Human Rights Commission was constituted in October 1993 under the Protection of Human Rights Act, 1993 (first an ordinance, then the Act). It is a statutory body, not a constitutional one.\n\nIts first chairperson was Justice Ranganath Misra.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q55 · PYQ APPSC G2 Mains 2025 · Q123",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 61 · National Human Rights Commission (LK 57)",
+   "chapterNo": 61,
+   "part": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+   "no": 55,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-056",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 61 · National Human Rights Commission (LK 57)",
+  "subtopic": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+  "unit": null,
+  "question": "Which of the following statement/statements is/are correct in relation to the Human Rights Commissions in India? I. The role to undertake functions relating to human rights in the Union Territory of Ladakh may be conferred upon a State Human Rights Commission by the Central Government. II. Only 2 persons can be appointed as members of the National Human Rights Commission under the category of possessing knowledge or practical experience with respect to human rights. III. The President can remove the Chairperson of the State Human Rights Commission on the ground of proved misbehaviour. However, the President has to seek the opinion of the Supreme Court in this matter. IV. The National Human Rights Commission is not empowered to inquire into any matter after the expiry of two years from the date on which the act constituting violation of human rights is alleged to have been committed.",
+  "options": [
+   "None",
+   "III and IV",
+   "Only IV",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives \"None\".\n\nStatement II is wrong because the 2019 amendment raised the number of members with knowledge or practical experience of human rights from two to three, of whom at least one must be a woman.\n\nStatement IV is wrong because the time limit is one year, not two years: the Commission cannot inquire into a matter after one year from the date of the alleged act.\n\nStatements I and III also stand rejected in the key. Note for revision: under the 2019 amendment the Central government may confer human-rights functions of Union Territories (other than Delhi) on a State Human Rights Commission, and the President removes an SHRC chairperson for proved misbehaviour after a Supreme Court inquiry. So statements I and III look correct by the Act; remember the key as given, but learn these two facts as they stand in the law.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q56 · PYQ APPSC G1 Prelims 2023 · Q39",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 61 · National Human Rights Commission (LK 57)",
+   "chapterNo": 61,
+   "part": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+   "no": 56,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-057",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 61 · National Human Rights Commission (LK 57)",
+  "subtopic": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+  "unit": null,
+  "question": "With reference to the Protection of Human Rights (Amendment) Act, 2019, consider the following statements about the National Human Rights Commission (NHRC): I. Judge of the Supreme Court can now be appointed as Chairperson of the Commission. II. Term of the Chairperson and members shall be three years. III. Chairperson and members shall be eligible for re-appointment. Which of the above statements is/are correct? (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "I only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "The official key gives I, II and III.\n\nBefore 2019 only a retired Chief Justice of India could be chairperson; the amendment allowed a former Supreme Court judge too, and Justice Arun Mishra was appointed this way. The term was reduced from five to three years (or 70 years of age), and the earlier bar on reappointment was removed. The amendment also raised the number of expert members from two to three, of whom at least one must be a woman.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q57 · PYQ APPSC G1 Prelims 2022 · Q54",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 61 · National Human Rights Commission (LK 57)",
+   "chapterNo": 61,
+   "part": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+   "no": 57,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-058",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 61 · National Human Rights Commission (LK 57)",
+  "subtopic": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+  "unit": null,
+  "question": "Consider the following statements labelled Assertion (A) and Reason (R) with respect to the State Human Rights Commission and select the correct option. Assertion (A): State Human Rights Commission (SHRC) can inquire into violation of human rights only in respect of subjects mentioned in the State List of the Seventh Schedule of the Constitution. Reason (R): The functions relating to human rights in the case of the union territory of Delhi are to be dealt with by the National Human Rights Commission.",
+  "options": [
+   "A and R both are true, and R is the correct explanation for A.",
+   "A and R both are true, and R is NOT the correct explanation for A.",
+   "A is correct, R is incorrect.",
+   "A is incorrect, R is correct."
+  ],
+  "answerIndex": 3,
+  "explanation": "The Assertion is incorrect and the Reason is correct.\n\nThe Assertion is wrong because a State Human Rights Commission can inquire into violations of human rights in respect of subjects in both the State List and the Concurrent List, not the State List only.\n\nThe Reason is correct: human-rights functions for the Union Territory of Delhi are dealt with by the NHRC itself.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q58 · PYQ NTR UHS JA 2025 · Q110",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 61 · National Human Rights Commission (LK 57)",
+   "chapterNo": 61,
+   "part": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+   "no": 58,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-059",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 61 · National Human Rights Commission (LK 57)",
+  "subtopic": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+  "unit": null,
+  "question": "Consider the following statements labelled Assertion (A) and Reason (R) with respect to the National Human Rights Commission and select the correct option. Assertion (A): The National Human Rights Commission (NHRC) of India is empowered to investigate human rights violations carried out by public servants. Reason (R): The NHRC derives its authority from an executive order issued by the President of India.",
+  "options": [
+   "A and R both are true, and R is the correct explanation for A.",
+   "A and R both are true, and R is NOT the correct explanation for A.",
+   "A is correct, R is incorrect.",
+   "A is incorrect, R is correct."
+  ],
+  "answerIndex": 2,
+  "explanation": "The Assertion is correct but the Reason is incorrect.\n\nThe NHRC inquires into violations of human rights, or negligence in preventing them, by a public servant.\n\nThe Reason is wrong because the NHRC derives its authority from an Act of Parliament, the Protection of Human Rights Act, 1993; it is a statutory body, not one created by an executive order.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q59 · PYQ NTR UHS JA 2025 · Q111",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 61 · National Human Rights Commission (LK 57)",
+   "chapterNo": 61,
+   "part": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+   "no": 59,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-060",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 61 · National Human Rights Commission (LK 57)",
+  "subtopic": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+  "unit": null,
+  "question": "Consider the following statements about State Human Rights Commissions: 1. The chairperson and members are appointed by the Governor but can be removed only by the President. 2. A retired Chief Justice or a judge of a High Court can be its chairperson. 3. It can inquire into human rights violations by the armed forces in the State. Which of the above is/are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement 3 is wrong. It says the State commission can inquire into the armed forces. In fact, a State Human Rights Commission cannot deal with the armed forces, which are a Union subject; only the NHRC has a limited role there.\n\nStatements 1 and 2 are correct. The Governor appoints on the recommendation of a committee headed by the Chief Minister. Members hold office for three years or until 70 years of age.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q60 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 61 · National Human Rights Commission (LK 57)",
+   "chapterNo": 61,
+   "part": "Part 2 · NHRC and State Human Rights Commissions (Chapters 57–58)",
+   "no": 60,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-061",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 66 · Central Information Commission (LK 62)",
+  "subtopic": "Part 3 · CIC and State Information Commissions (Chapters 62–63)",
+  "unit": null,
+  "question": "As per the provisions of Right to Information Act, the State Chief Information Commissioner is appointed by the Governor, on the recommendations of a committee comprising of, A. Chief Minister of the concerned State B. Chief Justice of the concerned State High Court C. Leader of the Opposition in the State Assembly D. Cabinet Minister nominated by the Chief Minister",
+  "options": [
+   "A, B, C and D",
+   "A, C and D",
+   "A, B and C",
+   "B, C and D"
+  ],
+  "answerIndex": 1,
+  "explanation": "Member B is wrong. It names the Chief Justice of the High Court. In fact, no judge sits on this committee. The State Chief Information Commissioner and State Information Commissioners are appointed by the Governor on the recommendation of a committee of the Chief Minister as chairperson, the Leader of the Opposition in the Legislative Assembly, and a State Cabinet Minister nominated by the Chief Minister.\n\nAt the Centre, the committee is similarly made up of the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the Prime Minister.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q61 · PYQ APPSC G2 Mains 2025 · Q83",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 66 · Central Information Commission (LK 62)",
+   "chapterNo": 66,
+   "part": "Part 3 · CIC and State Information Commissions (Chapters 62–63)",
+   "no": 61,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-062",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 66 · Central Information Commission (LK 62)",
+  "subtopic": "Part 3 · CIC and State Information Commissions (Chapters 62–63)",
+  "unit": null,
+  "question": "Match List-I (Institutions) with List-II (Primary functions). a. Right to Information Act — i. Addresses corruption allegations at the national level b. The Lokpal — ii. Provides a framework for citizens to obtain information from public authorities c. The Lokayukta — iii. Monitors vigilance and corruption issues in central government departments d. Central Vigilance Commission (CVC) — iv. Handles corruption issues at the state level",
+  "options": [
+   "(a) i (b) ii (c) iii (d) iv",
+   "(a) ii (b) i (c) iv (d) iii",
+   "(a) iii (b) i (c) iv (d) ii",
+   "(a) ii (b) i (c) iii (d) iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct matching is a-ii, b-i, c-iv, d-iii.\n\nThe RTI Act, 2005 gives citizens a framework to obtain information from public authorities. The Lokpal handles corruption allegations at the national level, and the Lokayukta at the State level. The CVC supervises vigilance in Central government departments and bodies.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q62 · PYQ NTR UHS JA 2025 · Q112",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 66 · Central Information Commission (LK 62)",
+   "chapterNo": 66,
+   "part": "Part 3 · CIC and State Information Commissions (Chapters 62–63)",
+   "no": 62,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-063",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 66 · Central Information Commission (LK 62)",
+  "subtopic": "Part 3 · CIC and State Information Commissions (Chapters 62–63)",
+  "unit": null,
+  "question": "Consider the following statements about the Central Information Commission: 1. It was set up in 2005 under the Right to Information Act and is a statutory body. 2. It consists of a Chief Information Commissioner and not more than ten Information Commissioners. 3. It can order an inquiry into any matter on reasonable grounds and has the powers of a civil court. 4. Raj Kumar Goyal took oath as the Chief Information Commissioner in December 2025. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All four statements are correct.\n\nRaj Kumar Goyal, a retired IAS officer, was sworn in on 15 December 2025, succeeding Heeralal Samariya, whose term had ended in September 2025. With the appointment of eight Information Commissioners at the same time, the Commission reached its full strength. The Digital Personal Data Protection Act, 2023 amended Section 8(1)(j) of the RTI Act on personal information, which has been widely debated.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q63 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 66 · Central Information Commission (LK 62)",
+   "chapterNo": 66,
+   "part": "Part 3 · CIC and State Information Commissions (Chapters 62–63)",
+   "no": 63,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-064",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 70 · Lokpal and Lokayuktas (LK 66)",
+  "subtopic": "Part 4 · CVC, CBI, Lokpal and NIA (Chapters 64–68)",
+  "unit": null,
+  "question": "When did the Lokpal and Lokayuktas Act, 2013 come into force?",
+  "options": [
+   "1st January 2014",
+   "16th January 2014",
+   "17 December 2013",
+   "1 December 2013"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Lokpal and Lokayuktas Act, 2013 received the President's assent on 1 January 2014 and came into force on 16 January 2014. (17 December 2013 is when the Rajya Sabha passed the amended bill.)\n\nThe first Lokpal, Justice Pinaki Chandra Ghose, was appointed only in March 2019. Justice A.M.\n\nKhanwilkar became the chairperson in 2024.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q64 · PYQ APPSC G2 Mains 2025 · Q117",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 70 · Lokpal and Lokayuktas (LK 66)",
+   "chapterNo": 70,
+   "part": "Part 4 · CVC, CBI, Lokpal and NIA (Chapters 64–68)",
+   "no": 64,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-065",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 70 · Lokpal and Lokayuktas (LK 66)",
+  "subtopic": "Part 4 · CVC, CBI, Lokpal and NIA (Chapters 64–68)",
+  "unit": null,
+  "question": "Match the provisions and their descriptions (List-I) with what they are related to (List-II). a. Can investigate allegations against public officials including the Prime Minister, but excludes certain areas — i. Lokpal and Lokayuktas Act, 2013 b. The Central Government shall appoint the Director of CBI on the recommendation of a three-member committee — ii. Selection Committee for Lokpal c. Appointed by the Governor of the state to handle corruption at the state level — iii. Jurisdiction of Lokpal d. Includes the Prime Minister as a member of the Selection Committee for appointments — iv. Lokayukta",
+  "options": [
+   "(a) i (b) ii (c) iii (d) iv",
+   "(a) ii (b) i (c) iv (d) iii",
+   "(a) iii (b) i (c) iv (d) ii",
+   "(a) ii (b) i (c) iii (d) iv"
+  ],
+  "answerIndex": 2,
+  "explanation": "The correct matching is a-iii, b-i, c-iv, d-ii.\n\nThe Lokpal's jurisdiction covers the Prime Minister, with exclusions such as international relations, security, public order, atomic energy and space. The Lokpal and Lokayuktas Act, 2013 amended the DSPE Act so that the CBI Director is appointed on the recommendation of a three-member committee (Prime Minister, Leader of the Opposition and the Chief Justice of India). The Lokayukta is appointed by the Governor. The Lokpal Selection Committee is chaired by the Prime Minister and includes the Speaker, the Leader of the Opposition, the Chief Justice of India (or a judge nominated by him) and an eminent jurist.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q65 · PYQ NTR UHS JA 2025 · Q120",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 70 · Lokpal and Lokayuktas (LK 66)",
+   "chapterNo": 70,
+   "part": "Part 4 · CVC, CBI, Lokpal and NIA (Chapters 64–68)",
+   "no": 65,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-066",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 69 · Central Bureau of Investigation (LK 65)",
+  "subtopic": "Part 4 · CVC, CBI, Lokpal and NIA (Chapters 64–68)",
+  "unit": null,
+  "question": "Consider the following statements: 1. The Central Vigilance Commission was set up in 1964 on the recommendation of the Santhanam Committee and got statutory status in 2003. 2. The CBI was set up in 1963 by a resolution of the Home Ministry and derives its power to investigate from the Delhi Special Police Establishment Act, 1946. 3. The CBI can investigate in a State without the consent of the State government. 4. The National Investigation Agency was set up under the NIA Act, 2008 after the Mumbai terror attacks. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 3 is wrong. It says the CBI can investigate in a State without consent. In fact, under Section 6 of the DSPE Act the CBI needs the consent of the State government (general or case-specific) to investigate there, unless a constitutional court orders it. The NIA, by contrast, can take up scheduled offences anywhere in India without the State's consent.\n\nStatements 1, 2 and 4 are correct. The CBI is not a statutory body; its Director is appointed by a committee of the Prime Minister, the Leader of the Opposition and the Chief Justice of India.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q66 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 69 · Central Bureau of Investigation (LK 65)",
+   "chapterNo": 69,
+   "part": "Part 4 · CVC, CBI, Lokpal and NIA (Chapters 64–68)",
+   "no": 66,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-067",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 75 · Delimitation Commission (LK 71)",
+  "subtopic": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+  "unit": null,
+  "question": "Which of the following statement/statements can be attributed correctly to the exercise of Delimitation? I. The principle of 'one man, one vote' reiterates the need for the exercise of Delimitation. II. The Government of India can set up a Delimitation Commission for the purpose of delimitation of Parliamentary and Assembly Constituencies in a select few States or UTs. III. The Delimitation Commission can only recommend the re-delimitation of territorial Parliamentary and Assembly Constituencies but cannot recommend on the reservation of seats for the Scheduled Castes and Scheduled Tribes. IV. The Nodal Ministry for the Delimitation Commission of India is the Ministry of Law and Justice.",
+  "options": [
+   "I, II and IV",
+   "II and III",
+   "Only IV",
+   "I, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It says the Commission cannot recommend reservation. In fact, the Delimitation Commission also identifies the constituencies to be reserved for Scheduled Castes and Scheduled Tribes, based on their population.\n\nStatements I, II and IV are correct. Equal value of each vote (\"one man, one vote\") is the reason constituencies are redrawn after census changes. A commission can be set up for only some States or UTs, as the 2020 commission for Jammu and Kashmir (and earlier for Assam, Manipur, Arunachal Pradesh and Nagaland) showed. The Ministry of Law and Justice is the nodal ministry. The orders of the Commission have the force of law and cannot be challenged in any court. Delimitation Commissions have been set up in 1952, 1963, 1973 and 2002; the 84th Amendment of 2001 froze the number of seats until the first census after 2026.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q67 · PYQ APPSC G1 Prelims 2023 · Q40",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 75 · Delimitation Commission (LK 71)",
+   "chapterNo": 75,
+   "part": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+   "no": 67,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-068",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 39 · Tribunals (LK 36)",
+  "subtopic": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+  "unit": null,
+  "question": "Which of the following statements related to the Central Administrative Tribunal are correct? I. It is a statutory body. II. Its members are drawn from administrative background only. III. It is not bound by the procedure prescribed in the Code of Civil Procedure. IV. Its jurisdiction covers the members of All-India services as well as Central services and Central Government posts. V. It was set up in 1985. (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "I, III, IV and V",
+   "I, II, III and V",
+   "II, III and IV",
+   "I, II, III, IV and V"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives I, III, IV and V.\n\nStatement II is wrong because the CAT has both judicial and administrative members; its members are not drawn from an administrative background only.\n\nThe rest are correct. The CAT was set up in 1985 under the Administrative Tribunals Act, 1985, enacted under Article 323-A (added by the 42nd Amendment of 1976). It follows the principles of natural justice rather than the Civil Procedure Code. In L. Chandra Kumar (1997), the Supreme Court held that appeals from the CAT lie to a division bench of the High Court. Members of the defence forces, Supreme Court staff and secretarial staff of Parliament are not covered.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q68 · PYQ APPSC G1 Prelims 2022 · Q34",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 39 · Tribunals (LK 36)",
+   "chapterNo": 39,
+   "part": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+   "no": 68,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-069",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 39 · Tribunals (LK 36)",
+  "subtopic": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+  "unit": null,
+  "question": "Which of the following statements is/are correct about the National Green Tribunal? I. It was set up under the National Green Tribunal Act, 2010. II. NGT is bound by the procedure laid down under the Code of Civil Procedure, 1908. III. NGT has six places of sitting throughout the country. (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "I only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives I only.\n\nStatement II is wrong because the NGT is not bound by the Code of Civil Procedure; it follows the principles of natural justice.\n\nStatement III is wrong because the NGT sits at five places: the principal bench at New Delhi and regional benches at Bhopal, Pune, Kolkata and Chennai.\n\nThe NGT was set up in 2010, making India the third country with a specialised environmental tribunal after Australia and New Zealand. Its orders can be appealed to the Supreme Court within 90 days.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q69 · PYQ APPSC G1 Prelims 2022 · Q53",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 39 · Tribunals (LK 36)",
+   "chapterNo": 39,
+   "part": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+   "no": 69,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-070",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 76.5 · Unit 8 — other questions",
+  "subtopic": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+  "unit": null,
+  "question": "With reference to the Competition Commission of India, consider the following statements: I. It is a statutory body established under Competition Act, 2002 as amended by the Competition (Amendment) Act, 2007. II. It consists of a chairperson and five members appointed by the Central Government. Which of the above statements is/are correct? (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives I only.\n\nStatement II is wrong because the Act provides for a chairperson and not less than two and not more than six members; it does not fix the number at five.\n\nAppeals against CCI orders lie to the National Company Law Appellate Tribunal (NCLAT), which absorbed the Competition Appellate Tribunal in 2017, and then to the Supreme Court.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q70 · PYQ APPSC G1 Prelims 2022 · Q57",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 76.5 · Unit 8 — other questions",
+   "chapterNo": 76.5,
+   "part": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+   "no": 70,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-071",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 65 · National Commission for Minorities (LK 61)",
+  "subtopic": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+  "unit": null,
+  "question": "With reference to the National Commission for Minorities, consider the following statements: I. It was set up under the National Commission for Minorities Act, 1992. II. Ministry of Welfare has notified five religious communities under Minority status, to date. III. It can make recommendations for the effective implementation of safeguards for the protection of minorities by Central or State Governments. Which of the above statements are correct? (The 2022 booklet shows only the keyed answer; the options are reconstructed.)",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key gives I and III only.\n\nStatement II is wrong because six communities are notified, not five. Muslims, Christians, Sikhs, Buddhists and Parsis were notified in 1993, and Jains were added in 2014.\n\nStatements I and III are correct. The National Commission for Minorities is a statutory body (1992 Act); the Minorities Commission set up in 1978 was non-statutory.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q71 · PYQ APPSC G1 Prelims 2022 · Q55",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 65 · National Commission for Minorities (LK 61)",
+   "chapterNo": 65,
+   "part": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+   "no": 71,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-polity-unit8-072",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 64 · National Commission for Protection of Child Rights (LK 60)",
+  "subtopic": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+  "unit": null,
+  "question": "Match the body with its legal basis: Body Basis List-I a. National Disaster Management Authority i. National Commission for Women Act, 1990 b. Law Commission of India c. National Commission for Women iii. Executive order of the Central government d. National Commission for Protection of Child Rights List-II ii. Commissions for Protection of Child Rights Act, 2005 iv. Disaster Management Act, 2005",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "The NDMA is a statutory body under the Disaster Management Act, 2005, headed by the Prime Minister; the 2025 amendment gave it statutory power to prepare national plans and maintain a national disaster database.\n\nThe Law Commission is a non-statutory, non-constitutional body set up by executive order for a fixed term; the 23rd Law Commission was constituted in 2024.\n\nThe National Commission for Women was set up in January 1992 under the 1990 Act.\n\nThe NCPCR was set up in March 2007 under the 2005 Act; it monitors the Right to Education Act and the POCSO Act.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q72 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 64 · National Commission for Protection of Child Rights (LK 60)",
+   "chapterNo": 64,
+   "part": "Part 5 · Delimitation, tribunals and other bodies (Chapters 59–61, 69–72, 76)",
+   "no": 72,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-073",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part E1 · Centre–State commissions and the lists",
+  "unit": null,
+  "question": "Match the commission or committee on Centre–State relations with the year it was set up: Body Year a. Administrative Reforms Commission (first) i. 1969 b. Rajamannar Committee ii. 1983 c. Sarkaria Commission iii. 2007 d. Punchhi Commission iv. 1966 Codes:",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-i, b-iii, c-ii, d-iv",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "The first Administrative Reforms Commission (1966) was chaired first by Morarji Desai and later by K.\n\nHanumanthaiah.\n\nThe Rajamannar Committee (1969) was appointed by the Tamil Nadu government and recommended a high-power Inter-State Council and the abolition of the All-India Services.\n\nThe Sarkaria Commission (1983) was set up by the Central government under Justice R.S. Sarkaria, with B. Sivaraman and Dr. S.R. Sen as members; it submitted its report in 1988 with 247 recommendations.\n\nThe Punchhi Commission (2007) under Justice Madan Mohan Punchhi submitted its report in 2010.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q73 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part E1 · Centre–State commissions and the lists",
+   "no": 73,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-074",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part E1 · Centre–State commissions and the lists",
+  "unit": null,
+  "question": "Consider the following recommendations about Centre–State relations: 1. A permanent Inter-State Council should be set up under Article 263. 2. Article 356 should be used very sparingly, as a last resort. 3. The All-India Services should be abolished. 4. The Governor should be an eminent person from outside the State. Which of these were made by the Sarkaria Commission?",
+  "options": [
+   "1, 2 and 4 only",
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 0,
+  "explanation": "Recommendation 3 was not made by the Sarkaria Commission. It says the All-India Services should be abolished. In fact, the Sarkaria Commission recommended strengthening the All-India Services and creating more such services. The demand to abolish them came from the Rajamannar Committee.\n\nRecommendations 1, 2 and 4 were made by the Sarkaria Commission. The Inter-State Council was set up in 1990 as a result.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q74 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part E1 · Centre–State commissions and the lists",
+   "no": 74,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-075",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part E1 · Centre–State commissions and the lists",
+  "unit": null,
+  "question": "Consider the following statements: 1. The Punchhi Commission recommended \"localised emergency\" provisions so that Articles 355 and 356 could be applied to a district or a part of a State. 2. It recommended that Governors should have a fixed tenure of five years and be removed only by a resolution of the State legislature. 3. The Anandpur Sahib Resolution (1973) was adopted by the Akali Dal and demanded that the Centre keep only defence, foreign affairs, communications and currency. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "1 and 3 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three statements are correct.\n\nThe Punchhi Commission recommended that Governors be removed only by impeachment by the State legislature, in the same way as the President. The West Bengal memorandum of 1977 also made demands for more State autonomy.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q75 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part E1 · Centre–State commissions and the lists",
+   "no": 75,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-076",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 77 · Federal System (LK 14)",
+  "subtopic": "Part E1 · Centre–State commissions and the lists",
+  "unit": null,
+  "question": "Which term did Granville Austin use to describe Indian federalism?",
+  "options": [
+   "Quasi-federal",
+   "Bargaining federalism",
+   "Federation with a centralising tendency",
+   "Cooperative federalism"
+  ],
+  "answerIndex": 3,
+  "explanation": "Granville Austin called Indian federalism \"cooperative federalism\".\n\nK.C. Wheare called the Indian Constitution \"quasi-federal\"; Morris Jones called it \"bargaining federalism\"; and Ivor Jennings described it as \"a federation with a strong centralising tendency\".",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q76 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 77 · Federal System (LK 14)",
+   "chapterNo": 77,
+   "part": "Part E1 · Centre–State commissions and the lists",
+   "no": 76,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-077",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part E1 · Centre–State commissions and the lists",
+  "unit": null,
+  "question": "Consider the following pairs (Subject — List): 1. Stock exchanges — State List 2. Public health and sanitation — State List 3. Prevention of cruelty to animals — Concurrent List 4. Police — State List Which of the above pairs is/are correctly matched?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 1,
+  "explanation": "Pair 1 is wrongly matched. It places stock exchanges in the State List. In fact, stock exchanges and futures markets are in the Union List.\n\nPairs 2, 3 and 4 are correctly matched. Public health, sanitation, hospitals and police are in the State List, and prevention of cruelty to animals is in the Concurrent List.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q77 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part E1 · Centre–State commissions and the lists",
+   "no": 77,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-078",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 46 · Election Commission (LK 43)",
+  "subtopic": "Part E2 · History and tenure of constitutional bodies",
+  "unit": null,
+  "question": "Consider the following statements about the history of the Election Commission: 1. It was set up on 25 January 1950, which is now observed as National Voters' Day. 2. It functioned as a single-member body until 16 October 1989, when two more Election Commissioners were appointed. 3. The two posts were abolished in January 1990, and the Commission became multi-member again in October 1993. Which of the above is/are correct?",
+  "options": [
+   "1, 2 and 3",
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three statements are correct.\n\nThe multi-member Commission was restored in 1993 and has continued since. National Voters' Day has been observed on 25 January since 2011.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q78 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 46 · Election Commission (LK 43)",
+   "chapterNo": 46,
+   "part": "Part E2 · History and tenure of constitutional bodies",
+   "no": 78,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-079",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 47 · Union Public Service Commission (LK 44)",
+  "subtopic": "Part E2 · History and tenure of constitutional bodies",
+  "unit": null,
+  "question": "Consider the following statements about the history of the UPSC: 1. A Public Service Commission was first set up in India in 1926 on the recommendation of the Lee Commission. 2. The Government of India Act, 1935 provided for a Federal Public Service Commission and Provincial Public Service Commissions. 3. The Federal PSC was renamed the Union Public Service Commission after the Constitution came into force. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "1, 2 and 3",
+   "2 and 3 only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three statements are correct.\n\nThe Government of India Act, 1919 had provided for a Public Service Commission, which was set up in 1926 under the Lee Commission's (1924) recommendation. Sir Ross Barker was its first chairman.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q79 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 47 · Union Public Service Commission (LK 44)",
+   "chapterNo": 47,
+   "part": "Part E2 · History and tenure of constitutional bodies",
+   "no": 79,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-080",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 44 · Centre–State Relations (LK 15)",
+  "subtopic": "Part E2 · History and tenure of constitutional bodies",
+  "unit": null,
+  "question": "Match the Part of the Constitution with its subject: List-I a. Part XIV i. Finance, property, contracts and suits b. Part XV c. Part XII iii. Amendment of the Constitution d. Part XX iv. Elections List-II ii. Services under the Union and the States (including Public Service Commissions)",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-iv, c-ii, d-i",
+   "a-i, b-ii, c-iv, d-iii"
+  ],
+  "answerIndex": 1,
+  "explanation": "Part XIV (Articles 308–323) covers services and the Public Service Commissions.\n\nPart XV (Articles 324–329) covers elections and the Election Commission.\n\nPart XII (Articles 264–300-A) covers finance, including the Finance Commission (Article 280) and the right to property (Article 300-A).\n\nPart XX contains only Article 368, on amending the Constitution. The CAG is in Part V (Article 148).",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q80 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 44 · Centre–State Relations (LK 15)",
+   "chapterNo": 44,
+   "part": "Part E2 · History and tenure of constitutional bodies",
+   "no": 80,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-081",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 48 · State Public Service Commission (LK 45)",
+  "subtopic": "Part E2 · History and tenure of constitutional bodies",
+  "unit": null,
+  "question": "Which of the following hold office for six years or until the age of 65, whichever is earlier? 1. Chairman of the UPSC 2. Comptroller and Auditor General 3. Chief Election Commissioner 4. Chairman of a State Public Service Commission",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Item 4 does not belong. It names the chairman of a State Public Service Commission. In fact, he holds office for six years or until the age of 62.\n\nItems 1, 2 and 3 hold office for six years or until 65 years of age.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q81 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 48 · State Public Service Commission (LK 45)",
+   "chapterNo": 48,
+   "part": "Part E2 · History and tenure of constitutional bodies",
+   "no": 81,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-082",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 55 · Comptroller and Auditor General (LK 52)",
+  "subtopic": "Part E2 · History and tenure of constitutional bodies",
+  "unit": null,
+  "question": "Consider the following statements about the CAG: 1. The CAG is appointed by the President by a warrant under his hand and seal. 2. The accounts of the Centre and the States were separated from audit in 1976, relieving the CAG of compiling Central accounts. 3. The CAG's reports on the accounts of the Union are submitted directly to the Speaker of the Lok Sabha. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1 and 2 only",
+   "1, 2 and 3"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 3 is wrong. It says reports go to the Speaker. In fact, under Article 151 the CAG submits reports on Union accounts to the President, who causes them to be laid before both Houses of Parliament.\n\nStatements 1 and 2 are correct. The CAG submits three reports to the President: on appropriation accounts, finance accounts and public undertakings. Parliament, through the Public Accounts Committee, is the final authority to act on them.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q82 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 55 · Comptroller and Auditor General (LK 52)",
+   "chapterNo": 55,
+   "part": "Part E2 · History and tenure of constitutional bodies",
+   "no": 82,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-083",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 67 · State Information Commission (LK 63)",
+  "subtopic": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+  "unit": null,
+  "question": "Consider the following statements about the Right to Information Act, 2005: 1. Information must normally be provided within 30 days of the request. 2. Information concerning the life or liberty of a person must be provided within 48 hours. 3. A first appeal lies to the Central or State Information Commission. Which of the above is/are correct?",
+  "options": [
+   "1 and 2 only",
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement 3 is wrong. It says the first appeal lies to the Information Commission. In fact, the first appeal lies to an officer senior to the Public Information Officer in the same public authority, within 30 days; the second appeal lies to the Central or State Information Commission within 90 days.\n\nStatements 1 and 2 are correct.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q83 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 67 · State Information Commission (LK 63)",
+   "chapterNo": 67,
+   "part": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+   "no": 83,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-084",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 70 · Lokpal and Lokayuktas (LK 66)",
+  "subtopic": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+  "unit": null,
+  "question": "Consider the following statements about the Lokpal: 1. The concept of the ombudsman originated in Sweden in 1809. 2. New Zealand was the first Commonwealth country to have an ombudsman, in 1962. 3. The Administrative Reforms Commission (1966–70) recommended a Lokpal at the Centre and Lokayuktas in the States. 4. Maharashtra was the first State to set up a Lokayukta, in 1971. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2, 3 and 4",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All four statements are correct.\n\nThe terms \"Lokpal\" and \"Lokayukta\" were coined by Dr. L.M. Singhvi. Odisha passed a Lokayukta Act in 1970 but it came into force only in 1983, so Maharashtra (1971) was the first to establish the institution.\n\nThe Lokpal has a chairperson and up to eight members, so a maximum of nine including the chairperson.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q84 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 70 · Lokpal and Lokayuktas (LK 66)",
+   "chapterNo": 70,
+   "part": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+   "no": 84,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-085",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 68 · Central Vigilance Commission (LK 64)",
+  "subtopic": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+  "unit": null,
+  "question": "Consider the following statements about the Central Vigilance Commission: 1. It was set up in 1964 by an executive resolution on the recommendation of the Santhanam Committee. 2. It became a multi-member Commission in 1998 and got statutory status through the CVC Act, 2003. 3. It consists of a Central Vigilance Commissioner and not more than two Vigilance Commissioners, who hold office for four years or until 65 years of age. Which of the above is/are correct?",
+  "options": [
+   "1, 2 and 3",
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three statements are correct.\n\nThe members are appointed by the President on the recommendation of a committee of the Prime Minister, the Union Home Minister and the Leader of the Opposition in the Lok Sabha. The Commission supervises vigilance in Central bodies and the CBI's work in Prevention of Corruption Act cases.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q85 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 68 · Central Vigilance Commission (LK 64)",
+   "chapterNo": 68,
+   "part": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+   "no": 85,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-086",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 61 · National Human Rights Commission (LK 57)",
+  "subtopic": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+  "unit": null,
+  "question": "Consider the following statements about the National Human Rights Commission: 1. It can visit jails and other institutions under State control to study the living conditions of inmates, after informing the State government. 2. It can review the safeguards provided by the Constitution and laws for the protection of human rights. 3. It has the power to punish those responsible for human rights violations. Which of the above is/are correct?",
+  "options": [
+   "1 only",
+   "2 and 3 only",
+   "1, 2 and 3",
+   "1 and 2 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement 3 is wrong. It says the NHRC can punish violators. In fact, the NHRC has no power to punish; it can only recommend prosecution, compensation or other action, and its recommendations are not binding.\n\nStatements 1 and 2 are correct. The NHRC also promotes human rights literacy and encourages NGOs.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q86 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 61 · National Human Rights Commission (LK 57)",
+   "chapterNo": 61,
+   "part": "Part E3 · RTI, Lokpal, CVC and NHRC — traps",
+   "no": 86,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-087",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 56 · Attorney General of India (LK 53)",
+  "subtopic": "Part E4 · Other bodies — which is constitutional?",
+  "unit": null,
+  "question": "Consider the following statements: 1. The National Commission for Women was set up in January 1992 as a statutory body. 2. The Bar Council of India was set up under the Advocates Act, 1961, and the Attorney General and the Solicitor General are its ex-officio members. 3. The North Eastern Council was set up under the North Eastern Council Act, 1971, and Sikkim was added to it in 2002. 4. The Law Commission of India is a statutory body. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 3 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement 4 is wrong. It says the Law Commission is statutory. In fact, the Law Commission is neither constitutional nor statutory; it is set up by an executive order for a fixed term. The first Law Commission after independence was set up in 1955 under M.C. Setalvad.\n\nStatements 1, 2 and 3 are correct. The Union Home Minister chairs the North Eastern Council, which is now a regional planning body.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q87 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 56 · Attorney General of India (LK 53)",
+   "chapterNo": 56,
+   "part": "Part E4 · Other bodies — which is constitutional?",
+   "no": 87,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-polity-unit8-088",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 46 · Election Commission (LK 43)",
+  "subtopic": "Part E4 · Other bodies — which is constitutional?",
+  "unit": null,
+  "question": "Consider the following statements about the State Election Commission: 1. It is provided for in Articles 243-K and 243-ZA for elections to panchayats and municipalities. 2. The State Election Commissioner is appointed by the Governor. 3. The Constitution fixes the tenure of the State Election Commissioner at five years. 4. He can be removed only in the manner and on the grounds of a High Court judge. Which of the above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement 3 is wrong. It says the Constitution fixes the tenure at five years. In fact, the Constitution leaves the conditions of service and tenure to be determined by the Governor, subject to laws made by the State legislature.\n\nStatements 1, 2 and 4 are correct. The State Election Commission is separate from the Election Commission of India.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q88 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 46 · Election Commission (LK 43)",
+   "chapterNo": 46,
+   "part": "Part E4 · Other bodies — which is constitutional?",
+   "no": 88,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-089",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 60 · NITI Aayog (LK 56)",
+  "subtopic": "Part E4 · Other bodies — which is constitutional?",
+  "unit": null,
+  "question": "Which of the following are not mentioned in the Constitution of India? 1. National Development Council 2. Gram Sabha 3. Inter-State Council 4. NITI Aayog",
+  "options": [
+   "2 and 3 only",
+   "1 and 4 only",
+   "1, 2 and 4 only",
+   "1 and 3 only"
+  ],
+  "answerIndex": 1,
+  "explanation": "The National Development Council (1952) and NITI Aayog (2015) are both extra-constitutional bodies created by executive resolutions, so they are not mentioned in the Constitution.\n\nThe Gram Sabha is mentioned in Article 243-A, added by the 73rd Amendment, and the Inter-State Council in Article 263.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q89 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 60 · NITI Aayog (LK 56)",
+   "chapterNo": 60,
+   "part": "Part E4 · Other bodies — which is constitutional?",
+   "no": 89,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-polity-unit8-090",
+  "exam": [
+   "group2",
+   "group1",
+   "aswo"
+  ],
+  "subject": "Indian Constitution, Polity & Welfare",
+  "topic": "Ch 55 · Comptroller and Auditor General (LK 52)",
+  "subtopic": "Part E4 · Other bodies — which is constitutional?",
+  "unit": null,
+  "question": "Which of the following constitutional bodies are multi-member bodies? 1. Election Commission of India 2. Comptroller and Auditor General 3. Finance Commission 4. Union Public Service Commission",
+  "options": [
+   "1 and 2 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4",
+   "1, 3 and 4 only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Item 2 does not belong. It names the CAG. In fact, the Comptroller and Auditor General is a single-member office.\n\nThe Election Commission (three members), the Finance Commission (chairman and four members) and the UPSC (chairman and members, strength fixed by the President) are multi-member bodies.",
+  "source": "YUDDAM 2027 Polity QB · Unit 8 Centre–State Relations and Bodies · Q90 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Polity",
+   "unit": "Unit 8 · Centre–State Relations and Bodies",
+   "chapter": "Ch 55 · Comptroller and Auditor General (LK 52)",
+   "chapterNo": 55,
+   "part": "Part E4 · Other bodies — which is constitutional?",
+   "no": 90,
+   "pyq": false,
+   "stars": 2
+  }
+ }
+]

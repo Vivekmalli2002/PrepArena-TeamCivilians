@@ -6,12 +6,24 @@ const items = parseCbrt(JSON.parse(readFileSync("public/data/cbrt.json", "utf8")
 const base = { pyq: true, expected: true, order: "shuffle" as const, mode: "exam" as const, minutes: 150, schemeId: "appsc", day: "2026-12-14", title: "CBRT Practice" };
 
 describe("CBRT practice", () => {
-  it("lists Polity Unit 10 with its chapters in the order of the practice index and 337 questions (32 previous-year)", () => {
+  it("lists Polity Units 6–10 in order, with their questions (164 previous-year) and Unit 10's chapters in the order of the practice index", () => {
     const u = unitsOf(items);
-    expect(u).toHaveLength(1);
-    expect(u[0]).toMatchObject({ subject: "Polity", unit: "Unit 10 · Local Government", count: 337, pyqs: 32 });
-    expect(u[0].chapters.map((c) => c.count)).toEqual([21, 183, 73, 32, 28]);
-    expect(u[0].chapters.map((c) => c.name.slice(0, 6))).toEqual(["Unit 1", "Ch 92 ", "Ch 93 ", "Ch 94 ", "Ch 95 "]);
+    expect(u.map((x) => [x.unit.split(" · ")[0], x.count, x.pyqs])).toEqual([
+      ["Unit 6", 75, 29],
+      ["Unit 7", 82, 24],
+      ["Unit 8", 90, 42],
+      ["Unit 9", 244, 37],
+      ["Unit 10", 337, 32],
+    ]);
+    expect(u.every((x) => x.subject === "Polity")).toBe(true);
+    const u10 = u[4];
+    expect(u10.chapters.map((c) => c.count)).toEqual([21, 183, 73, 32, 28]);
+    expect(u10.chapters.map((c) => c.name.slice(0, 6))).toEqual(["Unit 1", "Ch 92 ", "Ch 93 ", "Ch 94 ", "Ch 95 "]);
+    // every other unit's chapters run in the order of the index (Ch 1, 2, 3 …), and the "other questions" bucket comes last
+    for (const x of u.slice(0, 4)) {
+      const nos = x.chapters.map((c) => Number(/^Ch ([\d.]+) ·/.exec(c.name)![1]));
+      expect(nos).toEqual([...nos].sort((a, b) => a - b));
+    }
     expect(CBRT_DAILY).toEqual({ min: 150, max: 200 });
   });
   it("builds a set of the asked size, from the chosen chapters, as a TCS-style exam", () => {
@@ -22,13 +34,13 @@ describe("CBRT practice", () => {
     expect(cfg.mode).toBe("exam");
     expect(cfg.durationSec).toBe(150 * 60);
     expect(cfg.key.startsWith(cbrtKeyPrefix("2026-12-14"))).toBe(true);
-    const ch = unitsOf(items)[0].chapters[2].name; // Chapter 40
+    const ch = unitsOf(items)[4].chapters[2].name; // Unit 10, Chapter 40
     const only = cbrtTest({ ...base, pool: items.filter((x) => x.chapter === ch), count: 500 }, {}, 2)!;
     expect(only.qids).toHaveLength(73); // never more than are available
   });
   it("can use only the previous-year or only the expected questions, in book order or shuffled", () => {
-    expect(available(items, true, false)).toHaveLength(32);
-    expect(available(items, false, true)).toHaveLength(305);
+    expect(available(items, true, false)).toHaveLength(164);
+    expect(available(items, false, true)).toHaveLength(664);
     expect(available(items, false, false)).toHaveLength(0);
     expect(cbrtTest({ ...base, pool: items, count: 10, pyq: false, expected: false }, {})).toBeNull();
     const book = cbrtTest({ ...base, pool: items, count: 60, order: "book" }, {})!;
@@ -50,11 +62,11 @@ describe("CBRT practice", () => {
 });
 
 describe("Polity question bank", () => {
-  it("shows the new Unit 10 bank (with PYQ marks) and none of the retired old Polity questions", () => {
+  it("shows the new Unit 6–10 bank (with PYQ marks) and none of the retired old Polity questions", () => {
     const index = JSON.parse(readFileSync("public/data/index.json", "utf8")) as { topics: { subject: string; qids: number[]; all: number[] }[] };
     const polity = index.topics.filter((t) => t.subject === "polity");
-    expect(polity.reduce((n, t) => n + t.qids.length, 0)).toBe(337);
+    expect(polity.reduce((n, t) => n + t.qids.length, 0)).toBe(828);
     expect(polity.reduce((n, t) => n + t.all.length, 0)).toBeGreaterThan(1300); // the retired ones stay in the files
-    expect(items.filter((x) => x.pyq)).toHaveLength(32);
+    expect(items.filter((x) => x.pyq)).toHaveLength(164);
   });
 });

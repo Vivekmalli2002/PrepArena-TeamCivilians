@@ -49,7 +49,8 @@ export function CbrtScreen() {
   const ownUnits = allUnits.filter((u) => u.subject === sub);
   const unitSel = units ?? ownUnits.map((u) => u.unit);
   const chosenUnits = ownUnits.filter((u) => unitSel.includes(u.unit));
-  const ownChapters = chosenUnits.flatMap((u) => u.chapters.map((c) => ({ ...c, unit: u.unit })));
+  // a chapter of the practice index can be asked in more than one unit (Centre–State relations in Units 8 and 9): list it once, with all its questions
+  const ownChapters = [...chosenUnits.flatMap((u) => u.chapters).reduce((m, c) => m.set(c.name, { name: c.name, count: (m.get(c.name)?.count ?? 0) + c.count }), new Map<string, { name: string; count: number }>()).values()];
   const chapSel = chapters ?? ownChapters.map((c) => c.name);
 
   const pool = (items ?? []).filter((x) => x.subject === sub && unitSel.includes(x.unit) && chapSel.includes(x.chapter));

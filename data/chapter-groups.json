@@ -142,23 +142,23 @@
  "polity": [
   {
    "chapter": "Unit 6 · Nature and Foundations of the Indian Constitution",
-   "match": "^Ch (?:[1-9]|1[0-9]) ·"
+   "match": "^Ch (?:[1-9]|1[0-9])(?:\\.5)? ·"
   },
   {
    "chapter": "Unit 7 · Structure and Functions of Government — Legislature, Executive, Judiciary",
-   "match": "^Ch (?:2[0-9]|3[0-9]|4[0-3]) ·"
+   "match": "^Ch (?:2[0-9]|3[0-9]|4[0-3])(?:\\.5)? ·"
   },
   {
    "chapter": "Unit 8 · Distribution of Powers and Constitutional / Statutory Bodies",
-   "match": "^Ch (?:4[4-9]|5[0-9]|6[0-9]|7[0-6]) ·"
+   "match": "^Ch (?:4[4-9]|5[0-9]|6[0-9]|7[0-6])(?:\\.5)? ·"
   },
   {
    "chapter": "Unit 9 · Centre–State Relations, Federalism and the Party System",
-   "match": "^Ch (?:7[7-9]|8[0-9]|9[01]) ·"
+   "match": "^Ch (?:7[7-9]|8[0-9]|9[01])(?:\\.5)? ·"
   },
   {
    "chapter": "Unit 10 · Centralisation vs Decentralisation — Local Government",
-   "match": "^(?:Ch (?:9[2-5]) ·|Unit 10 intro)"
+   "match": "^(?:Ch (?:9[2-5])(?:\\.5)? ·|Unit 10 intro)"
   }
  ],
  "society": [

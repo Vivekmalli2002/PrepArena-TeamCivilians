@@ -1,0 +1,275 @@
+{
+ "1": [
+  "Regulating Act|Pitt.s India Act|Charter Act|Government of India Act|Indian Councils Act|Morley|Montagu|dyarchy|Simon Commission|Communal Award|Poona Pact|Cripps|Mountbatten|Indian Independence Act|Company rule|Crown rule|Viceroy|Attlee|August Offer"
+ ],
+ "2": [
+  "Constituent Assembly|Drafting Committee|Objectives Resolution|Cabinet Mission|Constitution was (adopted|enacted)|26 November 1949|Sachchidananda|Benegal Rau|Constitution came into force"
+ ],
+ "3": [
+  "constitutionalism|written constitution|rigid|flexible|types of constitution|constitutional government|Parts? of the Constitution|Schedules? of the Constitution|Articles in the original|Constitution (is|means) "
+ ],
+ "4": [
+  "salient feature|lengthiest|borrowed|sources? of the Constitution|Weimar|parliamentary (form|system)|single citizenship|integrated judiciary|federal (system|structure) with|flexible and rigid"
+ ],
+ "5": [
+  "Preamble|Berubari|sovereign|socialist|secular|42nd Amendment.*(socialist|secular|integrity)"
+ ],
+ "6": [
+  "Articles? 1\\D{1,4}4\\b|Union of States|new States?|Dhar Commission|JVP|Fazl Ali|States Reorganisation|cession|creation of (new )?states|renam(e|ing) of (a )?State|Telangana.*(formed|created)|Article 3\\b"
+ ],
+ "7": [
+  "citizenship|Citizenship Act|CAA\\b|OCI|Overseas Citizen|naturalis|domicile|Articles? [5-9]\\b|Citizenship \\(Amendment\\)"
+ ],
+ "8": [
+  "Fundamental Rights?|Articles? 1[2-9]\\b|Articles? 2[0-9]\\b|Articles? 3[0-5]\\b|habeas corpus|mandamus|certiorari|prohibition|quo warranto|equality before law|untouchability|Article 32\\b|Magna Carta|Part III"
+ ],
+ "9": [
+  "Article 21\\b|Maneka|Puttaswamy|right to privacy|right to (life|livelihood|education|health)|Olga Tellis|Unnikrishnan|Mohini Jain|personal liberty"
+ ],
+ "10": [
+  "Directive Principles?|DPSP|Articles? (3[6-9]|4[0-9]|50|51)\\b|Gandhian principles|Uniform Civil Code|Part IV\\b|Article 39\\b"
+ ],
+ "11": [
+  "Fundamental Dut(y|ies)|Article 51-?A|Swaran Singh|11th (duty|Fundamental)"
+ ],
+ "12": [
+  "Article 368|amendment procedure|special majority|simple majority|constitutional amendment|amend(ing)? the Constitution|Amendment Act"
+ ],
+ "13": [
+  "basic structure|Minerva|Kesavananda|features? of the basic|I\\.?R\\.? Coelho|doctrine of basic"
+ ],
+ "14": [
+  "Shankari Prasad|Sajjan Singh|Golaknath|Waman Rao|Coelho|Ninth Schedule|Raj Narain|Indira Gandhi.*Raj Narain"
+ ],
+ "15": [
+  "NCRWC|Venkatachaliah|Review the Working of the Constitution"
+ ],
+ "16": [
+  "official language|Eighth Schedule|Hindi|Part XVII|Articles? 34[3-9]\\b|classical language|Official Languages Act|three.language"
+ ],
+ "17": [
+  "liability of the (Union|State|Government)|Article 300\\b|suits? against|contractual liability|Articles? 29[89]\\b|Articles? 299\\b|property of the Union"
+ ],
+ "18": [
+  "special provisions?|reservation|Anglo.Indian|Articles? 33[0-6]\\b|backward class|Article 16\\(4\\)|Mandal|Indra Sawhney|creamy layer"
+ ],
+ "19": [
+  "Constitution of (the )?(USA|United States|UK|Britain|Canada|Australia|Ireland|Japan|Germany|France|South Africa|Switzerland)|American Constitution|British Constitution|borrowed from|Weimar|comparison with"
+ ],
+ "20": [
+  "parliamentary (system|form|government)|presidential (system|form)|Westminster|collective responsibility|Bagehot|responsible government"
+ ],
+ "21": [
+  "President of India|Articles? (5[2-9]|6[0-2]|7[2-3])\\b|impeachment of the President|ordinance|pardon|Article 123|electoral college|veto|President.s (election|powers|term)|Rashtrapati"
+ ],
+ "22": [
+  "Vice.President|Articles? 6[3-9]\\b|Article 70\\b|ex.officio Chairman|Chairman of the Rajya Sabha"
+ ],
+ "23": [
+  "Prime Minister|Articles? 7[1-8]\\b|Leader of the House"
+ ],
+ "24": [
+  "Council of Ministers|Article 74\\b|Cabinet [Mm]inisters?|Minister of State|Deputy Minister|91st Amendment.*(size|15)"
+ ],
+ "25": [
+  "Cabinet Committee|Appointments Committee|Political Affairs|Economic Affairs|Cabinet Secretary|Kitchen Cabinet|Inner Cabinet"
+ ],
+ "26": [
+  "Parliament|Lok Sabha|Rajya Sabha|Speaker|money bill|Articles? 10[0-9]\\b|Articles? 11[0-9]\\b|Articles? 12[0-2]\\b|joint sitting|budget|privilege|question hour|zero hour|adjournment|no.confidence|whip|session"
+ ],
+ "27": [
+  "Public Accounts Committee|Estimates Committee|Committee on Public Undertakings|Standing Committee|Joint Parliamentary Committee|JPC\\b|Select Committee|Business Advisory|Committee on Petitions|Departmentally Related|Ethics Committee|parliamentary committee"
+ ],
+ "28": [
+  "Indian Parliamentary Group|Parliamentary Forum|Inter.Parliamentary Union|Parliamentary Research|Parliamentary Museum|Lok Sabha Secretariat|IPG\\b"
+ ],
+ "29": [
+  "Governor|Articles? (15[3-9]|16[0-7]|213|200|201)\\b|Raj Bhavan"
+ ],
+ "30": [
+  "Chief Minister|Articles? 16[3-6]\\b"
+ ],
+ "31": [
+  "State Council of Ministers|State Cabinet|Article 164\\b|Council of Ministers of the State"
+ ],
+ "32": [
+  "State Legislature|Legislative Assembly|Legislative Council|Vidhan|Articles? (16[89]|17[0-9]|18[0-9]|19[0-8]|20[0-9])\\b|MLA|MLC"
+ ],
+ "33": [
+  "Supreme Court|Articles? (12[4-9]|13[0-9]|14[0-7])\\b|\\bCJI\\b|Chief Justice of India|collegium|Judges Case|NJAC|Article 136|advisory jurisdiction|Article 143|Article 142"
+ ],
+ "34": [
+  "judicial review|Article 13\\b|ultra vires|Article 226"
+ ],
+ "35": [
+  "judicial activism|judicial overreach|judicial restraint|judicial legislation"
+ ],
+ "36": [
+  "\\bPIL\\b|Public Interest Litigation|locus standi|Hussainara|S\\.? ?P\\.? Gupta|epistolary"
+ ],
+ "37": [
+  "High Court|Articles? (21[4-9]|22[0-9]|23[01])\\b|Article 227"
+ ],
+ "38": [
+  "subordinate court|district judge|Articles? 23[3-7]\\b|Nyaya Panchayat|Gram Nyayalaya|Family Court|Sessions? Court|Munsiff|Magistrate"
+ ],
+ "39": [
+  "Tribunal|Article 323|Armed Forces Tribunal|\\bNGT\\b|\\bCAT\\b|Administrative Tribunals|Chandra Kumar"
+ ],
+ "40": [
+  "Consumer Protection Act|Consumer (Commission|Court|Forum)|NCDRC|consumer"
+ ],
+ "41": [
+  "Lok Adalat|Legal Services Authorit|NALSA|Legal Services Authorities Act|\\bADR\\b|mediation|conciliation|Article 39-?A"
+ ],
+ "42": [
+  "landmark judg|Vishaka|Shah Bano|Bommai|Maneka|Judges Case|Puttaswamy|case (decided|law)"
+ ],
+ "43": [
+  "doctrine of|pith and substance|colourable legislation|severability|eclipse|harmonious construction|territorial nexus|prospective overruling|waiver"
+ ],
+ "44": [
+  "Centre.State (relation|financial)|Seventh Schedule|Union List|State List|Concurrent List|Articles? (24[5-9]|25[0-9]|26[0-9]|27[0-9]|28[0-9]|29[0-3])\\b|Sarkaria|Punchhi|Rajamannar|Administrative Reforms Commission|legislative relations|financial relations|residuary"
+ ],
+ "45": [
+  "Inter.State (Council|water|trade|commerce|dispute|relations)|Zonal Council|Articles? (26[1-3]|30[1-7])\\b|water dispute|Article 262|Interstate"
+ ],
+ "46": [
+  "Election Commission|Chief Election Commissioner|\\bCEC\\b|Articles? 32[4-9]\\b|Election Commissioners?|\\bEVM\\b|Model Code of Conduct|VVPAT"
+ ],
+ "47": [
+  "Union Public Service Commission|\\bUPSC\\b|Articles? 31[5-7]\\b"
+ ],
+ "48": [
+  "State Public Service Commission|\\bSPSC\\b|\\bAPPSC\\b|\\bTSPSC\\b|Joint State Public Service"
+ ],
+ "49": [
+  "Finance Commission|Articles? 28[01]\\b|devolution|grants.in.aid|Sixteenth Finance|16th Finance|XV Finance|Fifteenth Finance"
+ ],
+ "50": [
+  "GST Council|\\bGST\\b|Article 279-?A|101st Amendment|Goods and Services Tax"
+ ],
+ "51": [
+  "National Commission for (the )?Scheduled Castes|\\bNCSC\\b|Article 338\\b"
+ ],
+ "52": [
+  "National Commission for (the )?Scheduled Tribes|\\bNCST\\b|Article 338-?A"
+ ],
+ "53": [
+  "National Commission for (the )?Backward Classes|\\bNCBC\\b|Article 338-?B|102nd Amendment"
+ ],
+ "54": [
+  "Linguistic Minorities|Article 350-?B|Special Officer|Article 350-?A"
+ ],
+ "55": [
+  "Comptroller and Auditor General|\\bCAG\\b|Articles? (14[89]|15[01])\\b|audit"
+ ],
+ "56": [
+  "Attorney General|Article 76\\b|Solicitor General|Article 88\\b"
+ ],
+ "57": [
+  "Advocate General|Article 165\\b"
+ ],
+ "58": [
+  "Constitutional prescription"
+ ],
+ "59": [
+  "All.India Services|\\bIAS\\b|\\bIPS\\b|Articles? 31[01]\\b|civil servants|public services|\\bDoPT\\b|Central Services|Article 312"
+ ],
+ "60": [
+  "NITI Aayog|Planning Commission|National Development Council|\\bNDC\\b|Atal Innovation"
+ ],
+ "61": [
+  "Human Rights Commission|\\bNHRC\\b|Protection of Human Rights Act|human rights"
+ ],
+ "62": [
+  "State Human Rights Commission|\\bSHRC\\b"
+ ],
+ "63": [
+  "National Commission for Women|\\bNCW\\b"
+ ],
+ "64": [
+  "National Commission for Protection of Child Rights|\\bNCPCR\\b|child rights"
+ ],
+ "65": [
+  "National Commission for Minorities|\\bNCM\\b|minorities commission"
+ ],
+ "66": [
+  "Central Information Commission|\\bCIC\\b|\\bRTI\\b|Right to Information"
+ ],
+ "67": [
+  "State Information Commission|\\bSIC\\b"
+ ],
+ "68": [
+  "Central Vigilance Commission|\\bCVC\\b|vigilance"
+ ],
+ "69": [
+  "Central Bureau of Investigation|\\bCBI\\b|\\bDSPE\\b|Delhi Special Police"
+ ],
+ "70": [
+  "Lokpal|Lokayukta"
+ ],
+ "71": [
+  "National Investigation Agency|\\bNIA\\b"
+ ],
+ "72": [
+  "National Disaster Management|\\bNDMA\\b|Disaster Management Act|\\bNDRF\\b|\\bSDMA\\b"
+ ],
+ "73": [
+  "Bar Council|Advocates Act"
+ ],
+ "74": [
+  "Law Commission"
+ ],
+ "75": [
+  "Delimitation Commission|delimitation|Article 82\\b|Article 170\\b"
+ ],
+ "76": [
+  "North Eastern Council|\\bNEC\\b"
+ ],
+ "77": [
+  "federal|unitary|quasi.federal|Union of States|Wheare|Bommai|Canadian"
+ ],
+ "78": [
+  "Emergency|Articles? (35[2-9]|36[0-9])\\b|President.s Rule|Article 356|44th Amendment|Article 360|Article 352"
+ ],
+ "79": [
+  "Articles? 371|371-?[A-J]\\b|Nagaland|Mizoram|Sikkim|special status"
+ ],
+ "80": [
+  "Union Territor(y|ies)|Delhi|Puducherry|Ladakh|Jammu and Kashmir|Article 239|Administrator|Lieutenant Governor|Chandigarh|Andaman|Lakshadweep|Dadra"
+ ],
+ "81": [
+  "political part(y|ies)|national party|State party|party system|Symbols Order|recognition of (a )?party|\\bBJP\\b|\\bINC\\b"
+ ],
+ "82": [
+  "regional part(y|ies)|\\bDMK\\b|AIADMK|\\bTDP\\b|YSRCP|\\bBRS\\b|\\bTRS\\b|Akali|Shiv Sena|regional"
+ ],
+ "83": [
+  "Election Commission|electoral (system|roll|process)|first past the post|constituency|Model Code|\\bEVM\\b|voting|polling|Articles? 32[4-9]\\b"
+ ],
+ "84": [
+  "Representation of the People Act|\\bRPA\\b|disqualification|corrupt practice|election petition|Section 8\\b"
+ ],
+ "85": [
+  "electoral reform|Dinesh Goswami|Tarkunde|Indrajit Gupta|electoral bond|\\bNOTA\\b|criminalisation|state funding|one nation one election"
+ ],
+ "86": [
+  "voting behaviour|turnout|\\bswing\\b|psephology|caste.*voting"
+ ],
+ "87": [
+  "coalition|hung (parliament|assembly)|minority government|\\bUPA\\b|\\bNDA\\b|Common Minimum Programme"
+ ],
+ "88": [
+  "Tenth Schedule|anti.defection|defection|52nd Amendment|91st Amendment"
+ ],
+ "89": [
+  "pressure group|interest group|lobby|lobbying|trade union|\\bFICCI\\b|\\bCII\\b|ASSOCHAM"
+ ],
+ "90": [
+  "national integration|National Integration Council|communalism|regionalism|separatism|secessionism|insurgen|Naxal"
+ ],
+ "91": [
+  "foreign policy|\\bBRICS\\b|\\bSCO\\b|\\bQuad\\b|\\bG20\\b|Panchsheel|Non.?Aligned|Look East|Act East|Neighbourhood First|Indo.Pacific|nuclear doctrine|Security Council"
+ ]
+}
