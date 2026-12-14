@@ -13,10 +13,11 @@ import { useApp, useHydrated } from "@/lib/store";
 import { revisionTest } from "@/lib/tests";
 import type { QStat, Question } from "@/lib/types";
 import { QuestionText } from "@/components/QuestionView";
+import { FactsLearn } from "./FactsLearn";
 import { useStartTest } from "@/components/useStartTest";
 import { Button, ButtonLink, Card, Chip, PageSkeleton, Segmented, cx } from "@/components/ui";
 
-type Tab = "cards" | "bookmarks" | "revision";
+type Tab = "facts" | "cards" | "bookmarks" | "revision";
 const DECK_SIZE = 20;
 
 export function LearnScreen() {
@@ -24,7 +25,7 @@ export function LearnScreen() {
   const { bank } = useExamBank();
   const bookmarks = useApp((s) => s.bookmarks);
   const qstats = useApp((s) => s.qstats);
-  const [tab, setTab] = useState<Tab>("cards");
+  const [tab, setTab] = useState<Tab>("facts");
 
   // Revision set, most urgent first (spaced repetition: due date ascending).
   const revision = useMemo(
@@ -43,18 +44,20 @@ export function LearnScreen() {
   return (
     <div>
       <h1 className="font-display text-[28px] font-extrabold sm:text-4xl">Learn</h1>
-      <p className="mt-1 text-sm text-muted">Flip through questions, revisit what you saved and fix what you missed.</p>
+      <p className="mt-1 text-sm text-muted">Read the Polity 360° book one fact at a time, in order. Question cards, saved questions and revision are next to it.</p>
       <Segmented
         label="Learn section"
-        className="mt-5 max-w-md"
+        className="mt-5 max-w-xl"
         value={tab}
         onChange={setTab}
         options={[
-          { value: "cards", label: "Flashcards" },
+          { value: "facts", label: "Facts" },
+          { value: "cards", label: "Q cards" },
           { value: "bookmarks", label: `Saved · ${bookmarks.length}` },
           { value: "revision", label: due.length ? `Revise · ${due.length} due` : `Revise · ${revision.length}` },
         ]}
       />
+      {tab === "facts" && <FactsLearn />}
       {tab === "cards" && <Flashcards bank={bank} bookmarks={bookmarks} due={due} />}
       {tab === "bookmarks" && (
         <QuestionList
@@ -183,7 +186,7 @@ function Flashcards({ bank: rawBank, bookmarks, due }: { bank: LoadedBank; bookm
                     </p>
                     {!flipped ? (
                       <>
-                        <QuestionText text={q.question} className="mt-3" />
+                        <QuestionText pyq={q.pyq} text={q.question} className="mt-3" />
                         <ol className="mt-4 space-y-2">
                           {q.options.map((o, i) => (
                             <li key={i} className="flex gap-2.5">

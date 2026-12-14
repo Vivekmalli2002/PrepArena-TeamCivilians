@@ -182,3 +182,30 @@ The questions come from the unit PDFs of the "YUDDAM 2027 / Last Minute IAS" que
 3. `node scripts/prepare-content.mjs` publishes them: the questions join the normal bank (e.g. under Polity → Panchayati Raj) and `public/data/cbrt.json` lists them for the CBRT screen.
 
 Unit questions are never hidden as duplicates of older questions, so a unit always practises in full.
+
+## Hiding repeated questions
+
+`scripts/extract/concept_repeats.py` finds questions that test the same fact in other words (TF-IDF similarity of the stem plus the correct answer) and hides all but the best of each group: question-bank units first, then our own APPSC-pattern questions, then Shyam Group-2 mocks, then the rest, preferring the fullest explanation. `--apply` writes `data/repeats.json` (hidden id → kept id); `scripts/prepare-content.mjs` marks them "duplicate" (still in the topic file, so old results open). Without `--apply` it only reports how many each subject would lose. Question-bank unit questions are never hidden. None is applied at the moment (Polity's old questions were retired instead).
+
+## Retiring an old question bank
+
+`data/retired.json` replaces a subject's old questions by a new bank: every question of the subject whose source does not start with one of `keepSources` is withdrawn (it stays in its topic file, so old results still open, but it is never offered). Polity is retired this way (`keepSources: ["YUDDAM"]`, the question-bank units). To bring the old questions back, delete the subject's entry and rebuild. Question-bank questions that are real previous-year questions carry `pyq: true` and show a "PYQ" badge in the player, results, flashcards and mistakes.
+
+## Polity practice order
+
+`data/polity-index.json` is the practice-order index for Polity ("Indian Polity 360°": 95 chapters in APPSC Group-II Units 6–10, with Laxmikanth chapter numbers and pages). Polity topics are named `Ch <n> · <chapter> (LK <lk>)` and grouped into the five units by `data/chapter-groups.json`, so the quiz pickers, custom tests, flashcards and CBRT practice list Polity in the order of the index (Unit 6 → 10, chapter 1 → 95). A question-bank unit PDF is attached to the index by giving each of its chapters the index chapter number in `data/qb-units.json` (Unit 10: Panchayati Raj = Ch 92, Municipalities = Ch 93, Scheduled and Tribal Areas = Ch 94, Co-operative Societies = Ch 95).
+
+## Learn → Facts (Polity 360° as one-line flashcards)
+
+The Learn tab opens on **Facts**: the *Indian Polity 360°* revision book as single-line cards, chapter by chapter in the book's own
+order (Units 6–10, chapters 1–95). Each card is one fact; the student taps **I remember** or **Revise again**, and the marks are
+saved (and included in backup/restore). The chapter drop-down shows how many facts of each chapter are remembered, the app resumes at
+the first fact not yet remembered, and **To revise** collects every fact marked for revision. A **List** view shows the whole chapter
+in order; **Table rows** switches the book's tables, chronologies and profile cards (one line per row) on or off.
+
+- `scripts/extract/polity_facts.py <book.pdf>` reads the book into `data/polity-facts.json` (numbered points → facts; table rows,
+  chronologies and profile cards → one line each, e.g. "Basic structure — Meaning: …; Leading case: Kesavananda Bharati (1973)").
+  The file is committed; `prepare-content` copies it to `public/data/facts-polity.json`.
+- A card's key is `chapter.index`, so re-reading an updated book keeps marks as long as the chapter's order is unchanged.
+- The old question flashcards are still there as **Q cards** for the subjects that have no fact book yet.
+- A new subject book in the same layout can be added the same way (a second JSON and loader entry).

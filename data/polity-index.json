@@ -1,0 +1,792 @@
+{
+ "title": "Indian Polity 360° — APPSC Group-II Units 6–10",
+ "units": [
+  {
+   "no": 6,
+   "title": "Nature and Foundations of the Indian Constitution",
+   "page": 5
+  },
+  {
+   "no": 7,
+   "title": "Structure and Functions of Government — Legislature, Executive, Judiciary",
+   "page": 48
+  },
+  {
+   "no": 8,
+   "title": "Distribution of Powers and Constitutional / Statutory Bodies",
+   "page": 94
+  },
+  {
+   "no": 9,
+   "title": "Centre–State Relations, Federalism and the Party System",
+   "page": 132
+  },
+  {
+   "no": 10,
+   "title": "Centralisation vs Decentralisation — Local Government",
+   "page": 146
+  }
+ ],
+ "chapters": [
+  {
+   "no": 1,
+   "name": "Historical Background",
+   "lk": 1,
+   "page": 5,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 2,
+   "name": "Making of the Constitution",
+   "lk": 2,
+   "page": 9,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 3,
+   "name": "Concept of the Constitution",
+   "lk": 3,
+   "page": 12,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 4,
+   "name": "Salient Features of the Constitution",
+   "lk": 4,
+   "page": 12,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 5,
+   "name": "Preamble of the Constitution",
+   "lk": 5,
+   "page": 16,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 6,
+   "name": "Union and Its Territory",
+   "lk": 6,
+   "page": 18,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 7,
+   "name": "Citizenship",
+   "lk": 7,
+   "page": 20,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 8,
+   "name": "Fundamental Rights",
+   "lk": 8,
+   "page": 22,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 9,
+   "name": "Judgements Expanding Article 21",
+   "lk": 92,
+   "page": 28,
+   "unit": 6,
+   "also": "Also Unit 7 — judicial activism"
+  },
+  {
+   "no": 10,
+   "name": "Directive Principles of State Policy",
+   "lk": 9,
+   "page": 32,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 11,
+   "name": "Fundamental Duties",
+   "lk": 10,
+   "page": 35,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 12,
+   "name": "Amendment of the Constitution",
+   "lk": 11,
+   "page": 36,
+   "unit": 6,
+   "also": "Also Unit 9 — federal amendments needing State ratification"
+  },
+  {
+   "no": 13,
+   "name": "Basic Structure of the Constitution",
+   "lk": 12,
+   "page": 39,
+   "unit": 6,
+   "also": "Also Unit 7 — judicial review"
+  },
+  {
+   "no": 14,
+   "name": "Judgements on Amendments",
+   "lk": 93,
+   "page": 40,
+   "unit": 6,
+   "also": "Also Unit 7 — judicial review"
+  },
+  {
+   "no": 15,
+   "name": "NCRWC",
+   "lk": 90,
+   "page": 42,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 16,
+   "name": "Official Language",
+   "lk": 74,
+   "page": 42,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 17,
+   "name": "Rights and Liabilities of the Government",
+   "lk": 76,
+   "page": 44,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 18,
+   "name": "Special Provisions for Certain Classes",
+   "lk": 77,
+   "page": 45,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 19,
+   "name": "World Constitutions",
+   "lk": 95,
+   "page": 46,
+   "unit": 6,
+   "also": ""
+  },
+  {
+   "no": 20,
+   "name": "Parliamentary System",
+   "lk": 13,
+   "page": 48,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 21,
+   "name": "President",
+   "lk": 18,
+   "page": 49,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 22,
+   "name": "Vice-President",
+   "lk": 19,
+   "page": 53,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 23,
+   "name": "Prime Minister",
+   "lk": 20,
+   "page": 55,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 24,
+   "name": "Central Council of Ministers",
+   "lk": 21,
+   "page": 57,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 25,
+   "name": "Cabinet Committees",
+   "lk": 22,
+   "page": 58,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 26,
+   "name": "Parliament",
+   "lk": 23,
+   "page": 59,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 27,
+   "name": "Parliamentary Committees",
+   "lk": 24,
+   "page": 65,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 28,
+   "name": "Indian Parliamentary Group",
+   "lk": 25,
+   "page": 66,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 29,
+   "name": "Governor",
+   "lk": 30,
+   "page": 67,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 30,
+   "name": "Chief Minister",
+   "lk": 31,
+   "page": 69,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 31,
+   "name": "State Council of Ministers",
+   "lk": 32,
+   "page": 70,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 32,
+   "name": "State Legislature",
+   "lk": 33,
+   "page": 70,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 33,
+   "name": "Supreme Court",
+   "lk": 26,
+   "page": 72,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 34,
+   "name": "Judicial Review",
+   "lk": 27,
+   "page": 74,
+   "unit": 7,
+   "also": "Also Unit 6 — basic structure"
+  },
+  {
+   "no": 35,
+   "name": "Judicial Activism",
+   "lk": 28,
+   "page": 75,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 36,
+   "name": "Public Interest Litigation",
+   "lk": 29,
+   "page": 75,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 37,
+   "name": "High Court",
+   "lk": 34,
+   "page": 76,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 38,
+   "name": "State Judiciary (Subordinate Courts)",
+   "lk": 35,
+   "page": 78,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 39,
+   "name": "Tribunals",
+   "lk": 36,
+   "page": 78,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 40,
+   "name": "Consumer Commissions",
+   "lk": 37,
+   "page": 79,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 41,
+   "name": "Lok Adalats and Other Courts",
+   "lk": 38,
+   "page": 79,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 42,
+   "name": "Landmark Judgements",
+   "lk": 91,
+   "page": 80,
+   "unit": 7,
+   "also": "Also Unit 6 — FR and amendment cases"
+  },
+  {
+   "no": 43,
+   "name": "Doctrines of Constitutional Interpretation",
+   "lk": 94,
+   "page": 92,
+   "unit": 7,
+   "also": ""
+  },
+  {
+   "no": 44,
+   "name": "Centre–State Relations",
+   "lk": 15,
+   "page": 94,
+   "unit": 8,
+   "also": "Also Unit 9 — Rajamannar, Sarkaria, Punchhi reforms"
+  },
+  {
+   "no": 45,
+   "name": "Inter-State Relations",
+   "lk": 16,
+   "page": 98,
+   "unit": 8,
+   "also": "Also Unit 9 — zonal councils, water disputes"
+  },
+  {
+   "no": 46,
+   "name": "Election Commission",
+   "lk": 43,
+   "page": 100,
+   "unit": 8,
+   "also": "Also Unit 9 — elections and party recognition"
+  },
+  {
+   "no": 47,
+   "name": "Union Public Service Commission",
+   "lk": 44,
+   "page": 102,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 48,
+   "name": "State Public Service Commission",
+   "lk": 45,
+   "page": 103,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 49,
+   "name": "Finance Commission",
+   "lk": 46,
+   "page": 104,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 50,
+   "name": "GST Council",
+   "lk": 47,
+   "page": 106,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 51,
+   "name": "National Commission for SCs",
+   "lk": 48,
+   "page": 107,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 52,
+   "name": "National Commission for STs",
+   "lk": 49,
+   "page": 107,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 53,
+   "name": "National Commission for BCs",
+   "lk": 50,
+   "page": 108,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 54,
+   "name": "Special Officer for Linguistic Minorities",
+   "lk": 51,
+   "page": 109,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 55,
+   "name": "Comptroller and Auditor General",
+   "lk": 52,
+   "page": 109,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 56,
+   "name": "Attorney General of India",
+   "lk": 53,
+   "page": 110,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 57,
+   "name": "Advocate General of the State",
+   "lk": 54,
+   "page": 111,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 58,
+   "name": "Constitutional Prescriptions",
+   "lk": 55,
+   "page": 112,
+   "unit": 8,
+   "also": "Also Units 7 and 9 — oath, removal and term tables"
+  },
+  {
+   "no": 59,
+   "name": "Public Services",
+   "lk": 75,
+   "page": 117,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 60,
+   "name": "NITI Aayog",
+   "lk": 56,
+   "page": 118,
+   "unit": 8,
+   "also": "Also Unit 9 — cooperative federalism"
+  },
+  {
+   "no": 61,
+   "name": "National Human Rights Commission",
+   "lk": 57,
+   "page": 119,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 62,
+   "name": "State Human Rights Commission",
+   "lk": 58,
+   "page": 121,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 63,
+   "name": "National Commission for Women",
+   "lk": 59,
+   "page": 121,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 64,
+   "name": "National Commission for Protection of Child Rights",
+   "lk": 60,
+   "page": 122,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 65,
+   "name": "National Commission for Minorities",
+   "lk": 61,
+   "page": 122,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 66,
+   "name": "Central Information Commission",
+   "lk": 62,
+   "page": 123,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 67,
+   "name": "State Information Commission",
+   "lk": 63,
+   "page": 124,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 68,
+   "name": "Central Vigilance Commission",
+   "lk": 64,
+   "page": 125,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 69,
+   "name": "Central Bureau of Investigation",
+   "lk": 65,
+   "page": 125,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 70,
+   "name": "Lokpal and Lokayuktas",
+   "lk": 66,
+   "page": 126,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 71,
+   "name": "National Investigation Agency",
+   "lk": 67,
+   "page": 128,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 72,
+   "name": "National Disaster Management Authority",
+   "lk": 68,
+   "page": 128,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 73,
+   "name": "Bar Council of India",
+   "lk": 69,
+   "page": 129,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 74,
+   "name": "Law Commission of India",
+   "lk": 70,
+   "page": 129,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 75,
+   "name": "Delimitation Commission",
+   "lk": 71,
+   "page": 130,
+   "unit": 8,
+   "also": "Also Unit 9 — elections; Unit 7 — Parliament (2026 delimitation package)"
+  },
+  {
+   "no": 76,
+   "name": "North Eastern Council",
+   "lk": 72,
+   "page": 131,
+   "unit": 8,
+   "also": ""
+  },
+  {
+   "no": 77,
+   "name": "Federal System",
+   "lk": 14,
+   "page": 132,
+   "unit": 9,
+   "also": "Also Unit 8 — distribution of powers; Unit 10 — third tier"
+  },
+  {
+   "no": 78,
+   "name": "Emergency Provisions",
+   "lk": 17,
+   "page": 133,
+   "unit": 9,
+   "also": "Also Unit 7 — President and Parliament in emergencies"
+  },
+  {
+   "no": 79,
+   "name": "Special Provisions for Some States",
+   "lk": 78,
+   "page": 136,
+   "unit": 9,
+   "also": "Also Unit 6 — special status (Art 370)"
+  },
+  {
+   "no": 80,
+   "name": "Union Territories",
+   "lk": 41,
+   "page": 137,
+   "unit": 9,
+   "also": "Also Unit 7 — UT administration"
+  },
+  {
+   "no": 81,
+   "name": "Political Parties",
+   "lk": 79,
+   "page": 138,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 82,
+   "name": "Role of Regional Parties",
+   "lk": 80,
+   "page": 139,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 83,
+   "name": "Elections",
+   "lk": 81,
+   "page": 139,
+   "unit": 9,
+   "also": "Also Unit 8 — Election Commission"
+  },
+  {
+   "no": 84,
+   "name": "Election Laws",
+   "lk": 82,
+   "page": 140,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 85,
+   "name": "Electoral Reforms",
+   "lk": 83,
+   "page": 141,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 86,
+   "name": "Voting Behaviour",
+   "lk": 84,
+   "page": 142,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 87,
+   "name": "Coalition Government",
+   "lk": 85,
+   "page": 142,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 88,
+   "name": "Anti-Defection Law",
+   "lk": 86,
+   "page": 142,
+   "unit": 9,
+   "also": "Also Unit 7 — Parliament and State legislature"
+  },
+  {
+   "no": 89,
+   "name": "Pressure Groups",
+   "lk": 87,
+   "page": 143,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 90,
+   "name": "National Integration",
+   "lk": 88,
+   "page": 144,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 91,
+   "name": "Foreign Policy",
+   "lk": 89,
+   "page": 145,
+   "unit": 9,
+   "also": ""
+  },
+  {
+   "no": 92,
+   "name": "Panchayati Raj",
+   "lk": 39,
+   "page": 146,
+   "unit": 10,
+   "also": "Also Unit 9 — federalism (third tier)"
+  },
+  {
+   "no": 93,
+   "name": "Municipalities",
+   "lk": 40,
+   "page": 149,
+   "unit": 10,
+   "also": ""
+  },
+  {
+   "no": 94,
+   "name": "Scheduled and Tribal Areas",
+   "lk": 42,
+   "page": 151,
+   "unit": 10,
+   "also": "Also Unit 6 — Fifth and Sixth Schedules"
+  },
+  {
+   "no": 95,
+   "name": "Co-operative Societies",
+   "lk": 73,
+   "page": 153,
+   "unit": 10,
+   "also": "Also Unit 6 — Art 19(1)(c), Art 43-B"
+  }
+ ]
+}

@@ -6,11 +6,12 @@ const items = parseCbrt(JSON.parse(readFileSync("public/data/cbrt.json", "utf8")
 const base = { pyq: true, expected: true, order: "shuffle" as const, mode: "exam" as const, minutes: 150, schemeId: "appsc", day: "2026-12-14", title: "CBRT Practice" };
 
 describe("CBRT practice", () => {
-  it("lists Polity Unit 10 with its five chapters and 319 questions (32 previous-year)", () => {
+  it("lists Polity Unit 10 with its chapters in the order of the practice index and 337 questions (32 previous-year)", () => {
     const u = unitsOf(items);
     expect(u).toHaveLength(1);
-    expect(u[0]).toMatchObject({ subject: "Polity", unit: "Unit 10 · Local Government", count: 319, pyqs: 32 });
-    expect(u[0].chapters.map((c) => c.count)).toEqual([21, 165, 73, 32, 28]);
+    expect(u[0]).toMatchObject({ subject: "Polity", unit: "Unit 10 · Local Government", count: 337, pyqs: 32 });
+    expect(u[0].chapters.map((c) => c.count)).toEqual([21, 183, 73, 32, 28]);
+    expect(u[0].chapters.map((c) => c.name.slice(0, 6))).toEqual(["Unit 1", "Ch 92 ", "Ch 93 ", "Ch 94 ", "Ch 95 "]);
     expect(CBRT_DAILY).toEqual({ min: 150, max: 200 });
   });
   it("builds a set of the asked size, from the chosen chapters, as a TCS-style exam", () => {
@@ -27,13 +28,13 @@ describe("CBRT practice", () => {
   });
   it("can use only the previous-year or only the expected questions, in book order or shuffled", () => {
     expect(available(items, true, false)).toHaveLength(32);
-    expect(available(items, false, true)).toHaveLength(287);
+    expect(available(items, false, true)).toHaveLength(305);
     expect(available(items, false, false)).toHaveLength(0);
     expect(cbrtTest({ ...base, pool: items, count: 10, pyq: false, expected: false }, {})).toBeNull();
     const book = cbrtTest({ ...base, pool: items, count: 60, order: "book" }, {})!;
-    const no = new Map(items.map((x) => [x.id, x.no]));
-    const seq = book.qids.map((id) => no.get(id)!);
-    expect(seq).toEqual([...seq].sort((a, b) => a - b));
+    const at = new Map(items.map((x) => [x.id, x.chapterNo * 1000 + x.no]));
+    const seq = book.qids.map((id) => at.get(id)!);
+    expect(seq).toEqual([...seq].sort((a, b) => a - b)); // chapters in the order of the index, questions in book order inside a chapter
   });
   it("prefers questions not seen before and untimed practice has no clock", () => {
     const seen = Object.fromEntries(items.slice(0, 200).map((x) => [x.id, { n: 1, c: 1, last: 1 }]));
@@ -45,5 +46,15 @@ describe("CBRT practice", () => {
   it("counts today's CBRT questions for the daily bar", () => {
     const a = (key: string, n: number) => ({ config: { key, qids: Array.from({ length: n }, (_, i) => i) } });
     expect(doneToday([a("cbrt:2026-12-14:1", 150), a("cbrt:2026-12-14:2", 20), a("cbrt:2026-12-13:3", 99), a("custom:x", 40)], "2026-12-14")).toBe(170);
+  });
+});
+
+describe("Polity question bank", () => {
+  it("shows the new Unit 10 bank (with PYQ marks) and none of the retired old Polity questions", () => {
+    const index = JSON.parse(readFileSync("public/data/index.json", "utf8")) as { topics: { subject: string; qids: number[]; all: number[] }[] };
+    const polity = index.topics.filter((t) => t.subject === "polity");
+    expect(polity.reduce((n, t) => n + t.qids.length, 0)).toBe(337);
+    expect(polity.reduce((n, t) => n + t.all.length, 0)).toBeGreaterThan(1300); // the retired ones stay in the files
+    expect(items.filter((x) => x.pyq)).toHaveLength(32);
   });
 });

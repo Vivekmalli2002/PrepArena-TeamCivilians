@@ -18,15 +18,16 @@ type Restorable = {
   sched?: Record<string, number>;
   syll?: Record<string, number>;
   calDone?: Record<string, number>;
+  factMarks?: Record<string, 1 | 2>;
 };
 
 export function makeBackup(state: Restorable) {
-  const { profile, theme, attempts, qstats, bookmarks, activeDays, mistakeTags, mistakeNotes, mistakeDone, mains, learn, sched, syll, calDone } = state;
+  const { profile, theme, attempts, qstats, bookmarks, activeDays, mistakeTags, mistakeNotes, mistakeDone, mains, learn, sched, syll, calDone, factMarks } = state;
   return {
     kind: BACKUP_KIND,
     version: STORE_VERSION,
     exportedAt: new Date().toISOString(),
-    data: { profile, theme, attempts, qstats, bookmarks, activeDays, mistakeTags, mistakeNotes, mistakeDone, mains, learn, sched, syll, calDone },
+    data: { profile, theme, attempts, qstats, bookmarks, activeDays, mistakeTags, mistakeNotes, mistakeDone, mains, learn, sched, syll, calDone, factMarks },
   };
 }
 
@@ -62,6 +63,10 @@ export function parseBackup(text: string): Restorable {
     ...(d.learn && typeof d.learn === "object" ? { learn: d.learn } : {}),
     sched: d.sched && typeof d.sched === "object" ? Object.fromEntries(Object.entries(d.sched).filter(([, v]) => typeof v === "number")) : {},
     calDone: d.calDone && typeof d.calDone === "object" ? Object.fromEntries(Object.entries(d.calDone).filter(([, v]) => typeof v === "number")) : {},
+    factMarks:
+      d.factMarks && typeof d.factMarks === "object"
+        ? (Object.fromEntries(Object.entries(d.factMarks).filter(([, v]) => v === 1 || v === 2)) as Record<string, 1 | 2>)
+        : {},
     syll: d.syll && typeof d.syll === "object" ? Object.fromEntries(Object.entries(d.syll).filter(([, v]) => typeof v === "number")) : {},
   };
 }

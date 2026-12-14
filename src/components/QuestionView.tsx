@@ -6,10 +6,13 @@ import { LETTERS, splitStatements } from "@/lib/format";
 import type { Question } from "@/lib/types";
 import { cx } from "./ui";
 
-export function QuestionText({ text, className }: { text: string; className?: string }) {
+export function QuestionText({ text, className, pyq }: { text: string; className?: string; pyq?: boolean }) {
   const blocks = splitStatements(text);
   return (
     <div className={cx("space-y-2.5 text-[17px] leading-relaxed sm:text-lg", className)}>
+      {pyq && (
+        <span className="inline-block rounded-md bg-amber-500/15 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wide text-amber-800 dark:text-amber-200">PYQ · previous-year question</span>
+      )}
       {blocks.map((b, i) =>
         b.kind === "item" && !b.label ? (
           <p key={i} className="border-l-[3px] border-primary/40 pl-3">

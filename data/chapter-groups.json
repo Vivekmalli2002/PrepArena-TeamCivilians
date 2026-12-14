@@ -141,32 +141,24 @@
  ],
  "polity": [
   {
-   "chapter": "Constitution: making, features & rights",
-   "match": "^(1\\.\\d+ |Constitutional development|Making of|Fundamental rights, DPSP)"
+   "chapter": "Unit 6 · Nature and Foundations of the Indian Constitution",
+   "match": "^Ch (?:[1-9]|1[0-9]) ·"
   },
   {
-   "chapter": "Union & State executive, parliament & judiciary",
-   "match": "^(2\\.\\d+ |Legislature, executive|Union & State governments)"
+   "chapter": "Unit 7 · Structure and Functions of Government — Legislature, Executive, Judiciary",
+   "match": "^Ch (?:2[0-9]|3[0-9]|4[0-3]) ·"
   },
   {
-   "chapter": "Federalism, emergency & constitutional bodies",
-   "match": "^(3\\.\\d+ |Union–State powers|Constitutional bodies)"
+   "chapter": "Unit 8 · Distribution of Powers and Constitutional / Statutory Bodies",
+   "match": "^Ch (?:4[4-9]|5[0-9]|6[0-9]|7[0-6]) ·"
   },
   {
-   "chapter": "Elections, parties & reforms",
-   "match": "^(4\\.\\d+ |Centre–State reforms)"
+   "chapter": "Unit 9 · Centre–State Relations, Federalism and the Party System",
+   "match": "^Ch (?:7[7-9]|8[0-9]|9[01]) ·"
   },
   {
-   "chapter": "Amendments & local government",
-   "match": "^(5\\.\\d+ |Amendments|Local government)"
-  },
-  {
-   "chapter": "Weaker sections, welfare & administration",
-   "match": "^(6\\.\\d+ |7\\.\\d+ |Welfare of weaker|Government policies)"
-  },
-  {
-   "chapter": "Polity: other questions",
-   "match": "^Polity: other"
+   "chapter": "Unit 10 · Centralisation vs Decentralisation — Local Government",
+   "match": "^(?:Ch (?:9[2-5]) ·|Unit 10 intro)"
   }
  ],
  "society": [

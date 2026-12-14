@@ -304,7 +304,7 @@ function MistakeCard({
       </div>
       {q ? (
         <>
-          <QuestionText text={q.question} className="mt-2 text-base" />
+          <QuestionText pyq={q.pyq} text={q.question} className="mt-2 text-base" />
           <div className="mt-3 grid gap-1.5 text-sm">
             {q.options.map((o, i) => (
               <div

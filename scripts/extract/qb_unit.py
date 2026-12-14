@@ -5,8 +5,9 @@ key printed in the explanation matches the Answer Key page.
 
     python3 -I scripts/extract/qb_unit.py <pdf> <config-name>        # e.g. polity-unit10 (see data/qb-units.json) -> data/questions/qb-<config-name>.json
 
-Add an entry to data/qb-units.json for every new unit PDF: the subject id, the syllabus unit the questions belong to and which topic
-each chapter's questions are filed under (keyed by the start of the chapter title, e.g. "Chapter 39"). The unit, subject name and the
+Add an entry to data/qb-units.json for every new unit PDF: the subject id and, for each chapter of the PDF (keyed by the start of its title,
+e.g. "Chapter 39"), the topic its questions are filed under and the chapter's number in the practice-order index (data/polity-index.json
+for Polity: Ch 92 = Panchayati Raj). The unit, subject name and the
 chapter list with its question counts are read from the PDF's cover page.
 
 Layout it understands: "<n> PYQ · <source>" or "<n> ★★★" question headers, options "(A) …" (two per line allowed), an "Answer Key" page of
@@ -153,8 +154,8 @@ def main():
     subj, unit_no, unit_name, chapters = cover(text)
     CHAPTERS = []
     for a, b, title in chapters:
-        topic = next(t for k, t in conf["topics"].items() if title.startswith(k))
-        CHAPTERS.append((a, b, topic, title))
+        t = next(t for k, t in conf["topics"].items() if title.startswith(k))
+        CHAPTERS.append((a, b, t["topic"], title, t["chapterNo"]))
     qs, keys, expl, part_for = parse(text)
     problems = []
     rows = []
@@ -196,7 +197,7 @@ def main():
             "sourcePage": 0,
             "sourceKey": "ABCD"[keys[n]],
             "keyCheck": "official-key" if pyq else "qb-key",
-            "qb": {"subject": subj, "unit": f"Unit {unit_no} · {unit_name}", "chapter": chap[3], "part": part or chap[3], "no": n, "pyq": pyq, "stars": stars},
+            "qb": {"subject": subj, "unit": f"Unit {unit_no} · {unit_name}", "chapter": chap[2], "chapterNo": chap[4], "part": part or chap[3], "no": n, "pyq": pyq, "stars": stars},
         })
     print(f"{len(rows)} questions parsed, {len(problems)} problems")
     for p in problems[:30]: print("  ", p)

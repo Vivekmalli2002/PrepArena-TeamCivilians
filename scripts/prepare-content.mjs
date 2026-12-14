@@ -3,7 +3,7 @@
 // Hard schema errors fail the build. `--audit` also writes docs/content-audit.md.
 // The source file is never modified; every change is driven by corrections.json and reported.
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -250,6 +250,14 @@ const chapterOf = (subject, name) => {
   const k = r.findIndex((x) => new RegExp(x.match, "i").test(name));
   return k >= 0 ? { chapter: r[k].chapter, order: k } : { chapter: `${subject}: other topics`, order: r.length };
 };
+// Same fact asked again in other words (scripts/extract/concept_repeats.py -> data/repeats.json: id -> id of the question that is kept).
+// The repeats are hidden as duplicates; they stay in their topic file so older results still open.
+const REPEATS_FILE = join(root, "data/repeats.json");
+const REPEATS = existsSync(REPEATS_FILE) ? JSON.parse(readFileSync(REPEATS_FILE, "utf8")) : {};
+// Subjects whose old questions are replaced by a new question bank (data/retired.json): every question whose source does not start with one of
+// `keepSources` is withdrawn (kept in its topic file, so old results still open, but never shown in practice).
+const RETIRED_FILE = join(root, "data/retired.json");
+const RETIRED = existsSync(RETIRED_FILE) ? JSON.parse(readFileSync(RETIRED_FILE, "utf8")) : {};
 const HOLD = new Set(["source-only", "conflict-trusted-explanation", "key-overridden-by-science", "time-sensitive", "source-key-as-printed"]);
 // Symbol-font glyphs come through PDF text as private-use code points (U+F0xx/U+F8xx) that browsers draw as boxes.
 const GREEK_LO = "αβχδεφγηιϕκλμνοπθρστυϖωξψζ";
@@ -299,6 +307,7 @@ if (existsSync(DATA)) {
       if (d.flag && /^(resolved|stem-corrected|supported|solution)/.test(d.keyCheck ?? "")) q.revised = d.flag;
       structured.push(q);
       if (d.qb) QB.set(q.id, d.qb);
+      if (d.qb?.pyq) q.pyq = true;
       subjectOf.set(q.id, d.subjectId ?? subj);
       unitOf.set(q.id, Number.isInteger(d.unit) ? d.unit : (TOPIC_UNIT[q.topic] ?? null));
       if (GS_TOPICS[d.id]) q.topic = GS_TOPICS[d.id];
@@ -381,7 +390,13 @@ for (const q of all) {
   }
 }
 
-const version = createHash("sha256").update(rawText).update(fixText).update(authoredText.join("")).update(structuredText.join("")).update(JSON.stringify(NUMERICALS)).update(JSON.stringify(GS_TOPICS)).update(JSON.stringify(ENV_TOPICS)).update(JSON.stringify(SUBJECT_TOPICS)).update(JSON.stringify(CHAPTER_RULES)).update("stem-cleanup-v2").digest("hex").slice(0, 12);
+for (const q of all) {
+  const r = RETIRED[subjectOf.get(q.id)];
+  if (r && !r.keepSources.some((p) => (q.source ?? "").startsWith(p))) quarantine[q.id] ??= r.note;
+}
+for (const [id, keeper] of Object.entries(REPEATS)) if (!quarantine[id] && !duplicateOf[id]) duplicateOf[id] = keeper;
+
+const version = createHash("sha256").update(rawText).update(fixText).update(authoredText.join("")).update(structuredText.join("")).update(JSON.stringify(NUMERICALS)).update(JSON.stringify(GS_TOPICS)).update(JSON.stringify(ENV_TOPICS)).update(JSON.stringify(SUBJECT_TOPICS)).update(JSON.stringify(CHAPTER_RULES)).update(JSON.stringify(REPEATS)).update(JSON.stringify(RETIRED)).update("stem-cleanup-v2").digest("hex").slice(0, 12);
 const slug = (s) => s.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const byTopic = new Map();
 for (const q of all) {
@@ -420,7 +435,14 @@ for (const [key, qs] of [...byTopic].sort((a, b) => b[1].length - a[1].length)) 
 }
 // Chapters follow the syllabus order inside each subject (unit = chapter number); other topics keep size order.
 const subjectRank = new Map([...new Set(topics.map((t) => t.subject))].map((id, i) => [id, i]));
-const chapterNo = (n) => { const m = /^(\d+)\.(\d+) /.exec(n); return m ? Number(m[1]) * 100 + Number(m[2]) : 1e6; };
+// "1.3 Fundamental Rights" -> 103; "Ch 92 · Panchayati Raj" (Polity index chapter) -> 9200; "Unit 10 intro" sorts just before chapter 92
+const chapterNo = (n) => {
+  let m = /^(\d+)\.(\d+) /.exec(n);
+  if (m) return Number(m[1]) * 100 + Number(m[2]);
+  m = /^Ch (\d+(?:\.\d+)?) ·/.exec(n);
+  if (m) return Number(m[1]) * 100;
+  return /^Unit 10 intro/.test(n) ? 9150 : 1e6;
+};
 topics.sort((a, b) => subjectRank.get(a.subject) - subjectRank.get(b.subject) || (a.chapterOrder ?? 0) - (b.chapterOrder ?? 0) || (a.unit ?? 1e6) - (b.unit ?? 1e6) || chapterNo(a.name) - chapterNo(b.name));
 const active = topics.reduce((n, t) => n + t.qids.length, 0);
 const subjectList = [...subjects.values()].map((s) => ({
@@ -430,8 +452,11 @@ const subjectList = [...subjects.values()].map((s) => ({
 // CBRT practice index: the live questions of every question-bank unit, so the practice screen can pick by subject, unit and chapter.
 {
   const live = new Set(topics.flatMap((t) => t.qids));
-  const items = [...QB].filter(([id]) => live.has(id)).map(([id, b]) => [id, b.subject, b.unit, b.chapter, b.part, b.no, b.pyq ? 1 : 0, b.stars ?? 0]);
-  writeFileSync(join(OUT, "cbrt.json"), JSON.stringify({ version, fields: ["id", "subject", "unit", "chapter", "part", "no", "pyq", "stars"], items }));
+  const items = [...QB].filter(([id]) => live.has(id)).map(([id, b]) => [id, b.subject, b.unit, b.chapter, b.part, b.no, b.pyq ? 1 : 0, b.stars ?? 0, b.chapterNo ?? 0]);
+  writeFileSync(join(OUT, "cbrt.json"), JSON.stringify({ version, fields: ["id", "subject", "unit", "chapter", "part", "no", "pyq", "stars", "chapterNo"], items }));
+
+// Polity 360 revision book as one-line facts (Learn → Facts); read by the app straight from this file.
+if (existsSync("data/polity-facts.json")) copyFileSync("data/polity-facts.json", join(OUT, "facts-polity.json"));
 }
 writeFileSync(join(OUT, "index.json"), JSON.stringify({ version, subjects: subjectList, meta: bank.meta, total: active, topics }));
 console.log(

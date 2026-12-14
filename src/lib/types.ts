@@ -12,6 +12,8 @@ export interface Question {
   /** Set by the content pipeline for questions kept only so old results can be reviewed. */
   status?: "withdrawn" | "duplicate";
   note?: string;
+  /** A real previous-year question (shown with a PYQ badge). */
+  pyq?: boolean;
   /** Why the question was editorially revised (see content/corrections.json). */
   revised?: string;
   /** Auto-extracted from a source book and not yet proof-read; the key comes from the source as printed. */
