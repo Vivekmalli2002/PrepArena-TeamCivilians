@@ -2,19 +2,37 @@
  "polity-unit10": {
   "subjectId": "polity",
   "subjectName": "Indian Constitution, Polity & Welfare",
-  "catalogUnit": 5,
+  "catalogUnit": null,
   "exam": [
    "group2",
    "group1",
    "aswo"
   ],
   "topics": {
-   "Concepts": "5.4 Decentralisation, community development & local government concepts",
-   "Chapter 39": "5.2 Panchayati Raj (73rd Amendment)",
-   "Chapter 40": "5.3 Municipalities & urban local government (74th Amendment)",
-   "Chapter 42": "5.5 Scheduled & tribal areas (Fifth & Sixth Schedules)",
-   "Chapter 73": "5.6 Co-operative societies (97th Amendment)",
-   "AP State Layer": "5.7 Andhra Pradesh Panchayat Raj Act, 1994 (AP State layer)"
+   "Concepts": {
+    "topic": "Unit 10 intro · Decentralisation and community development",
+    "chapterNo": 91.5
+   },
+   "Chapter 39": {
+    "topic": "Ch 92 · Panchayati Raj (LK 39)",
+    "chapterNo": 92
+   },
+   "AP State Layer": {
+    "topic": "Ch 92 · Panchayati Raj (LK 39)",
+    "chapterNo": 92
+   },
+   "Chapter 40": {
+    "topic": "Ch 93 · Municipalities (LK 40)",
+    "chapterNo": 93
+   },
+   "Chapter 42": {
+    "topic": "Ch 94 · Scheduled and Tribal Areas (LK 42)",
+    "chapterNo": 94
+   },
+   "Chapter 73": {
+    "topic": "Ch 95 · Co-operative Societies (LK 73)",
+    "chapterNo": 95
+   }
   }
  }
 }

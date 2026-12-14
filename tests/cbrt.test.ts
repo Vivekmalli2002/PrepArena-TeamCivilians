@@ -6,11 +6,12 @@ const items = parseCbrt(JSON.parse(readFileSync("public/data/cbrt.json", "utf8")
 const base = { pyq: true, expected: true, order: "shuffle" as const, mode: "exam" as const, minutes: 150, schemeId: "appsc", day: "2026-12-14", title: "CBRT Practice" };
 
 describe("CBRT practice", () => {
-  it("lists Polity Unit 10 with its six chapters and 337 questions (32 previous-year)", () => {
+  it("lists Polity Unit 10 with its chapters in the order of the practice index and 337 questions (32 previous-year)", () => {
     const u = unitsOf(items);
     expect(u).toHaveLength(1);
     expect(u[0]).toMatchObject({ subject: "Polity", unit: "Unit 10 · Local Government", count: 337, pyqs: 32 });
-    expect(u[0].chapters.map((c) => c.count)).toEqual([21, 165, 73, 32, 28, 18]);
+    expect(u[0].chapters.map((c) => c.count)).toEqual([21, 183, 73, 32, 28]);
+    expect(u[0].chapters.map((c) => c.name.slice(0, 6))).toEqual(["Unit 1", "Ch 92 ", "Ch 93 ", "Ch 94 ", "Ch 95 "]);
     expect(CBRT_DAILY).toEqual({ min: 150, max: 200 });
   });
   it("builds a set of the asked size, from the chosen chapters, as a TCS-style exam", () => {
@@ -31,9 +32,9 @@ describe("CBRT practice", () => {
     expect(available(items, false, false)).toHaveLength(0);
     expect(cbrtTest({ ...base, pool: items, count: 10, pyq: false, expected: false }, {})).toBeNull();
     const book = cbrtTest({ ...base, pool: items, count: 60, order: "book" }, {})!;
-    const no = new Map(items.map((x) => [x.id, x.no]));
-    const seq = book.qids.map((id) => no.get(id)!);
-    expect(seq).toEqual([...seq].sort((a, b) => a - b));
+    const at = new Map(items.map((x) => [x.id, x.chapterNo * 1000 + x.no]));
+    const seq = book.qids.map((id) => at.get(id)!);
+    expect(seq).toEqual([...seq].sort((a, b) => a - b)); // chapters in the order of the index, questions in book order inside a chapter
   });
   it("prefers questions not seen before and untimed practice has no clock", () => {
     const seen = Object.fromEntries(items.slice(0, 200).map((x) => [x.id, { n: 1, c: 1, last: 1 }]));

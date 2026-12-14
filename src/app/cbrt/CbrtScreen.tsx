@@ -231,7 +231,7 @@ export function CbrtScreen() {
           onChange={setOrder}
           options={[
             { value: "shuffle", label: "Shuffled" },
-            { value: "book", label: "Book order" },
+            { value: "book", label: "Index order" },
           ]}
         />
         <p className="text-xs text-muted">

@@ -435,7 +435,14 @@ for (const [key, qs] of [...byTopic].sort((a, b) => b[1].length - a[1].length)) 
 }
 // Chapters follow the syllabus order inside each subject (unit = chapter number); other topics keep size order.
 const subjectRank = new Map([...new Set(topics.map((t) => t.subject))].map((id, i) => [id, i]));
-const chapterNo = (n) => { const m = /^(\d+)\.(\d+) /.exec(n); return m ? Number(m[1]) * 100 + Number(m[2]) : 1e6; };
+// "1.3 Fundamental Rights" -> 103; "Ch 92 · Panchayati Raj" (Polity index chapter) -> 9200; "Unit 10 intro" sorts just before chapter 92
+const chapterNo = (n) => {
+  let m = /^(\d+)\.(\d+) /.exec(n);
+  if (m) return Number(m[1]) * 100 + Number(m[2]);
+  m = /^Ch (\d+(?:\.\d+)?) ·/.exec(n);
+  if (m) return Number(m[1]) * 100;
+  return /^Unit 10 intro/.test(n) ? 9150 : 1e6;
+};
 topics.sort((a, b) => subjectRank.get(a.subject) - subjectRank.get(b.subject) || (a.chapterOrder ?? 0) - (b.chapterOrder ?? 0) || (a.unit ?? 1e6) - (b.unit ?? 1e6) || chapterNo(a.name) - chapterNo(b.name));
 const active = topics.reduce((n, t) => n + t.qids.length, 0);
 const subjectList = [...subjects.values()].map((s) => ({
@@ -445,8 +452,8 @@ const subjectList = [...subjects.values()].map((s) => ({
 // CBRT practice index: the live questions of every question-bank unit, so the practice screen can pick by subject, unit and chapter.
 {
   const live = new Set(topics.flatMap((t) => t.qids));
-  const items = [...QB].filter(([id]) => live.has(id)).map(([id, b]) => [id, b.subject, b.unit, b.chapter, b.part, b.no, b.pyq ? 1 : 0, b.stars ?? 0]);
-  writeFileSync(join(OUT, "cbrt.json"), JSON.stringify({ version, fields: ["id", "subject", "unit", "chapter", "part", "no", "pyq", "stars"], items }));
+  const items = [...QB].filter(([id]) => live.has(id)).map(([id, b]) => [id, b.subject, b.unit, b.chapter, b.part, b.no, b.pyq ? 1 : 0, b.stars ?? 0, b.chapterNo ?? 0]);
+  writeFileSync(join(OUT, "cbrt.json"), JSON.stringify({ version, fields: ["id", "subject", "unit", "chapter", "part", "no", "pyq", "stars", "chapterNo"], items }));
 }
 writeFileSync(join(OUT, "index.json"), JSON.stringify({ version, subjects: subjectList, meta: bank.meta, total: active, topics }));
 console.log(

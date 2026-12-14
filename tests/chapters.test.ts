@@ -31,7 +31,7 @@ describe("topics are grouped into a short list of book-style chapters", () => {
     }
     // Polity's old questions were retired (data/retired.json); only the new Unit 10 question bank is live
     const polity = ch.topics.filter((t) => t.subject === "polity").map((t) => t.name);
-    expect(polity).toEqual(["Amendments & local government"]);
+    expect(polity).toEqual(["Unit 10 · Centralisation vs Decentralisation — Local Government"]);
     expect(ch.topics.find((t) => t.name === "Ancient India")!.subtopics.some((s) => s.name === "Mauryan Empire & Ashoka")).toBe(true);
     expect(ch.topics.find((t) => t.name === "Physics")!.subtopics.length).toBeGreaterThan(5);
   });

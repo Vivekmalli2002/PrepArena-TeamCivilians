@@ -190,3 +190,7 @@ Unit questions are never hidden as duplicates of older questions, so a unit alwa
 ## Retiring an old question bank
 
 `data/retired.json` replaces a subject's old questions by a new bank: every question of the subject whose source does not start with one of `keepSources` is withdrawn (it stays in its topic file, so old results still open, but it is never offered). Polity is retired this way (`keepSources: ["YUDDAM"]`, the question-bank units). To bring the old questions back, delete the subject's entry and rebuild. Question-bank questions that are real previous-year questions carry `pyq: true` and show a "PYQ" badge in the player, results, flashcards and mistakes.
+
+## Polity practice order
+
+`data/polity-index.json` is the practice-order index for Polity ("Indian Polity 360°": 95 chapters in APPSC Group-II Units 6–10, with Laxmikanth chapter numbers and pages). Polity topics are named `Ch <n> · <chapter> (LK <lk>)` and grouped into the five units by `data/chapter-groups.json`, so the quiz pickers, custom tests, flashcards and CBRT practice list Polity in the order of the index (Unit 6 → 10, chapter 1 → 95). A question-bank unit PDF is attached to the index by giving each of its chapters the index chapter number in `data/qb-units.json` (Unit 10: Panchayati Raj = Ch 92, Municipalities = Ch 93, Scheduled and Tribal Areas = Ch 94, Co-operative Societies = Ch 95).
