@@ -99,9 +99,24 @@ function Dashboard() {
         </button>
       </motion.div>
 
+      {/* CBRT practice comes first */}
+      <motion.div variants={enter.item} className="mt-5">
+        <Link href="/cbrt">
+          <Card strong className="flex items-center gap-4 p-4 transition hover:-translate-y-0.5">
+            <div className="grid size-12 shrink-0 place-items-center rounded-2xl bg-primary-soft text-primary">
+              <ClipboardList size={24} />
+            </div>
+            <div className="min-w-0 flex-1">
+              <h3 className="font-display font-bold">CBRT practice</h3>
+              <p className="text-sm text-muted">TCS-style daily practice, {CBRT_DAILY.min}–{CBRT_DAILY.max} questions with explanations. You choose subject, unit and how many.</p>
+            </div>
+            <ChevronRight size={18} className="text-muted" />
+          </Card>
+        </Link>
+      </motion.div>
       {/* Continue */}
       {inProgress && (
-      <motion.div variants={enter.item} className="mt-5">
+      <motion.div variants={enter.item} className="mt-3">
         {inProgress ? (
           <Card strong className="relative overflow-hidden p-5">
             <div className="absolute -right-10 -top-10 size-40 rounded-full bg-primary/15 blur-2xl" />
@@ -126,22 +141,8 @@ function Dashboard() {
       )}
 
       {/* Study slots + Mock */}
-      <motion.div variants={enter.item} className={inProgress ? "mt-3" : "mt-5"}>
-        <StudySlots bank={bank} attempts={attempts} qstats={qstats} day={today} schemeId={schemeId} start={start} />
-      </motion.div>
       <motion.div variants={enter.item} className="mt-3">
-        <Link href="/cbrt">
-          <Card className="flex items-center gap-4 p-4 transition hover:-translate-y-0.5">
-            <div className="grid size-12 shrink-0 place-items-center rounded-2xl bg-primary-soft text-primary">
-              <ClipboardList size={24} />
-            </div>
-            <div className="min-w-0 flex-1">
-              <h3 className="font-display font-bold">CBRT practice</h3>
-              <p className="text-sm text-muted">TCS-style daily practice, {CBRT_DAILY.min}–{CBRT_DAILY.max} questions with explanations. You choose subject, unit and how many.</p>
-            </div>
-            <ChevronRight size={18} className="text-muted" />
-          </Card>
-        </Link>
+        <StudySlots bank={bank} attempts={attempts} qstats={qstats} day={today} schemeId={schemeId} start={start} />
       </motion.div>
       <div className="mt-3 grid gap-3 sm:grid-cols-2">
         <motion.div variants={enter.item}>
