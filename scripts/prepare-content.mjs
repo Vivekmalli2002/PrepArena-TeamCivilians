@@ -3,7 +3,7 @@
 // Hard schema errors fail the build. `--audit` also writes docs/content-audit.md.
 // The source file is never modified; every change is driven by corrections.json and reported.
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -454,6 +454,9 @@ const subjectList = [...subjects.values()].map((s) => ({
   const live = new Set(topics.flatMap((t) => t.qids));
   const items = [...QB].filter(([id]) => live.has(id)).map(([id, b]) => [id, b.subject, b.unit, b.chapter, b.part, b.no, b.pyq ? 1 : 0, b.stars ?? 0, b.chapterNo ?? 0]);
   writeFileSync(join(OUT, "cbrt.json"), JSON.stringify({ version, fields: ["id", "subject", "unit", "chapter", "part", "no", "pyq", "stars", "chapterNo"], items }));
+
+// Polity 360 revision book as one-line facts (Learn → Facts); read by the app straight from this file.
+if (existsSync("data/polity-facts.json")) copyFileSync("data/polity-facts.json", join(OUT, "facts-polity.json"));
 }
 writeFileSync(join(OUT, "index.json"), JSON.stringify({ version, subjects: subjectList, meta: bank.meta, total: active, topics }));
 console.log(

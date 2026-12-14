@@ -43,7 +43,10 @@ interface AppState {
   syll: Record<string, number>;
   /** Calendar dates (YYYY-MM-DD) the learner marked as done themselves → time. */
   calDone: Record<string, number>;
+  /** Learn → Facts: card key ("chapter.index") → 1 = I remember it, 2 = revise again. */
+  factMarks: Record<string, 1 | 2>;
 
+  markFact: (key: string, mark: 1 | 2 | null) => void;
   setMistakeTag: (id: number, tag: MistakeReason | null) => void;
   /** Your own note on a mistake (what to remember); empty text removes it. */
   setMistakeNote: (id: number, note: string) => void;
@@ -71,7 +74,7 @@ interface AppState {
   /** "I've learnt this": take the question out of the revision set. */
   clearFromRevision: (id: number) => void;
   /** Replace everything with an imported backup. */
-  restore: (s: Pick<AppState, "profile" | "theme" | "attempts" | "qstats" | "bookmarks" | "activeDays"> & Partial<Pick<AppState, "mistakeTags" | "mistakeNotes" | "mistakeDone" | "mains" | "learn" | "sched" | "syll" | "calDone">>) => void;
+  restore: (s: Pick<AppState, "profile" | "theme" | "attempts" | "qstats" | "bookmarks" | "activeDays"> & Partial<Pick<AppState, "mistakeTags" | "mistakeNotes" | "mistakeDone" | "mains" | "learn" | "sched" | "syll" | "calDone" | "factMarks">>) => void;
   setInstallPrompt: (s: AppState["installPrompt"]) => void;
   resetAll: () => void;
 }
@@ -92,6 +95,7 @@ const initial = {
   sched: {} as Record<string, number>,
   syll: {} as Record<string, number>,
   calDone: {} as Record<string, number>,
+  factMarks: {} as Record<string, 1 | 2>,
 };
 
 export const useApp = create<AppState>()(
@@ -191,6 +195,13 @@ export const useApp = create<AppState>()(
             qstats,
             activeDays: s.activeDays.includes(day) ? s.activeDays : [...s.activeDays, day],
           };
+        }),
+      markFact: (key, mark) =>
+        set((s) => {
+          const next = { ...s.factMarks };
+          if (mark) next[key] = mark;
+          else delete next[key];
+          return { factMarks: next };
         }),
       rateCard: (id, knewIt) =>
         set((s) => {
