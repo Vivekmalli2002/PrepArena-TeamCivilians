@@ -26,7 +26,7 @@ export interface Question {
 
 export type Mode = "practice" | "exam";
 
-export type TestKind = "topic" | "subtopic" | "topic-mock" | "mock" | "daily" | "slot" | "custom" | "revision";
+export type TestKind = "topic" | "subtopic" | "topic-mock" | "mock" | "daily" | "slot" | "custom" | "revision" | "cbrt";
 
 export interface TestConfig {
   kind: TestKind;

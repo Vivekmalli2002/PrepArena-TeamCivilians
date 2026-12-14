@@ -266,6 +266,9 @@ const idMap = existsSync(idsFile) ? JSON.parse(readFileSync(idsFile, "utf8")) : 
 let nextId = Math.max(100000, ...Object.values(idMap)) + 1;
 const structured = [];
 const structuredText = [];
+// Question-bank units (data/questions/qb-*.json) carry a `qb` block (subject, unit, chapter, part, PYQ/expected); they feed the CBRT practice section.
+const QB = new Map();
+const QB_UNITS = JSON.parse(readFileSync(join(root, "data/qb-units.json"), "utf8"));
 const qKey = (q) => normQ(q.question) + "|" + q.options.map(normO).join("|");
 const knownQ = new Set([...corrected, ...authored].map(qKey));
 let structuredHeld = 0;
@@ -273,7 +276,7 @@ let structuredDup = 0;
 if (existsSync(DATA)) {
   for (const f of readdirSync(DATA).filter((f) => f.endsWith(".json") && !f.endsWith(".dropped.json") && !f.startsWith("_")).sort()) {
     const slugName = f.replace(/\.json$/, "");
-    const subj = FILE_SUBJECT[slugName];
+    const subj = FILE_SUBJECT[slugName] ?? (slugName.startsWith("qb-") ? QB_UNITS[slugName.slice(3)]?.subjectId : undefined);
     if (!subj) {
       console.error(`data/questions/${f}: add it to FILE_SUBJECT in scripts/prepare-content.mjs`);
       process.exit(1);
@@ -295,6 +298,7 @@ if (existsSync(DATA)) {
       if (d.image) q.image = `/qimg/${slugName}/${d.image}`;
       if (d.flag && /^(resolved|stem-corrected|supported|solution)/.test(d.keyCheck ?? "")) q.revised = d.flag;
       structured.push(q);
+      if (d.qb) QB.set(q.id, d.qb);
       subjectOf.set(q.id, d.subjectId ?? subj);
       unitOf.set(q.id, Number.isInteger(d.unit) ? d.unit : (TOPIC_UNIT[q.topic] ?? null));
       if (GS_TOPICS[d.id]) q.topic = GS_TOPICS[d.id];
@@ -319,7 +323,7 @@ if (existsSync(DATA)) {
       } else if (HOLD.has(d.keyCheck)) {
         quarantine[q.id] = `Answer key not confirmed (${d.keyCheck}): ${d.flag ?? ""}`.trim();
         structuredHeld++;
-      } else if (knownQ.has(qKey(q))) {
+      } else if (knownQ.has(qKey(q)) && !slugName.startsWith("qb-")) {
         duplicateOf[q.id] = [...corrected, ...authored, ...structured].find((x) => qKey(x) === qKey(q)).id;
         structuredDup++;
       }
@@ -423,6 +427,12 @@ const subjectList = [...subjects.values()].map((s) => ({
   ...s,
   total: topics.filter((t) => t.subject === s.id).reduce((n, t) => n + t.qids.length, 0),
 }));
+// CBRT practice index: the live questions of every question-bank unit, so the practice screen can pick by subject, unit and chapter.
+{
+  const live = new Set(topics.flatMap((t) => t.qids));
+  const items = [...QB].filter(([id]) => live.has(id)).map(([id, b]) => [id, b.subject, b.unit, b.chapter, b.part, b.no, b.pyq ? 1 : 0, b.stars ?? 0]);
+  writeFileSync(join(OUT, "cbrt.json"), JSON.stringify({ version, fields: ["id", "subject", "unit", "chapter", "part", "no", "pyq", "stars"], items }));
+}
 writeFileSync(join(OUT, "index.json"), JSON.stringify({ version, subjects: subjectList, meta: bank.meta, total: active, topics }));
 console.log(
   `content v${version}: ${raw.length} questions → ${active} active in ${topics.length} topics ` +
