@@ -170,3 +170,15 @@ Polity, History, Economy, Geography, Science & Technology, Society, Mental Abili
 ## Chapters in the quiz pickers
 
 The question bank has hundreds of topics, so the Tests tab, the custom-test builder and the flashcard decks list book-style chapters instead (about 8–10 per general-studies subject; e.g. History → Ancient India, Medieval India, Modern India, AP history …). `data/chapter-groups.json` maps topic names to chapters (first matching rule wins; rule order is the display order; `numericals` are grouped by their source subject); `scripts/prepare-content.mjs` writes `chapter` on each topic and `chaptersBank()` in `src/lib/bank.ts` merges a chapter's topics for the screens. Opening a chapter lists its topics as sub-topics, so a single topic can still be practised. Subjects without rules (the Civil, Mechanical and Drawing chapters) are shown as they are. Edit the rules to move a topic.
+
+## CBRT practice (question-bank units)
+
+`/cbrt` is a separate daily practice in the TCS iON exam style: the student picks a subject, unit and chapters, sets the number of questions (daily target 150–200, any number up to what is available), chooses exam (timed) or practice mode and starts. Every question has an explanation.
+
+The questions come from the unit PDFs of the "YUDDAM 2027 / Last Minute IAS" question banks. To add one:
+
+1. Add an entry for it to `data/qb-units.json` (subject id, the syllabus unit its questions belong to, and the topic each chapter is filed under).
+2. `python3 -I scripts/extract/qb_unit.py <unit.pdf> <config-name>` writes `data/questions/qb-<config-name>.json` and checks that every question has four options, a key that agrees with the explanation, and an explanation.
+3. `node scripts/prepare-content.mjs` publishes them: the questions join the normal bank (e.g. under Polity → Panchayati Raj) and `public/data/cbrt.json` lists them for the CBRT screen.
+
+Unit questions are never hidden as duplicates of older questions, so a unit always practises in full.

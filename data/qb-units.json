@@ -1,0 +1,15 @@
+{
+ "polity-unit10": {
+  "subjectId": "polity",
+  "subjectName": "Indian Constitution, Polity & Welfare",
+  "catalogUnit": 5,
+  "exam": ["group2", "group1", "aswo"],
+  "topics": {
+   "Concepts": "5.4 Decentralisation, community development & local government concepts",
+   "Chapter 39": "5.2 Panchayati Raj (73rd Amendment)",
+   "Chapter 40": "5.3 Municipalities & urban local government (74th Amendment)",
+   "Chapter 42": "5.5 Scheduled & tribal areas (Fifth & Sixth Schedules)",
+   "Chapter 73": "5.6 Co-operative societies (97th Amendment)"
+  }
+ }
+}
