@@ -17,7 +17,7 @@ describe("questions that repeat the same fact are hidden, the best one stays", (
     }
   });
   it("never hides a question-bank unit question", () => {
-    expect(cbrt.items).toHaveLength(337);
+    expect(cbrt.items).toHaveLength(828);
     for (const it of cbrt.items) expect(String(it[0]) in repeats).toBe(false);
   });
 });

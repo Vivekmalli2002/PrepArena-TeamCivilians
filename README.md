@@ -209,3 +209,22 @@ in order; **Table rows** switches the book's tables, chronologies and profile ca
 - A card's key is `chapter.index`, so re-reading an updated book keeps marks as long as the chapter's order is unchanged.
 - The old question flashcards are still there as **Q cards** for the subjects that have no fact book yet.
 - A new subject book in the same layout can be added the same way (a second JSON and loader entry).
+
+## Polity question bank: Units 6–9 (filed by the Polity 360 index)
+
+Units 6–9 of the YUDDAM 2027 Polity question bank (491 questions: 75 + 82 + 90 + 244, 132 of them previous-year questions) are imported
+like Unit 10, but filed by the **index** instead of by the PDF's coarse chapter groups: `data/qb-units.json` entries `polity-unit6` …
+`polity-unit9` have `"index": true`, and `scripts/extract/qb_unit.py` files every question under a chapter of the Polity 360 index
+(`Ch 5 · Preamble of the Constitution (LK 5)`):
+
+1. the PDFs speak in Laxmikanth chapters ("Chapters 3–7, 95", "Part 2 · Preamble (Chapter 5)"); `data/polity-index.json` maps each LK
+   number to its index chapter;
+2. a Part that names one chapter files its questions there; a Part that names several (or an "Extra Expected Set") is split by the
+   keywords of `data/polity-chapter-keywords.json` (first among the Part's chapters, then among all chapters on a clear stem hit);
+   `partChapters` in the config pins a Part by hand (used for the Unit 9 current-affairs add-ons);
+3. what no keyword places goes to "Ch N.5 · Unit U — other questions", at the end of its unit.
+
+Questions asked in two units sit under one chapter (Centre–State relations has the Unit 8 and the Unit 9 questions), and a body asked in the
+wrong unit moves to its own chapter (CAT / NGT asked in Unit 8 sit in "Ch 39 · Tribunals"). Re-run with
+`python3 -I scripts/extract/qb_unit.py <pdf> polity-unit6` (etc.) after editing the keywords. Every question is checked: four options, a key
+that agrees with its explanation, an explanation.

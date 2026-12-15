@@ -29,9 +29,9 @@ describe("topics are grouped into a short list of book-style chapters", () => {
       expect(own.length, s).toBeLessThanOrEqual(14);
       for (const t of own) if (bank.topics.filter((x) => x.subject === s && x.chapter === t.name).length > 1) expect(t.subtopics.reduce((n, x) => n + x.qids.length, 0)).toBe(t.count);
     }
-    // Polity's old questions were retired (data/retired.json); only the new Unit 10 question bank is live
-    const polity = ch.topics.filter((t) => t.subject === "polity").map((t) => t.name);
-    expect(polity).toEqual(["Unit 10 · Centralisation vs Decentralisation — Local Government"]);
+    // Polity's old questions were retired (data/retired.json); only the new question bank (Units 6–10) is live
+    const polity = ch.topics.filter((t) => t.subject === "polity").map((t) => t.name.split(" · ")[0]);
+    expect(polity).toEqual(["Unit 6", "Unit 7", "Unit 8", "Unit 9", "Unit 10"]);
     expect(ch.topics.find((t) => t.name === "Ancient India")!.subtopics.some((s) => s.name === "Mauryan Empire & Ashoka")).toBe(true);
     expect(ch.topics.find((t) => t.name === "Physics")!.subtopics.length).toBeGreaterThan(5);
   });
