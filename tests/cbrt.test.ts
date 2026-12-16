@@ -2,7 +2,8 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { available, CBRT_DAILY, cbrtKeyPrefix, cbrtTest, doneToday, parseCbrt, unitsOf } from "@/lib/cbrt";
 
-const items = parseCbrt(JSON.parse(readFileSync("public/data/cbrt.json", "utf8")));
+const all = parseCbrt(JSON.parse(readFileSync("public/data/cbrt.json", "utf8")));
+const items = all.filter((x) => x.subject === "Polity"); // the Polity tests below; Geography has its own block at the end
 const base = { pyq: true, expected: true, order: "shuffle" as const, mode: "exam" as const, minutes: 150, schemeId: "appsc", day: "2026-12-14", title: "CBRT Practice" };
 
 describe("CBRT practice", () => {
@@ -68,5 +69,25 @@ describe("Polity question bank", () => {
     expect(polity.reduce((n, t) => n + t.qids.length, 0)).toBe(828);
     expect(polity.reduce((n, t) => n + t.all.length, 0)).toBeGreaterThan(1300); // the retired ones stay in the files
     expect(items.filter((x) => x.pyq)).toHaveLength(164);
+  });
+});
+
+describe("Geography question bank in CBRT practice", () => {
+  it("lists the book's 12 units in order, each with its parts in the book's order", () => {
+    const g = unitsOf(all).filter((x) => x.subject === "Geography");
+    expect(g.map((x) => [x.unit.split(" · ")[0], x.count, x.pyqs])).toEqual([
+      ["Unit 1", 57, 6], ["Unit 2", 84, 19], ["Unit 3", 72, 15], ["Unit 4", 46, 6], ["Unit 5", 80, 18], ["Unit 6", 90, 39],
+      ["Unit 7", 98, 16], ["Unit 8", 101, 24], ["Unit 9", 59, 13], ["Unit 10", 66, 29], ["Unit 11", 47, 3], ["Unit 12", 17, 0],
+    ]);
+    for (const [i, x] of g.entries()) {
+      const nos = x.chapters.map((c) => Number(/^\d+\.(\d+) /.exec(c.name)![1]));
+      expect(nos, x.unit).toEqual([...nos].sort((a, b) => a - b));
+      expect(x.chapters.every((c) => c.name.startsWith(`${i + 1}.`)), x.unit).toBe(true);
+    }
+  });
+  it("builds a previous-year-only Geography set from one unit", () => {
+    const pool = all.filter((x) => x.subject === "Geography" && x.unit.startsWith("Unit 6 "));
+    const t = cbrtTest({ ...base, pool, count: 500, expected: false }, {}, 3)!;
+    expect(t.qids).toHaveLength(39);
   });
 });

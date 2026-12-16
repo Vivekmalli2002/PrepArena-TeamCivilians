@@ -1,0 +1,3334 @@
+[
+ {
+  "id": "QB-geography-unit7-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "Consider the following statements: I. The monsoons are primary winds. II. The monsoons are confined only to the tropical lands lying between 20° N and 20° S. III. Distribution of rainfall received from the South-West monsoons is governed mainly by the relief of the country. Which of the above statements are correct?",
+  "options": [
+   "II and III",
+   "I and II",
+   "I and III",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statements II and III are correct (standard key; APPSC has not published a G2 2024 key). According to the NCERT, monsoons are largely confined to the tropics between 20° N and 20° S, and the distribution of south-west monsoon rainfall is controlled mainly by relief: the windward Western Ghats and north\u0002eastern hills get heavy rain, while rain-shadow areas get little.\n\nStatement I is wrong. Monsoons are not primary (planetary) winds like the trades and westerlies; they are seasonal (secondary) winds that reverse direction between summer and winter.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q1 · PYQ APPSC G2 2024 · Q51",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "Pre-monsoon Mango Showers are common in the coastal areas of:",
+  "options": [
+   "Karnataka",
+   "Tamil Nadu",
+   "Gujarat",
+   "Andhra Pradesh"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mango showers are pre-monsoon thundershowers at the end of summer along the coasts of Kerala and Karnataka; they help mangoes to ripen early. (Standard key; APPSC has not published a G2 2024 key.)\n\nOther local storms of the hot season: blossom showers (coffee flowers in Kerala and Karnataka), Nor'westers or Kalbaisakhi (West Bengal and Assam; \"Bardoli Chheerha\" in Assam, good for tea, jute and rice), and the Loo (hot, dry winds of the northern plains).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q2 · PYQ APPSC G2 2024 · Q45",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "Match the following Climatic regions of India according to Koeppen's scheme: List-I (Type of Climate): A. Monsoon with short dry season B. Monsoon with dry summer C. Monsoon with dry winter D. Semi-arid Steppe climate List-II (Areas): I. West coast of India, south of Goa II. Coromandel coast of Tamil Nadu III. Most of North-East India IV. Northwestern Gujarat",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key is A-I, B-II, C-III, D-IV. Amw (monsoon with short dry season) is on the west coast south of Goa; As (monsoon with dry summer) on the Coromandel coast, which gets its rain in winter from the north-east monsoon.\n\nCwg (monsoon with dry winter) is shown in the NCERT for the Ganga plain and much of the north-east; BShw (semi-arid steppe) covers north-western Gujarat, parts of Rajasthan and Punjab; BWhw (hot desert) is western Rajasthan; Aw (tropical savanna) covers most of the Peninsula; Dfc is in Arunachal Pradesh and E (polar) in Ladakh and the high Himalaya.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q3 · PYQ APPSC G1 2024 · Q105",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "Consider the following statements about the mechanism of the Indian monsoon: I. Strong heating of the land in summer creates a low-pressure area over north-west India. II. The shift of the ITCZ northward over the Ganga plain draws south-east trade winds across the Equator, where they turn into south-west winds. III. The withdrawal of the sub-tropical westerly jet stream from north of the Himalaya marks the onset of the monsoon. IV. El Niño years usually bring above-normal monsoon rainfall. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. The westerly jet stream moves north of the Himalaya (it does not withdraw from there) before the onset of the monsoon; this shift and the development of the tropical easterly jet over the Peninsula help the monsoon burst. Statement IV is wrong because El Niño years are generally linked with weak monsoons and droughts.\n\nStatements I and II are correct. The south-east trades cross the Equator and are deflected to the right by the Coriolis force, becoming the south-west monsoon. The heating of the Tibetan plateau also strengthens the easterly jet.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q4 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 4,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit7-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "Match the seasons of India (IMD) with their months: List-I a. Cold weather season b. Hot weather season c. South-west monsoon season d. Retreating (post-monsoon) season List-II i. October and November ii. December to February iii. March to May iv. June to September",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "The India Meteorological Department recognises four seasons: winter (December–February), summer (March–May), south-west monsoon (June–September) and post-monsoon or retreating monsoon (October–November).\n\nIn winter, western disturbances from the Mediterranean bring rain to the north-west, useful for wheat.\n\nIn the post-monsoon season, the \"October heat\" makes the north humid and hot, while Tamil Nadu and coastal Andhra Pradesh get most of their rain from the north-east monsoon and Bay of Bengal cyclones.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q5 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 5,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "Consider the following statements about rainfall in India: I. Mawsynram in Meghalaya receives the highest average annual rainfall in the world. II. Leh (Ladakh) and western Rajasthan receive very little rainfall. III. Rainfall generally decreases from east to west in the northern plains. IV. The windward side of the Western Ghats gets less rain than the leeward side. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. The windward (western) side of the Western Ghats gets very heavy rainfall (over 250 cm), while the leeward side (Pune, the Deccan interior) lies in a rain shadow and gets much less.\n\nStatements I, II and III are correct. Mawsynram and Sohra (Cherrapunji) lie on the southern slopes of the Khasi hills, which trap the Bay of Bengal branch of the monsoon. Rain decreases from Kolkata westward to Delhi and Rajasthan as the monsoon loses moisture.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q6 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 6,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit7-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "The south-west monsoon usually arrives on the Kerala coast around",
+  "options": [
+   "15 April",
+   "15 July",
+   "1 June",
+   "1 September"
+  ],
+  "answerIndex": 2,
+  "explanation": "The normal onset date over Kerala is about 1 June; the monsoon then covers the whole country by about 8 July. In 2025 it reached Kerala on 24 May, its earliest onset since 2009.\n\nThe monsoon begins to withdraw from north-west India around mid-September and from the whole country by mid-October. A \"break in the monsoon\" is a dry spell of days or weeks during the rainy season.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q7 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 7,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.1 Climate and Monsoon",
+  "subtopic": "Climate and Monsoon",
+  "unit": null,
+  "question": "The Arabian Sea branch and the Bay of Bengal branch of the south-west monsoon meet over the",
+  "options": [
+   "North-western part of the Ganga plain",
+   "Kerala coast",
+   "Andaman Islands",
+   "Coromandel coast"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Arabian Sea branch moves north along the west coast and across central India, and the Bay of Bengal branch turns west along the Himalaya; the two meet over the north-western Ganga plains (around Punjab and Haryana).\n\nThe Tamil Nadu coast stays fairly dry during the south-west monsoon because it lies in the rain shadow of the Western Ghats and parallel to the Bay of Bengal winds.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q8 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.1 Climate and Monsoon",
+   "chapterNo": 1,
+   "part": "Climate and Monsoon",
+   "no": 8,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Peaty soils are one of the major soils of India. These are found in:",
+  "options": [
+   "the areas of low rainfall with low leaching activity.",
+   "the areas of high temperature and high rainfall with intense leaching.",
+   "the areas of heavy rainfall and high humidity with good vegetation.",
+   "the areas of semi-arid climate with salinity."
+  ],
+  "answerIndex": 2,
+  "explanation": "Peaty soils form in areas of heavy rainfall and high humidity with good growth of vegetation, where large amounts of dead organic matter collect; they are rich in humus and often black and acidic.\n\nThey are found in Kerala (Kuttanad), the Sundarbans delta of West Bengal, coastal Odisha and Tamil Nadu, and parts of north Bihar and Uttarakhand. The second option describes laterite soils and the fourth saline soils.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q9 · PYQ APPSC G1 2024 · Q107",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "In India, very deep black soils are found in:",
+  "options": [
+   "North-Western part of the Deccan Plateau",
+   "Eastern part of the Deccan Plateau",
+   "Southern part of the Deccan Plateau",
+   "South-Eastern part of the Deccan Plateau"
+  ],
+  "answerIndex": 0,
+  "explanation": "According to the NCERT, black soils are very deep in the upper reaches of the Godavari and Krishna and in the north-western part of the Deccan plateau (Maharashtra). (Standard key; APPSC has not published a G2 2024 key.)\n\nBlack (regur) soils formed from Deccan basalt cover large parts of Maharashtra, Madhya Pradesh, Gujarat, Andhra Pradesh, Telangana and Karnataka. They are clayey, hold moisture, crack deeply in summer (\"self-ploughing\"), are rich in lime, iron, magnesia and potash but poor in nitrogen, phosphorus and organic matter, and are ideal for cotton.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q10 · PYQ APPSC G2 2024 · Q46",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Which soils in Andhra Pradesh are also called as Regurs or Vertisols?",
+  "options": [
+   "Red soils",
+   "Skeletal soils",
+   "Black soils",
+   "Lateritic soils"
+  ],
+  "answerIndex": 2,
+  "explanation": "Black soils are called regur (from the Telugu word \"reguda\") or black cotton soils, and in soil taxonomy they are vertisols.\n\nIn Andhra Pradesh black soils occur in the Krishna and Godavari districts and in Kurnool, Nandyal, Kadapa and Anantapur areas; red soils are the most widespread soil of the State.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q11 · PYQ APPSC CBRT · DyEO Screening 25 May 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 11,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Identify the incorrect statement:",
+  "options": [
+   "The geographical extent of Laterite soils in Andhra Pradesh is very limited.",
+   "Laterites are formed in semi arid and low rainfall regions.",
+   "Laterites are less fertile and appear red and yellowish red.",
+   "Laterites can be used to grow Mango, Cashewnut orchards."
+  ],
+  "answerIndex": 1,
+  "explanation": "The second statement is incorrect. Laterite soils form under high temperature and high rainfall with alternating wet and dry seasons, where heavy rain leaches away silica, lime and other bases and leaves oxides of iron and aluminium.\n\nThe other statements are correct. In Andhra Pradesh laterites are limited to small patches in the Eastern Ghats and coastal areas (East Godavari, Visakhapatnam region). They are poor in nitrogen, potash and lime, but with manuring they grow cashew, tea, coffee, rubber and mangoes. (Standard key; APPSC has not published a G2 2024 key.)",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q12 · PYQ APPSC G2 2024 · Q49",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 12,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Laterite soils typically develop in Andhra Pradesh with which of the following conditions?",
+  "options": [
+   "Low temperature and low rainfall",
+   "High temperature and high rainfall",
+   "Moderate temperature and moderate rainfall",
+   "High temperature and low rainfall"
+  ],
+  "answerIndex": 1,
+  "explanation": "Laterite soils develop under high temperature and high rainfall, which cause intense leaching (laterisation).\n\nThe word laterite comes from the Latin \"later\" (brick); the soil hardens on exposure to air and is cut into building blocks.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q13 · PYQ APPSC CBRT · Common GS 28 Apr 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 13,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Select the correct option with respect to the following statements. Statement I: There are various types of soils and the formation of a soil is primarily influenced by factors such as climate, altitude and composition of bedrock. Statement II: Agro-climatic zones are geographical regions delineated based on climatic parameters, soil types, topography and other factors that influence agricultural practices.",
+  "options": [
+   "Both Statement I and Statement II are correct and Statement II is the correct explanation for Statement I.",
+   "Both Statement I and Statement II are correct and Statement II is not the correct explanation for Statement I.",
+   "Statement I is correct, but Statement II is incorrect.",
+   "Statement I is incorrect, but Statement II is correct."
+  ],
+  "answerIndex": 1,
+  "explanation": "Both statements are correct, but Statement II does not explain Statement I. Statement I is about how soils are formed; Statement II defines agro-climatic zones, which use soil as one of several factors.\n\nThe Planning Commission divided India into 15 agro-climatic zones (1988). Andhra Pradesh has six agro\u0002climatic zones: North Coastal, Godavari, Krishna, Southern, Scarce Rainfall and High Altitude–Tribal zones.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q14 · PYQ APPSC CBRT · DyEO Mains 26 Mar 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 14,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Match the soils of India with their typical features: List-I a. Alluvial soils b. Black soils c. Red soils d. Arid soils List-II i. Clayey, moisture-retentive, cotton ii. Red colour due to iron oxide; poor in nitrogen iii. Sandy, saline; kankar layer; western Rajasthan iv. Largest area (about 40 per cent); khadar and bhangar",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-iv, b-iii, c-i, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Alluvial soils cover the largest area (about 40 per cent) in the northern plains and deltas; new alluvium is khadar and old alluvium bhangar. Black soils hold moisture and suit cotton. Red soils get their colour from iron oxide (yellow when hydrated) and develop on crystalline rocks.\n\nArid soils of western Rajasthan are sandy, saline and low in humus, with a lime (kankar) layer below. The ICAR/NCERT classification has eight groups: alluvial, black, red and yellow, laterite, arid, saline, peaty and forest soils.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit7-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Consider the following statements about saline soils: I. They are also called usara, reh or kallar soils. II. They are found in the Rann of Kachchh and in delta areas affected by sea water. III. Over-irrigation in canal areas, as in Punjab and Haryana, can make soils saline. IV. Adding gypsum helps to reclaim saline soils. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four statements are correct. Saline and alkaline soils contain a high proportion of sodium, potassium and magnesium salts and are infertile. They occur in dry areas, in the Rann of Kachchh and in coastal deltas.\n\nIn intensively irrigated areas of Punjab and Haryana, waterlogging and capillary action bring salts to the surface. Farmers add gypsum to solve the problem of salinity.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q16 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 16,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.2 Soils",
+  "subtopic": "Soils",
+  "unit": null,
+  "question": "Match the methods of soil conservation with where they are used: List-I a. Contour ploughing b. Terrace farming c. Shelter belts d. Strip cropping List-II i. Rows of trees to check wind erosion in dry areas ii. Ploughing along the contours on gentle slopes iii. Strips of grass between crops to slow wind and water iv. Cutting steps on hill slopes",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Contour ploughing slows water running down a slope. Terraces on hill slopes reduce the length of slope and soil loss. Shelter belts of trees protect fields from wind erosion in Rajasthan and other dry regions.\n\nGully erosion forms ravines (Chambal); sheet and rill erosion remove topsoil from slopes. The Soil Health Card scheme (2015) gives farmers advice on nutrients for their fields.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q17 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.2 Soils",
+   "chapterNo": 2,
+   "part": "Soils",
+   "no": 17,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.3 Natural Vegetation and Forests",
+  "subtopic": "Natural Vegetation and Forests",
+  "unit": null,
+  "question": "In India, Sholas are:",
+  "options": [
+   "Tropical forests found in the Bastar region",
+   "Tropical evergreen forests of Andaman & Nicobar islands",
+   "Moist deciduous forests in the North-eastern states",
+   "Temperate forests in the Anaimalai and Palani hills"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sholas are temperate (montane) evergreen forests found in patches in the high valleys of the Nilgiris, Anaimalai and Palani hills of the Western Ghats, surrounded by grasslands.\n\nThey act like sponges that store rain water and feed rivers. The Nilgiri tahr lives in the shola–grassland ecosystem.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q18 · PYQ APPSC G1 2024 · Q108",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.3 Natural Vegetation and Forests",
+   "chapterNo": 3,
+   "part": "Natural Vegetation and Forests",
+   "no": 18,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.3 Natural Vegetation and Forests",
+  "subtopic": "Natural Vegetation and Forests",
+  "unit": null,
+  "question": "The most widespread forests in India are:",
+  "options": [
+   "Tropical Evergreen forests",
+   "Semi-Evergreen forests",
+   "Tropical Deciduous forests",
+   "Temperate Deciduous forests"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tropical deciduous (monsoon) forests are the most widespread forests of India. Moist deciduous forests grow where rainfall is 100–200 cm and dry deciduous where it is 70–100 cm; trees shed their leaves in the dry season. (Standard key; APPSC has not published a G2 2024 key.)\n\nTeak and sal are the most important trees; others are shisham, sandalwood, khair, kusum, arjun and mulberry.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q19 · PYQ APPSC G2 2024 · Q47",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.3 Natural Vegetation and Forests",
+   "chapterNo": 3,
+   "part": "Natural Vegetation and Forests",
+   "no": 19,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.3 Natural Vegetation and Forests",
+  "subtopic": "Natural Vegetation and Forests",
+  "unit": null,
+  "question": "Mahogany, ebony and rosewood are the important trees of _______.",
+  "options": [
+   "Tropical deciduous forest",
+   "Mountain vegetation",
+   "Tropical Evergreen Forests",
+   "Mangrove forests"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mahogany, ebony and rosewood are hardwood trees of the tropical evergreen forests, which grow where rainfall is over 200 cm: the Western Ghats, the north-eastern hills and the Andaman and Nicobar Islands.\n\nThese forests are dense and multi-layered; trees do not shed leaves all at once, so the forest looks green all year.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q20 · PYQ APPSC CBRT · DyEO Screening 25 May 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.3 Natural Vegetation and Forests",
+   "chapterNo": 3,
+   "part": "Natural Vegetation and Forests",
+   "no": 20,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.3 Natural Vegetation and Forests",
+  "subtopic": "Natural Vegetation and Forests",
+  "unit": null,
+  "question": "According to the Indian Forest Act, 1927, which of the following is the most appropriate sequence which shows the degree of protection between different forest types?",
+  "options": [
+   "Reserved Forest > Protected Forest > Village Forest",
+   "Protected Forest > Reserved Forest > Village Forest",
+   "Village Forest > Reserved Forest > Protected Forest",
+   "Reserved Forest > Village Forest > Protected Forest"
+  ],
+  "answerIndex": 0,
+  "explanation": "Reserved forests have the most protection: almost all activities such as hunting, grazing and cutting are banned unless specifically allowed. Protected forests have less protection (activities are allowed unless banned). Village forests are managed by village communities.\n\nIn India, more than half of the forest land is reserved forest. Unclassed forests belong to neither category.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q21 · PYQ APPSC G1 2022 · Q99",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.3 Natural Vegetation and Forests",
+   "chapterNo": 3,
+   "part": "Natural Vegetation and Forests",
+   "no": 21,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.3 Natural Vegetation and Forests",
+  "subtopic": "Natural Vegetation and Forests",
+  "unit": null,
+  "question": "Match the given mangrove forests of India with their respective state location and select the correct answer from the codes. Name of Mangrove Forest: A. Sundarbans B. Pichavaram Mangroves C. Bhitarkanika Mangroves D. Baratang Mangroves State: (i) West Bengal (ii) Odisha (iii) Andamans (iv) Tamil Nadu",
+  "options": [
+   "A – i, B – ii, C – iii, D – iv",
+   "A – ii, B – iv, C – iii, D – i",
+   "A – i, B – iv, C – ii, D – iii",
+   "A – ii, B – iii, C – i, D – iv"
+  ],
+  "answerIndex": 2,
+  "explanation": "The correct matching is A-i, B-iv, C-ii, D-iii. The Sundarbans are in West Bengal; Pichavaram is near Chidambaram (Tamil Nadu); Bhitarkanika is in Odisha, famous for saltwater crocodiles; Baratang is in the Andaman Islands.\n\nIn Andhra Pradesh, the Coringa mangroves (Kakinada) are the second-largest mangrove area on the east coast after the Sundarbans; Krishna mangroves are in the Krishna estuary. West Bengal has the largest mangrove cover, followed by Gujarat.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q22 · PYQ APPSC CBRT · Common GS 28 Apr 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.3 Natural Vegetation and Forests",
+   "chapterNo": 3,
+   "part": "Natural Vegetation and Forests",
+   "no": 22,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.3 Natural Vegetation and Forests",
+  "subtopic": "Natural Vegetation and Forests",
+  "unit": null,
+  "question": "Match the forest types with the rainfall they need: List-I a. Tropical evergreen b. Tropical moist deciduous c. Tropical dry deciduous d. Tropical thorn List-II i. 70–100 cm ii. Less than 70 cm iii. 100–200 cm iv. Over 200 cm",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tropical evergreen forests need more than 200 cm of rain; moist deciduous 100–200 cm; dry deciduous 70–100 cm; thorn forests and scrub less than 70 cm (Rajasthan, Gujarat, Haryana and the rain-shadow parts of the Deccan).\n\nMontane forests change with altitude; littoral and swamp forests (mangroves) grow on coasts and deltas.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q23 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.3 Natural Vegetation and Forests",
+   "chapterNo": 3,
+   "part": "Natural Vegetation and Forests",
+   "no": 23,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit7-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.3 Natural Vegetation and Forests",
+  "subtopic": "Natural Vegetation and Forests",
+  "unit": null,
+  "question": "Consider the following statements based on the India State of Forest Report (ISFR) 2023: I. The total forest and tree cover of India is about 25 per cent of its geographical area. II. Madhya Pradesh has the largest forest cover by area, followed by Arunachal Pradesh and Chhattisgarh. III. Mizoram has the highest forest cover as a percentage of its area among States. IV. The National Forest Policy, 1988 aims to keep one-third of the country under forest or tree cover. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I and IV only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All four statements are correct. According to ISFR 2023 (released in December 2024), forest and tree cover together are about 25.17 per cent of India's area (forest cover about 21.76 per cent and tree cover about 3.41 per cent).\n\nMadhya Pradesh, Arunachal Pradesh and Chhattisgarh have the largest forest areas; Mizoram has the highest percentage among States and Lakshadweep among Union Territories. The National Forest Policy aims at 33 per cent of the area (two-thirds in hills). ISFR is published every two years by the Forest Survey of India, Dehradun.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q24 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.3 Natural Vegetation and Forests",
+   "chapterNo": 3,
+   "part": "Natural Vegetation and Forests",
+   "no": 24,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit7-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.4 Wildlife and Protected Areas",
+  "subtopic": "Wildlife and Protected Areas",
+  "unit": null,
+  "question": "Match the following Tiger Reserves with their States (location): Tiger Reserves: a. Periyar b. Sariska c. Buxa d. Indravati States: I. Chhattisgarh II. Rajasthan III. West Bengal IV. Kerala",
+  "options": [
+   "a-I, b-II, c-III, d-IV",
+   "a-IV, b-II, c-III, d-I",
+   "a-IV, b-III, c-II, d-I",
+   "a-II, b-IV, c-I, d-III"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct matching is a-IV, b-II, c-III, d-I: Periyar (Kerala), Sariska (Rajasthan), Buxa (West Bengal) and Indravati (Chhattisgarh).\n\nIndia has 58 tiger reserves; the 58th is Madhav (Shivpuri, Madhya Pradesh, March 2025). Madhya Pradesh has the most (9). The largest is Nagarjunasagar–Srisailam in Andhra Pradesh. Project Tiger began in 1973; the first national park was Hailey (now Jim Corbett) National Park, 1936.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q25 · PYQ APPSC G1 2022 · Q113",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.4 Wildlife and Protected Areas",
+   "chapterNo": 4,
+   "part": "Wildlife and Protected Areas",
+   "no": 25,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.4 Wildlife and Protected Areas",
+  "subtopic": "Wildlife and Protected Areas",
+  "unit": null,
+  "question": "Which of the following indicator species are not found in Sri Venkateswara National Park of Andhra Pradesh?",
+  "options": [
+   "Golden gecko",
+   "Slender loris",
+   "Wood stork",
+   "Yellow-throated bulbul"
+  ],
+  "answerIndex": 2,
+  "explanation": "The official key is the wood stork. The wood stork is a wetland bird, not an indicator species of the dry deciduous forests of the Seshachalam hills.\n\nSri Venkateswara National Park (Tirupati and Kadapa districts), in the Seshachalam Biosphere Reserve, is known for the endemic golden gecko, the slender loris, the yellow-throated bulbul and the red sanders tree. (The options other than the key are given here as commonly listed.)",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q26 · PYQ APPSC G1 2022 · Q100",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.4 Wildlife and Protected Areas",
+   "chapterNo": 4,
+   "part": "Wildlife and Protected Areas",
+   "no": 26,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit7-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.4 Wildlife and Protected Areas",
+  "subtopic": "Wildlife and Protected Areas",
+  "unit": null,
+  "question": "Consider the following statements about protected areas in India (December 2026): I. India has 58 tiger reserves. II. India has 18 biosphere reserves, of which 13 are in UNESCO's World Network. III. India has 103 Ramsar sites, with Tamil Nadu having the most. IV. India has 33 elephant reserves. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II, III and IV",
+   "II, III and IV only",
+   "I and IV only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All four statements are correct. India has 58 tiger reserves (Madhav added in March 2025), 18 biosphere reserves (13 in the UNESCO Man and Biosphere network), 103 Ramsar sites (Sukhna and Sauj Jheel added in October 2026) and 33 elephant reserves.\n\nTamil Nadu has the most Ramsar sites (20), followed by Uttar Pradesh (14). The first biosphere reserve was Nilgiri (1986). Re-check these counts in January because they change often.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q27 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.4 Wildlife and Protected Areas",
+   "chapterNo": 4,
+   "part": "Wildlife and Protected Areas",
+   "no": 27,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit7-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.4 Wildlife and Protected Areas",
+  "subtopic": "Wildlife and Protected Areas",
+  "unit": null,
+  "question": "Match the national parks with the animals they are famous for: List-I a. Kaziranga b. Gir c. Dachigam d. Keibul Lamjao List-II i. Asiatic lion ii. Hangul (Kashmir stag) iii. Sangai (brow-antlered deer) iv. One-horned rhinoceros",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-i, b-iii, c-ii, d-iv",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kaziranga (Assam) protects about two-thirds of the world's one-horned rhinos. Gir (Gujarat) is the only home of the Asiatic lion; the May 2025 census counted 891 lions. Dachigam (J&K) protects the hangul.\n\nKeibul Lamjao (Manipur) is the only floating national park, on the phumdis of Loktak Lake. Others: Kuno (Madhya Pradesh) for cheetahs (Project Cheetah, 2022); Desert National Park (Rajasthan) for the Great Indian Bustard; Silent Valley (Kerala) for the lion-tailed macaque; Hemis (Ladakh), the largest national park, for the snow leopard.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q28 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.4 Wildlife and Protected Areas",
+   "chapterNo": 4,
+   "part": "Wildlife and Protected Areas",
+   "no": 28,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit7-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.4 Wildlife and Protected Areas",
+  "subtopic": "Wildlife and Protected Areas",
+  "unit": null,
+  "question": "Arrange the following conservation measures in chronological order: I. Project Tiger II. Wildlife (Protection) Act III. Project Elephant IV. Project Cheetah Select the correct answer using the codes given below:",
+  "options": [
+   "II, I, III, IV",
+   "I, II, III, IV",
+   "II, III, I, IV",
+   "I, III, II, IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "The order is: Wildlife (Protection) Act (1972), Project Tiger (1973), Project Elephant (1992) and Project Cheetah (2022, cheetahs from Namibia released in Kuno National Park on 17 September 2022).\n\nOther milestones: Forest (Conservation) Act 1980, Biological Diversity Act 2002, Forest Rights Act 2006, Compensatory Afforestation Fund Act 2016. Gandhi Sagar Wildlife Sanctuary (Madhya Pradesh) became the second cheetah home in 2025.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q29 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.4 Wildlife and Protected Areas",
+   "chapterNo": 4,
+   "part": "Wildlife and Protected Areas",
+   "no": 29,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.4 Wildlife and Protected Areas",
+  "subtopic": "Wildlife and Protected Areas",
+  "unit": null,
+  "question": "Consider the following statements about the All India Tiger Estimation: I. It is conducted every four years by the National Tiger Conservation Authority with the Wildlife Institute of India. II. The 2022 estimation counted at least 3,682 tigers (average estimate). III. Madhya Pradesh had the highest number of tigers in 2022. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three statements are correct. The fifth cycle (2022) gave an average estimate of 3,682 tigers, about 75 per cent of the world's wild tigers. Madhya Pradesh had the most (785), followed by Karnataka, Uttarakhand and Maharashtra.\n\nThe sixth cycle of the estimation (2026) is in progress. The Nagarjunasagar–Srisailam Tiger Reserve (Andhra Pradesh) is the largest tiger reserve in area.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q30 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.4 Wildlife and Protected Areas",
+   "chapterNo": 4,
+   "part": "Wildlife and Protected Areas",
+   "no": 30,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Consider the following statements about western disturbances: I. They are low-pressure systems that originate over the Mediterranean region. II. They bring winter rain and snow to north-west India. III. Their winter rain is harmful to the rabi wheat crop. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. The light winter rain from western disturbances (called \"mahawat\" in Punjab) is very useful for rabi crops, especially wheat.\n\nStatements I and II are correct. Western disturbances form over the Mediterranean and West Asia and are carried east by the westerly jet stream, bringing rain to the plains and snow to the Himalaya in December–February.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q31 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 31,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "The \"October heat\" in north India refers to",
+  "options": [
+   "Hot and humid weather after the withdrawal of the monsoon",
+   "Heat waves before the onset of the monsoon",
+   "Dry heat caused by the Loo",
+   "Heat from forest fires"
+  ],
+  "answerIndex": 0,
+  "explanation": "As the monsoon withdraws in October, skies clear and temperatures rise, while the ground is still wet.\n\nThis combination of high temperature and humidity makes the weather oppressive, which is called \"October heat\".\n\nBy November, temperatures fall quickly and the cold season begins.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Consider the following statements about red soils: I. They develop on crystalline igneous rocks in areas of low rainfall in the eastern and southern Deccan. II. They look red because of iron diffused in crystalline and metamorphic rocks; they look yellow when hydrated. III. They are rich in nitrogen and humus. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. Red soils are generally poor in nitrogen, phosphorus and humus; they become productive with fertilisers and irrigation.\n\nStatements I and II are correct. Red soils cover Tamil Nadu, Karnataka, Andhra Pradesh, Telangana, Odisha, Chhattisgarh and the Chota Nagpur plateau. Fine-grained red soils are fertile; coarse-grained soils in dry uplands are poor.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q33 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 33,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Consider the following statements about montane forests: I. Natural vegetation changes with altitude in the same way that it changes with latitude. II. Deodar, chir pine and spruce are typical of temperate forests at about 1,500–3,000 m. III. Alpine pastures above the tree line are used for seasonal grazing (transhumance) by tribes such as the Gujjars and Bakarwals. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three statements are correct. In the Himalaya, wet temperate forests (oak, chestnut) give way upward to coniferous forests (pine, deodar, silver fir, spruce), then alpine forests and pastures (silver fir, juniper, birch, rhododendron), and finally mosses and lichens near the snowline.\n\nThe Gujjars, Bakarwals, Bhotiyas and Gaddis move their herds to the high pastures (bugyals in Uttarakhand, margs in Kashmir) in summer.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q34 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 34,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Match the national symbols of India with the species: List-I a. National aquatic animal b. National heritage animal c. National animal d. National bird List-II i. Tiger ii. Ganges river dolphin iii. Peacock iv. Elephant",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-iv, c-ii, d-i",
+   "a-i, b-ii, c-iv, d-iii"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Ganges river dolphin was declared the national aquatic animal in 2009, and the elephant the national heritage animal in 2010. The tiger is the national animal and the peacock the national bird.\n\nProject Dolphin was announced in 2020. Vikramshila Gangetic Dolphin Sanctuary (Bihar) is the only sanctuary for these dolphins; the first survey (2025) counted about 6,300 river dolphins.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q35 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 35,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Consider the following statements about the Wildlife (Protection) Amendment Act, 2022: I. It reduced the number of schedules from six to four. II. It brought the provisions of CITES into the Act. III. It allows elephants to be transferred or transported under certain conditions. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three statements are correct. The 2022 amendment rationalised the schedules (Schedule I and II for animals with different levels of protection, Schedule III for plants, Schedule IV for CITES specimens), added a chapter to implement CITES, and permitted transfer of captive elephants for religious and other purposes under rules.\n\nCITES (Convention on International Trade in Endangered Species) is administered from Geneva; India joined in 1976.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Which one of the following pairs of protected area and State is NOT correctly matched?",
+  "options": [
+   "Silent Valley – Tamil Nadu",
+   "Bhitarkanika – Odisha",
+   "Simlipal – Odisha",
+   "Manas – Assam"
+  ],
+  "answerIndex": 0,
+  "explanation": "The first pair is wrong. Silent Valley National Park is in the Palakkad district of Kerala, in the Nilgiri Biosphere Reserve; it is famous for the lion-tailed macaque and the Save Silent Valley movement of the 1970s–80s.\n\nThe other pairs are correct. Bhitarkanika (Odisha) has mangroves and saltwater crocodiles; Simlipal (Odisha) became a national park in 2025; Manas (Assam) is a World Heritage Site on the Bhutan border.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q37 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 37,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Which coasts of India are most prone to tropical cyclones?",
+  "options": [
+   "The coasts of Kerala and Karnataka",
+   "The coasts of Odisha, Andhra Pradesh, West Bengal and Tamil Nadu",
+   "The coasts of Goa and Maharashtra",
+   "The coast of Lakshadweep only"
+  ],
+  "answerIndex": 1,
+  "explanation": "The east coast, especially Odisha, Andhra Pradesh, West Bengal and Tamil Nadu, faces most of India's cyclones because the Bay of Bengal is warmer and receives systems from the Pacific. Cyclones are most frequent in October–November, with another peak in May.\n\nGujarat is the most cyclone-prone part of the west coast. Andhra Pradesh was hit by cyclones Hudhud (2014), Michaung (2023) and Montha (2025).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q38 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 38,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "Which wind brings winter rainfall to Tamil Nadu and coastal Andhra Pradesh?",
+  "options": [
+   "South-west monsoon",
+   "Western disturbances",
+   "Loo",
+   "North-east monsoon"
+  ],
+  "answerIndex": 3,
+  "explanation": "The north-east (retreating) monsoon picks up moisture over the Bay of Bengal and brings rain to Tamil Nadu and south coastal Andhra Pradesh in October–December.\n\nWestern disturbances bring winter rain to north-west India; the Loo is a hot, dry summer wind.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "Which type of soil covers the largest area in India?",
+  "options": [
+   "Black soil",
+   "Red soil",
+   "Alluvial soil",
+   "Laterite soil"
+  ],
+  "answerIndex": 2,
+  "explanation": "Alluvial soils cover about 40 per cent of India's area, mainly in the northern plains and coastal deltas; they are very fertile.\n\nRed and yellow soils and black soils come next. In Andhra Pradesh, red soils are the most widespread.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The \"Kalbaisakhi\" or Nor'westers are dreaded evening thunderstorms of",
+  "options": [
+   "West Bengal",
+   "Kerala",
+   "Punjab",
+   "Gujarat"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kalbaisakhi (\"calamity of the month of Baisakh\") are violent pre-monsoon thunderstorms of West Bengal and Assam in April–May. In Assam they are called \"Bardoli Chheerha\" and are useful for tea, jute and rice.\n\nMango showers occur in Kerala and Karnataka; the Loo blows in the northern plains.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "Which is the largest national park in India by area?",
+  "options": [
+   "Jim Corbett National Park",
+   "Hemis National Park",
+   "Kaziranga National Park",
+   "Gir National Park"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hemis National Park in Ladakh, home of the snow leopard, is the largest national park in India.\n\nJim Corbett (Uttarakhand, 1936) is the oldest national park; the Nagarjunasagar–Srisailam Tiger Reserve (Andhra Pradesh) is the largest tiger reserve.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The Great Indian Bustard, a critically endangered bird, is mainly found in",
+  "options": [
+   "Rajasthan",
+   "Kerala",
+   "Assam",
+   "Odisha"
+  ],
+  "answerIndex": 0,
+  "explanation": "Most of the remaining Great Indian Bustards live in the Desert National Park area of Rajasthan; a few are found in Gujarat (Kutch), and Rollapadu (Andhra Pradesh) is a sanctuary for them.\n\nPower lines are a major cause of their death; the Supreme Court has ordered underground cables in key habitats. Captive breeding is carried out at Sam and Ramdevra (Rajasthan).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q43 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 43,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit7-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The Western Ghats were declared a UNESCO World Heritage Site in",
+  "options": [
+   "2002",
+   "2016",
+   "2021",
+   "2012"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Western Ghats were inscribed as a natural World Heritage Site in 2012 for their outstanding biodiversity; they are one of the world's biodiversity hotspots.\n\nIndia has four biodiversity hotspots: the Himalaya, Indo-Burma, Western Ghats–Sri Lanka and Sundaland (Nicobar Islands). The Gadgil (2011) and Kasturirangan (2013) committees recommended ecologically sensitive areas in the Western Ghats.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The first biosphere reserve of India was",
+  "options": [
+   "Nanda Devi",
+   "Nilgiri",
+   "Sundarbans",
+   "Gulf of Mannar"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Nilgiri Biosphere Reserve (1986), covering parts of Tamil Nadu, Kerala and Karnataka, was India's first biosphere reserve and the first to join UNESCO's network (2000).\n\nThe largest biosphere reserve is the Rann of Kachchh (Gujarat). Andhra Pradesh has the Seshachalam Biosphere Reserve (2010).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The highest annual rainfall in India is received at",
+  "options": [
+   "Mahabaleshwar (Maharashtra)",
+   "Agumbe (Karnataka)",
+   "Mawsynram (Meghalaya)",
+   "Shillong (Meghalaya)"
+  ],
+  "answerIndex": 2,
+  "explanation": "Mawsynram, near Sohra (Cherrapunji) on the Khasi hills, receives the highest average annual rainfall (over 1,100 cm). Agumbe is called the \"Cherrapunji of the South\".\n\nShillong lies in the rain shadow and gets much less rain than Mawsynram, though it is close by.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"burst of the monsoon\" refers to",
+  "options": [
+   "The end of the monsoon season",
+   "The sudden onset of heavy rain with the arrival of the south-west monsoon",
+   "A cyclone in the Arabian Sea",
+   "A break in the monsoon"
+  ],
+  "answerIndex": 1,
+  "explanation": "The sudden onset of heavy rain, with thunder and lightning, at the arrival of the south-west monsoon on the Kerala coast is called the \"burst of the monsoon\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which part of India receives rainfall from both the south-west and north-east monsoons?",
+  "options": [
+   "Rajasthan",
+   "Punjab",
+   "Gujarat",
+   "Tamil Nadu and south coastal Andhra Pradesh"
+  ],
+  "answerIndex": 3,
+  "explanation": "The south-east coast gets some rain in the south-west monsoon and most of its rain from the north-east monsoon in October–December.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Coromandel coast receives most of its rainfall in",
+  "options": [
+   "June to September",
+   "March to May",
+   "October to December",
+   "January to February"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tamil Nadu's Coromandel coast lies in the rain shadow during the south-west monsoon and gets its main rain from the north-east monsoon and Bay of Bengal depressions.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which region of India receives the lowest rainfall?",
+  "options": [
+   "Western Rajasthan and Ladakh",
+   "Meghalaya",
+   "Konkan coast",
+   "Assam valley"
+  ],
+  "answerIndex": 0,
+  "explanation": "Western Rajasthan (Jaisalmer area) and the cold desert of Ladakh receive less than 15–20 cm of rain a year.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Agumbe, which receives very heavy rainfall, is in",
+  "options": [
+   "Karnataka",
+   "Kerala",
+   "Tamil Nadu",
+   "Goa"
+  ],
+  "answerIndex": 0,
+  "explanation": "Agumbe in Shivamogga district, Karnataka, on the Western Ghats, is called the \"Cherrapunji of the South\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The rain-shadow region on the leeward side of the Western Ghats includes",
+  "options": [
+   "The Konkan coast",
+   "The Deccan interior around Pune and Bengaluru",
+   "The Malabar coast",
+   "The Kannad plain"
+  ],
+  "answerIndex": 1,
+  "explanation": "Winds lose moisture on the windward western slopes, so the eastern (leeward) side, such as the Deccan interior, gets much less rain.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "\"Mahawat\" is the local name for",
+  "options": [
+   "A hot summer wind",
+   "A monsoon flood",
+   "Winter rain from western disturbances in Punjab",
+   "A pre-monsoon shower in Kerala"
+  ],
+  "answerIndex": 2,
+  "explanation": "The light winter rainfall in Punjab and nearby areas caused by western disturbances is called mahawat; it helps the wheat crop.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "\"Cherry blossoms\" or \"blossom showers\" help which crop?",
+  "options": [
+   "Tea",
+   "Mango",
+   "Cotton",
+   "Coffee"
+  ],
+  "answerIndex": 3,
+  "explanation": "Blossom showers in Kerala and Karnataka in the hot season make coffee plants flower.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which wind is responsible for the \"Loo\"?",
+  "options": [
+   "Cold winds from Tibet",
+   "Moist winds from the Bay of Bengal",
+   "Sea breezes",
+   "Hot, dry westerly winds over the northern plains in May–June"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Loo is a strong, hot, dry wind that blows over the north Indian plains in the afternoon in May and June and can cause heat stroke.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which Köppen climate type covers most of Peninsular India?",
+  "options": [
+   "Aw (tropical savanna)",
+   "Cwg",
+   "BWhw",
+   "Dfc"
+  ],
+  "answerIndex": 0,
+  "explanation": "Most of the Peninsula, apart from the west coast and the Coromandel coast, has a tropical savanna (Aw) climate with a dry winter.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The climate of the Ladakh region is classified in Köppen's scheme as",
+  "options": [
+   "Amw",
+   "As",
+   "E (polar / cold desert type)",
+   "Cwg"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ladakh and the high Himalaya have polar-type (E) climates, with very cold winters and little precipitation.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"monsoon trough\" in July lies over the",
+  "options": [
+   "Deccan plateau",
+   "Ganga plains",
+   "Kerala coast",
+   "Andaman Sea"
+  ],
+  "answerIndex": 1,
+  "explanation": "In July the ITCZ shifts north and lies over the Ganga plains as the monsoon trough; its position affects rainfall over north India.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-059",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Regur soil is another name for",
+  "options": [
+   "Black soil",
+   "Red soil",
+   "Laterite soil",
+   "Alluvial soil"
+  ],
+  "answerIndex": 0,
+  "explanation": "Black soils are called regur or black cotton soils; they form from Deccan basalt.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q59 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 59,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-060",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "\"Khadar\" refers to",
+  "options": [
+   "Old alluvium with kankar",
+   "Sandy desert soil",
+   "Laterite soil",
+   "New alluvium renewed by floods every year"
+  ],
+  "answerIndex": 3,
+  "explanation": "Khadar is the fertile new alluvium of the flood plains; bhangar is the older alluvium above flood level, containing calcareous kankar nodules.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q60 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 60,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-061",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which soil is most suitable for cotton cultivation?",
+  "options": [
+   "Laterite soil",
+   "Black soil",
+   "Peaty soil",
+   "Mountain soil"
+  ],
+  "answerIndex": 1,
+  "explanation": "Black soils retain moisture well and are rich in lime and potash, which suits cotton.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q61 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 61,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-062",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Laterite soils are most suitable for growing",
+  "options": [
+   "Wheat",
+   "Rice",
+   "Cashew nuts",
+   "Jute"
+  ],
+  "answerIndex": 2,
+  "explanation": "With manuring, laterite soils are used for cashew, tea, coffee and rubber, especially in Kerala, Karnataka and Tamil Nadu.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q62 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 62,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-063",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The red colour of red soils is due to",
+  "options": [
+   "Humus",
+   "Iron oxide",
+   "Aluminium oxide",
+   "Calcium carbonate"
+  ],
+  "answerIndex": 1,
+  "explanation": "Red soils look red because of iron diffused in crystalline and metamorphic rocks; when hydrated they look yellow.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q63 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 63,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-064",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which institution has classified Indian soils into eight major groups?",
+  "options": [
+   "Survey of India",
+   "Geological Survey of India",
+   "Indian Council of Agricultural Research (ICAR)",
+   "IMD"
+  ],
+  "answerIndex": 2,
+  "explanation": "ICAR classified Indian soils into eight groups: alluvial, black, red and yellow, laterite, arid, saline, peaty and forest soils.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q64 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 64,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-065",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Soil erosion by water flowing as a thin sheet over a slope is called",
+  "options": [
+   "Sheet erosion",
+   "Gully erosion",
+   "Rill erosion",
+   "Wind erosion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sheet erosion removes a thin layer of topsoil over a large area; rill and gully erosion cut channels.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q65 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 65,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-066",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which is the most widespread soil in Andhra Pradesh?",
+  "options": [
+   "Black soil",
+   "Alluvial soil",
+   "Laterite soil",
+   "Red soil"
+  ],
+  "answerIndex": 3,
+  "explanation": "Red soils cover about two-thirds of Andhra Pradesh (APPSC CBRT key: 66 per cent).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q66 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 66,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-067",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Teak and sal are typical trees of",
+  "options": [
+   "Tropical evergreen forests",
+   "Tropical deciduous forests",
+   "Mangrove forests",
+   "Alpine forests"
+  ],
+  "answerIndex": 1,
+  "explanation": "Teak (peninsula) and sal (north and central India) are the main commercial trees of the monsoon deciduous forests.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q67 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 67,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-068",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Sundari trees are found in",
+  "options": [
+   "Thorn forests",
+   "Montane forests",
+   "Tropical deciduous forests",
+   "Mangrove forests"
+  ],
+  "answerIndex": 3,
+  "explanation": "Sundari trees give the Sundarbans their name; mangroves grow in tidal swamps of deltas.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q68 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 68,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-069",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Khejri, babul and kikar are trees of",
+  "options": [
+   "Tropical evergreen forests",
+   "Mangrove forests",
+   "Tropical thorn forests",
+   "Temperate forests"
+  ],
+  "answerIndex": 2,
+  "explanation": "Thorn forests and scrub grow where rainfall is below 70 cm, such as Rajasthan and Gujarat; khejri is the State tree of Rajasthan.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q69 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 69,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-070",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Deodar, chir pine and blue pine are found in",
+  "options": [
+   "Himalayan temperate forests",
+   "Tropical evergreen forests",
+   "Mangroves",
+   "Thorn forests"
+  ],
+  "answerIndex": 0,
+  "explanation": "Coniferous trees such as deodar, chir pine, blue pine and spruce grow between about 1,500 and 3,000 m in the Himalaya.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q70 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 70,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-071",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Red sanders, a valuable endemic tree, grows mainly in the",
+  "options": [
+   "Seshachalam and Palakonda hills of Andhra Pradesh",
+   "Western Ghats of Kerala",
+   "Aravalli hills",
+   "Shiwalik hills"
+  ],
+  "answerIndex": 0,
+  "explanation": "Red sanders (Pterocarpus santalinus) is endemic to the southern Eastern Ghats of Andhra Pradesh (Tirupati, Kadapa, Chittoor, Nellore); its smuggling is a major problem.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q71 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 71,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-072",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Forest Survey of India, which publishes the India State of Forest Report, is headquartered at",
+  "options": [
+   "Bengaluru",
+   "Bhopal",
+   "Dehradun",
+   "New Delhi"
+  ],
+  "answerIndex": 2,
+  "explanation": "FSI, under the Ministry of Environment, Forest and Climate Change, is based in Dehradun and publishes ISFR every two years.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q72 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 72,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-073",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which State has the largest mangrove cover in India?",
+  "options": [
+   "Gujarat",
+   "Andhra Pradesh",
+   "Odisha",
+   "West Bengal"
+  ],
+  "answerIndex": 3,
+  "explanation": "West Bengal (Sundarbans) has the largest mangrove cover, followed by Gujarat and the Andaman and Nicobar Islands.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q73 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 73,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-074",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which Union Territory has the highest forest cover as a percentage of its area?",
+  "options": [
+   "Andaman and Nicobar Islands",
+   "Lakshadweep",
+   "Delhi",
+   "Chandigarh"
+  ],
+  "answerIndex": 1,
+  "explanation": "ISFR shows Lakshadweep with the highest forest cover percentage among UTs (about 90 per cent); Mizoram leads among States.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q74 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 74,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-075",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "\"Chipko Movement\" was associated with the conservation of",
+  "options": [
+   "Forests",
+   "Rivers",
+   "Tigers",
+   "Wetlands"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Chipko movement (1973) began in Chamoli, Uttarakhand, when villagers, led by people like Gaura Devi and Sunderlal Bahuguna, hugged trees to stop felling.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q75 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 75,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-076",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"Appiko movement\" for forest protection took place in",
+  "options": [
+   "Uttarakhand",
+   "Rajasthan",
+   "Karnataka",
+   "Kerala"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Appiko movement (1983) in the Uttara Kannada district of Karnataka was inspired by Chipko.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q76 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 76,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-077",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Silent Valley National Park is famous for the",
+  "options": [
+   "One-horned rhinoceros",
+   "Lion-tailed macaque",
+   "Asiatic lion",
+   "Hangul"
+  ],
+  "answerIndex": 1,
+  "explanation": "Silent Valley in Kerala protects tropical evergreen forest and the endangered lion-tailed macaque.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q77 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 77,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-078",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Nilgiri tahr, the State animal of Tamil Nadu, is protected mainly in",
+  "options": [
+   "Kaziranga National Park",
+   "Gir National Park",
+   "Sundarbans National Park",
+   "Eravikulam National Park"
+  ],
+  "answerIndex": 3,
+  "explanation": "Eravikulam National Park (Munnar, Kerala) has the largest population of Nilgiri tahr, which lives in shola– grassland areas.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q78 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 78,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-079",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Bandipur and Nagarhole national parks are in",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Andhra Pradesh",
+   "Karnataka"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bandipur and Nagarhole (Rajiv Gandhi NP) in Karnataka are part of the Nilgiri Biosphere Reserve and have large tiger and elephant populations.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q79 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 79,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-080",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Manas National Park, a World Heritage Site, lies on the border with",
+  "options": [
+   "Bhutan",
+   "Nepal",
+   "Bangladesh",
+   "Myanmar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Manas National Park in Assam is contiguous with Royal Manas National Park in Bhutan; it is a tiger, elephant and biosphere reserve.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q80 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 80,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-081",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Ranthambore Tiger Reserve is located in",
+  "options": [
+   "Madhya Pradesh",
+   "Rajasthan",
+   "Maharashtra",
+   "Uttar Pradesh"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ranthambore (Sawai Madhopur, Rajasthan) is famous for tigers seen in daylight near old fort ruins.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q81 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 81,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-082",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Simlipal, Bhitarkanika and Chilika are in",
+  "options": [
+   "West Bengal",
+   "Andhra Pradesh",
+   "Odisha",
+   "Jharkhand"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three are in Odisha: Simlipal (tigers), Bhitarkanika (mangroves and crocodiles) and Chilika (lagoon, Irrawaddy dolphins).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q82 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 82,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-083",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Olive Ridley turtles nest in mass (arribada) at",
+  "options": [
+   "Kovalam, Kerala",
+   "Gahirmatha, Odisha",
+   "Diu, Gujarat",
+   "Kanyakumari"
+  ],
+  "answerIndex": 1,
+  "explanation": "Gahirmatha and Rushikulya in Odisha are among the largest mass-nesting sites of Olive Ridley turtles in the world.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q83 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 83,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-084",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Project Elephant was launched in",
+  "options": [
+   "1973",
+   "1985",
+   "2002",
+   "1992"
+  ],
+  "answerIndex": 3,
+  "explanation": "Project Elephant began in 1992 to protect elephants, their habitats and corridors; India has 33 elephant reserves.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q84 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 84,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-085",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Kaziranga National Park lies on the bank of the river",
+  "options": [
+   "Brahmaputra",
+   "Ganga",
+   "Barak",
+   "Teesta"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kaziranga, a World Heritage Site in Assam, lies on the south bank of the Brahmaputra and floods each monsoon.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q85 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 85,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-086",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which is the only ape found in India?",
+  "options": [
+   "Orangutan",
+   "Chimpanzee",
+   "Hoolock gibbon",
+   "Lion-tailed macaque"
+  ],
+  "answerIndex": 2,
+  "explanation": "The hoolock gibbon lives in the forests of north-east India; Gibbon Wildlife Sanctuary is in Assam.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q86 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 86,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-087",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Great Himalayan National Park, a World Heritage Site, is in",
+  "options": [
+   "Uttarakhand",
+   "Sikkim",
+   "Himachal Pradesh",
+   "Jammu and Kashmir"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Great Himalayan National Park (Kullu district) was inscribed as a natural World Heritage Site in 2014.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q87 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 87,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-088",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Kanha National Park, the setting of Kipling's \"The Jungle Book\", is in",
+  "options": [
+   "Maharashtra",
+   "Madhya Pradesh",
+   "Chhattisgarh",
+   "Karnataka"
+  ],
+  "answerIndex": 1,
+  "explanation": "Kanha Tiger Reserve (Mandla–Balaghat, MP) is known for saving the hard-ground barasingha (swamp deer), the State animal of Madhya Pradesh.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q88 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 88,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-089",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Gulf of Mannar Marine National Park lies between",
+  "options": [
+   "India and Sri Lanka",
+   "India and Maldives",
+   "Andaman and Myanmar",
+   "Lakshadweep and Kerala"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Gulf of Mannar Biosphere Reserve off Tamil Nadu has coral reefs, seagrass and the dugong (sea cow).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q89 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 89,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-090",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Nanda Devi Biosphere Reserve is located in",
+  "options": [
+   "Himachal Pradesh",
+   "Sikkim",
+   "Arunachal Pradesh",
+   "Uttarakhand"
+  ],
+  "answerIndex": 3,
+  "explanation": "Nanda Devi and Valley of Flowers National Parks (Chamoli, Uttarakhand) together form a World Heritage Site.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q90 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 90,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-091",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which is the State animal of Andhra Pradesh?",
+  "options": [
+   "Tiger",
+   "Elephant",
+   "Spotted deer",
+   "Blackbuck"
+  ],
+  "answerIndex": 3,
+  "explanation": "The blackbuck (krishna jinka) is the State animal of Andhra Pradesh; the State bird is the rose-ringed parakeet and the State tree is the neem.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q91 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 91,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-092",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Kolleru Lake in Andhra Pradesh is especially famous for which bird?",
+  "options": [
+   "Flamingo",
+   "Grey (spot-billed) pelican",
+   "Great Indian Bustard",
+   "Sarus crane"
+  ],
+  "answerIndex": 1,
+  "explanation": "Kolleru is an important breeding ground of the spot-billed (grey) pelican and other water birds; Pulicat is known for flamingos.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q92 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 92,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-093",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "India has how many Ramsar sites as of December 2026?",
+  "options": [
+   "85",
+   "93",
+   "103",
+   "113"
+  ],
+  "answerIndex": 2,
+  "explanation": "India reached 103 Ramsar sites in October 2026 with Sukhna (Chandigarh) and Sauj Jheel (Uttar Pradesh).",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q93 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 93,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-094",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The first Ramsar sites designated in India (1981) were",
+  "options": [
+   "Chilika Lake and Keoladeo National Park",
+   "Kolleru and Pulicat",
+   "Wular and Dal",
+   "Loktak and Sambhar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Chilika (Odisha) and Keoladeo Ghana (Bharatpur, Rajasthan) were India's first Ramsar sites in 1981.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q94 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 94,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-095",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which wetland of Andhra Pradesh is a Ramsar site?",
+  "options": [
+   "Kolleru Lake",
+   "Pulicat Lake (AP part)",
+   "Kambalakonda",
+   "Gandikota"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kolleru Lake was designated a Ramsar site in 2002; it is the only Ramsar site in Andhra Pradesh.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q95 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 95,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-096",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Montreux Record lists Ramsar sites that",
+  "options": [
+   "Are the largest wetlands",
+   "Are newly designated",
+   "Face threats to their ecological character",
+   "Are in mountain areas"
+  ],
+  "answerIndex": 2,
+  "explanation": "Keoladeo (Rajasthan) and Loktak (Manipur) are on the Montreux Record; Chilika was removed in 2002 after restoration.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q96 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 96,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-097",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which of the following tiger reserves is in Andhra Pradesh?",
+  "options": [
+   "Amrabad",
+   "Nagarjunasagar–Srisailam",
+   "Kawal",
+   "Indravati"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nagarjunasagar–Srisailam is India's largest tiger reserve and lies in Andhra Pradesh; Amrabad and Kawal are in Telangana, Indravati in Chhattisgarh.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q97 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 97,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit7-098",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "7.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "India's first national park, established in 1936, was",
+  "options": [
+   "Kaziranga",
+   "Gir",
+   "Kanha",
+   "Hailey National Park (now Jim Corbett)"
+  ],
+  "answerIndex": 3,
+  "explanation": "Hailey National Park in Uttarakhand was renamed Jim Corbett National Park in 1956; Project Tiger was launched there in 1973.",
+  "source": "YUDDAM 2027 Geography QB · Unit 7 India Climate, Soils, Forests and Wildlife · Q98 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "chapter": "7.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 98,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

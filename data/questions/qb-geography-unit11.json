@@ -1,0 +1,1600 @@
+[
+ {
+  "id": "QB-geography-unit11-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.1 Frameworks, Institutions, Droughts and Floods",
+  "subtopic": "Frameworks, Institutions, Droughts and Floods",
+  "unit": null,
+  "question": "If the deficiency of a particular year's rainfall exceeds 50% of normal, it is termed as:",
+  "options": [
+   "Onset of drought",
+   "Moderate drought",
+   "Severe drought",
+   "Extreme drought"
+  ],
+  "answerIndex": 2,
+  "explanation": "By the IMD definition, meteorological drought is \"moderate\" when the rainfall deficiency is 26–50 per cent of normal and \"severe\" when it exceeds 50 per cent.\n\nDrought types: meteorological (lack of rain), hydrological (low surface and groundwater), agricultural (soil moisture too low for crops) and ecological. In Andhra Pradesh, Anantapur, Kurnool, Kadapa and Prakasam districts are most drought-prone.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q1 · PYQ APPSC G2 Screening 2019",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.1 Frameworks, Institutions, Droughts and Floods",
+   "chapterNo": 1,
+   "part": "Frameworks, Institutions, Droughts and Floods",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit11-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.1 Frameworks, Institutions, Droughts and Floods",
+  "subtopic": "Frameworks, Institutions, Droughts and Floods",
+  "unit": null,
+  "question": "Which out of the following does 'Not' lead to flooding?",
+  "options": [
+   "Melting of snow and ice",
+   "Lack of vegetation",
+   "Broken dams",
+   "Biological disaster"
+  ],
+  "answerIndex": 3,
+  "explanation": "A biological disaster (an epidemic, pest attack or pandemic) does not cause floods.\n\nFloods are caused by heavy rain, cloudbursts, melting snow and glaciers, dam failures, cyclonic storm surges and the removal of vegetation, which increases run-off and silting of rivers. Uttar Pradesh, Bihar, Assam and West Bengal are the most flood-prone States; Rashtriya Barh Ayog (1980) estimated about 40 million hectares as flood-prone.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q2 · PYQ APPSC G2 Screening 2019",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.1 Frameworks, Institutions, Droughts and Floods",
+   "chapterNo": 1,
+   "part": "Frameworks, Institutions, Droughts and Floods",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit11-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.1 Frameworks, Institutions, Droughts and Floods",
+  "subtopic": "Frameworks, Institutions, Droughts and Floods",
+  "unit": null,
+  "question": "For the purpose of reducing wind forces on the roof during a cyclone, the best roof architecture of a building, out of the options below is",
+  "options": [
+   "Gable ended roof",
+   "Hip roof",
+   "Pyramidal roof",
+   "Flat roof"
+  ],
+  "answerIndex": 2,
+  "explanation": "The official key is the pyramidal roof. A roof that slopes on all four sides towards a central point offers the least resistance to wind from any direction, so it suffers the least uplift.\n\nGable-ended roofs catch the wind on their flat end walls and are easily damaged. Cyclone shelters along the Andhra Pradesh and Odisha coasts are built on raised plinths with strong, low-sloping roofs.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q3 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.1 Frameworks, Institutions, Droughts and Floods",
+   "chapterNo": 1,
+   "part": "Frameworks, Institutions, Droughts and Floods",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit11-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.1 Frameworks, Institutions, Droughts and Floods",
+  "subtopic": "Frameworks, Institutions, Droughts and Floods",
+  "unit": null,
+  "question": "Consider the following statements about the Disaster Management Act, 2005: I. The National Disaster Management Authority (NDMA) is chaired by the Prime Minister. II. State Disaster Management Authorities are chaired by the Chief Ministers. III. The Act created the National Disaster Response Force (NDRF). IV. District Disaster Management Authorities are chaired by the District Collector. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II, III and IV",
+   "II, III and IV only",
+   "I and IV only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All four statements are correct. The DM Act, 2005 set up the NDMA (chairperson: Prime Minister), SDMAs (Chief Ministers) and DDMAs (District Collector or Magistrate, with the elected head of the district council as co-chair). It also created the NDRF and the National Institute of Disaster Management (NIDM).\n\nThe Disaster Management (Amendment) Act, 2025 gives the NDMA and SDMAs power to prepare national and state disaster plans and provides for urban disaster management authorities. The Ministry of Home Affairs is the nodal ministry for most disasters.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q4 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.1 Frameworks, Institutions, Droughts and Floods",
+   "chapterNo": 1,
+   "part": "Frameworks, Institutions, Droughts and Floods",
+   "no": 4,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit11-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.1 Frameworks, Institutions, Droughts and Floods",
+  "subtopic": "Frameworks, Institutions, Droughts and Floods",
+  "unit": null,
+  "question": "Match the international frameworks with their years: List-I a. Yokohama Strategy b. Hyogo Framework for Action c. Sendai Framework for Disaster Risk Reduction List-II i. Launched by India in 2019 ii. 1994 iii. 2005–2015 d. Coalition for Disaster Resilient Infrastructure (CDRI) iv. 2015–2030",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Yokohama Strategy (1994) came out of the first UN world conference on disaster reduction. The Hyogo Framework covered 2005–2015, and the Sendai Framework (adopted in Japan in March 2015) covers 2015–2030, with four priorities and seven global targets.\n\nIndia launched the CDRI at the UN Climate Action Summit in September 2019; its secretariat is in New Delhi.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q5 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.1 Frameworks, Institutions, Droughts and Floods",
+   "chapterNo": 1,
+   "part": "Frameworks, Institutions, Droughts and Floods",
+   "no": 5,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit11-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.1 Frameworks, Institutions, Droughts and Floods",
+  "subtopic": "Frameworks, Institutions, Droughts and Floods",
+  "unit": null,
+  "question": "Match the nodal agencies with the disasters for which they issue early warnings: List-I a. India Meteorological Department (IMD) b. INCOIS, Hyderabad c. Geological Survey of India d. Central Water Commission List-II i. Tsunamis and storm surges ii. Landslides iii. Floods iv. Cyclones, heat waves, cold waves",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-iv, b-iii, c-i, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "The IMD warns about cyclones, heavy rain, heat and cold waves; INCOIS (Indian National Centre for Ocean Information Services, Hyderabad) runs the Indian Tsunami Early Warning Centre (2007); the GSI is the nodal agency for landslides; the Central Water Commission forecasts floods.\n\nThe National Centre for Seismology (Ministry of Earth Sciences) monitors earthquakes. The Common Alerting Protocol system \"Sachet\" sends location-based warnings to mobile phones.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q6 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.1 Frameworks, Institutions, Droughts and Floods",
+   "chapterNo": 1,
+   "part": "Frameworks, Institutions, Droughts and Floods",
+   "no": 6,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit11-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+  "subtopic": "Cyclones, Earthquakes, Landslides and Heat Waves",
+  "unit": null,
+  "question": "Match the IMD categories of cyclonic disturbances with their maximum sustained wind speeds: List-I a. Cyclonic storm b. Severe cyclonic storm c. Very severe cyclonic storm d. Super cyclonic storm List-II i. 118–166 km/h ii. 62–88 km/h iii. 222 km/h or more iv. 89–117 km/h",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "IMD classes: depression (31–49 km/h), deep depression (50–61), cyclonic storm (62–88), severe cyclonic storm (89–117), very severe (118–166), extremely severe (167–221) and super cyclonic storm (222 km/h or more). A name is given once a system becomes a cyclonic storm.\n\nThe Odisha super cyclone (1999) and Amphan (2020) were super cyclonic storms. Names are taken in turn from a list prepared by 13 WMO/ESCAP member countries.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q7 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+   "chapterNo": 2,
+   "part": "Cyclones, Earthquakes, Landslides and Heat Waves",
+   "no": 7,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit11-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+  "subtopic": "Cyclones, Earthquakes, Landslides and Heat Waves",
+  "unit": null,
+  "question": "Consider the following statements about cyclones that hit Andhra Pradesh: I. Hudhud (2014) caused heavy damage in Visakhapatnam. II. Titli (2018) affected Srikakulam district. III. Michaung (December 2023) made landfall near Bapatla. IV. Montha (October 2025) made landfall near the Kakinada–Machilipatnam coast. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four statements are correct. Hudhud hit Visakhapatnam in October 2014; Titli hit the Odisha– Srikakulam coast in October 2018; Michaung crossed the coast near Bapatla in December 2023; Montha, a severe cyclonic storm named by Thailand, crossed the coast near Kakinada–Machilipatnam (Narsapur) at the end of October 2025.\n\nThe Andhra Pradesh coast is most vulnerable in the Krishna–Godavari delta and the north coast. The 1977 Diviseema cyclone was one of the deadliest in the State's history.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q8 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+   "chapterNo": 2,
+   "part": "Cyclones, Earthquakes, Landslides and Heat Waves",
+   "no": 8,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit11-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+  "subtopic": "Cyclones, Earthquakes, Landslides and Heat Waves",
+  "unit": null,
+  "question": "A storm surge during a tropical cyclone is",
+  "options": [
+   "A wave caused by an undersea earthquake",
+   "A sudden rise of river water due to dam failure",
+   "An abnormal rise of sea water pushed onto the coast by strong winds and low pressure",
+   "The calm area at the centre of the cyclone"
+  ],
+  "answerIndex": 2,
+  "explanation": "A storm surge is the abnormal rise of sea level as cyclone winds pile water onto the coast; low pressure also lifts the sea surface. It causes most deaths in cyclones, especially along shallow coasts such as the Bay of Bengal.\n\nTsunamis are caused by undersea earthquakes; the calm centre of a cyclone is the eye.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q9 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+   "chapterNo": 2,
+   "part": "Cyclones, Earthquakes, Landslides and Heat Waves",
+   "no": 9,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit11-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+  "subtopic": "Cyclones, Earthquakes, Landslides and Heat Waves",
+  "unit": null,
+  "question": "Consider the following statements about earthquake hazard in India: I. The Bureau of Indian Standards seismic zoning map divides India into seismic zones, of which Zone V is the most hazardous among the older zones. II. The whole of the north-east, Kutch and the Andaman and Nicobar Islands are in the highest\u0002risk category. III. Andhra Pradesh lies mostly in the low and moderate hazard zones. Which of the above statements are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three statements are correct. In the long-used map (IS 1893), India had four zones (II to V), Zone V being the most hazardous; it covers the north-east, parts of the Himalaya, Kutch and the Andaman and Nicobar Islands. BIS revised the seismic zonation in 2025, placing the Himalayan arc in a new highest category, so check the latest map before the exam.\n\nMost of Andhra Pradesh lies in Zones II and III (low to moderate); the Ongole area has had moderate earthquakes. The Peninsula is stable, but Koyna (1967) and Latur (1993) show that damaging earthquakes can occur there too.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q10 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+   "chapterNo": 2,
+   "part": "Cyclones, Earthquakes, Landslides and Heat Waves",
+   "no": 10,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit11-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+  "subtopic": "Cyclones, Earthquakes, Landslides and Heat Waves",
+  "unit": null,
+  "question": "Match the disasters with their locations: List-I a. Kedarnath flash floods b. Joshimath land subsidence c. South Lhonak GLOF (glacial lake outburst) d. Wayanad landslides List-II i. Sikkim, October 2023 ii. Kerala, July 2024 iii. Uttarakhand, 2023 iv. Uttarakhand, 2013",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Kedarnath floods of June 2013 followed extreme rain and the outburst of Chorabari lake. Joshimath (Chamoli) suffered land subsidence in early 2023. The South Lhonak glacial lake burst in October 2023, washing away the Teesta III (Chungthang) dam in Sikkim. Landslides at Mundakkai and Chooralmala in Wayanad killed over 200 people in July 2024.\n\nIn August 2025 a flash flood struck Dharali in Uttarkashi and a cloudburst hit Chasoti in Kishtwar (J&K). A cloudburst is very heavy rain (about 100 mm or more in an hour) over a small area.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+   "chapterNo": 2,
+   "part": "Cyclones, Earthquakes, Landslides and Heat Waves",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit11-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+  "subtopic": "Cyclones, Earthquakes, Landslides and Heat Waves",
+  "unit": null,
+  "question": "According to the IMD, a heat wave is declared in the plains when the maximum temperature",
+  "options": [
+   "Reaches 35 °C for any one day",
+   "Is 2 °C above normal for three days",
+   "Reaches at least 40 °C and is 4.5 °C or more above normal",
+   "Crosses 30 °C at night"
+  ],
+  "answerIndex": 2,
+  "explanation": "For the plains, the IMD declares a heat wave when the maximum temperature is at least 40 °C and the departure from normal is 4.5–6.4 °C; a severe heat wave when the departure is 6.5 °C or more. A heat wave is also declared when the actual maximum reaches 45 °C (severe at 47 °C).\n\nFor coastal stations the threshold is 37 °C, and for hill stations 30 °C. Heat Action Plans, first made by Ahmedabad (2013), are now prepared by many States including Andhra Pradesh.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q12 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+   "chapterNo": 2,
+   "part": "Cyclones, Earthquakes, Landslides and Heat Waves",
+   "no": 12,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit11-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+  "subtopic": "Cyclones, Earthquakes, Landslides and Heat Waves",
+  "unit": null,
+  "question": "Consider the following statements about landslides in India: I. The Himalaya and the Western Ghats are the most landslide-prone regions. II. Deforestation and road construction on steep slopes increase the risk of landslides. III. The Geological Survey of India is the nodal agency for landslide hazard studies. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three statements are correct. Young, weak rocks and heavy rain make the Himalaya and the Western Ghats (Kerala, Konkan, Nilgiris) highly prone to landslides; the north-east is also vulnerable.\n\nISRO's Landslide Atlas of India (2023) ranked Rudraprayag and Tehri Garhwal (Uttarakhand) as the most exposed districts. Retaining walls, drainage, afforestation and banning construction on unstable slopes reduce risk.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q13 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.2 Cyclones, Earthquakes, Landslides and Heat Waves",
+   "chapterNo": 2,
+   "part": "Cyclones, Earthquakes, Landslides and Heat Waves",
+   "no": 13,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit11-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The National Disaster Response Force (NDRF) functions under the",
+  "options": [
+   "Ministry of Home Affairs",
+   "Ministry of Defence",
+   "NITI Aayog",
+   "Ministry of Earth Sciences"
+  ],
+  "answerIndex": 0,
+  "explanation": "The NDRF, raised under the Disaster Management Act, 2005, works under the Ministry of Home Affairs and is drawn from the central armed police forces (BSF, CRPF, CISF, ITBP, SSB, Assam Rifles). It has 16 battalions.\n\nStates have State Disaster Response Forces (SDRF). The \"Aapda Mitra\" scheme trains community volunteers.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q14 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill",
+   "no": 14,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The Sendai Framework for Disaster Risk Reduction covers the period",
+  "options": [
+   "2005–2015",
+   "2000–2015",
+   "2020–2035",
+   "2015–2030"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Sendai Framework, adopted at the Third UN World Conference on Disaster Risk Reduction in Sendai, Japan, in March 2015, runs from 2015 to 2030.\n\nIts four priorities are understanding risk, strengthening risk governance, investing in resilience, and enhancing preparedness for \"Build Back Better\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q15 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill",
+   "no": 15,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "India's Tsunami Early Warning Centre is located at",
+  "options": [
+   "IMD, New Delhi",
+   "INCOIS, Hyderabad",
+   "NIO, Goa",
+   "NIDM, New Delhi"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Indian Tsunami Early Warning Centre at INCOIS, Hyderabad, set up in 2007 after the 2004 tsunami, can issue warnings within about 10 minutes of an earthquake.\n\nIt is recognised by UNESCO as a Tsunami Service Provider for the Indian Ocean. The International Tsunami Information Centre is in Honolulu (APPSC G2 Screening 2019).",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q16 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill",
+   "no": 16,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "Which State is generally considered the most flood-prone in India?",
+  "options": [
+   "Rajasthan",
+   "Gujarat",
+   "Kerala",
+   "Bihar"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bihar is the most flood-prone State: about three-quarters of north Bihar is at risk from the Kosi, Gandak, Bagmati and other rivers coming from Nepal.\n\nUttar Pradesh, Assam and West Bengal also face severe floods. Floods in Punjab in August–September 2025 were among the worst in decades.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q17 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill",
+   "no": 17,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The \"Dharali\" flash flood of August 2025 occurred in which State?",
+  "options": [
+   "Uttarakhand",
+   "Himachal Pradesh",
+   "Sikkim",
+   "Jammu and Kashmir"
+  ],
+  "answerIndex": 0,
+  "explanation": "Dharali, a village on the Gangotri route in Uttarkashi district of Uttarakhand, was hit by a flash flood and debris flow from the Kheer Ganga stream on 5 August 2025.\n\nSuch events are linked to cloudbursts, glacial changes and construction on river terraces in the Himalaya.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q18 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill",
+   "no": 18,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit11-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The National Disaster Management Authority (NDMA) was constituted under the",
+  "options": [
+   "Environment Protection Act, 1986",
+   "Disaster Management Act, 1999",
+   "Disaster Management Act, 2005",
+   "Epidemic Diseases Act, 1897"
+  ],
+  "answerIndex": 2,
+  "explanation": "The DM Act, 2005 created the NDMA (chaired by the Prime Minister), the NDRF and the NIDM.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q19 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 19,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The National Institute of Disaster Management (NIDM) is located in",
+  "options": [
+   "Hyderabad",
+   "Pune",
+   "New Delhi",
+   "Bhubaneswar"
+  ],
+  "answerIndex": 2,
+  "explanation": "NIDM, in New Delhi, handles training and research in disaster management.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q20 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 20,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which ministry is the nodal ministry for drought management in India?",
+  "options": [
+   "Ministry of Home Affairs",
+   "Ministry of Jal Shakti",
+   "Ministry of Earth Sciences",
+   "Ministry of Agriculture and Farmers Welfare"
+  ],
+  "answerIndex": 3,
+  "explanation": "Drought is handled by the Ministry of Agriculture; most other natural disasters are handled by the Ministry of Home Affairs.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q21 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 21,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The nodal ministry for biological disasters and epidemics is the",
+  "options": [
+   "Ministry of Health and Family Welfare",
+   "Ministry of Home Affairs",
+   "Ministry of Agriculture",
+   "Ministry of Environment"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Health Ministry handles biological disasters; the Department of Atomic Energy handles nuclear emergencies; the Ministry of Environment handles chemical disasters.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q22 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 22,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The scale used to measure the intensity (damage) of an earthquake is",
+  "options": [
+   "Richter scale",
+   "Modified Mercalli scale",
+   "Beaufort scale",
+   "Saffir–Simpson scale"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Mercalli scale (I to XII) rates intensity by effects; the Richter scale measures magnitude.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q23 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 23,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Bhuj earthquake of 26 January 2001 occurred in",
+  "options": [
+   "Gujarat",
+   "Maharashtra",
+   "Uttarakhand",
+   "Assam"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Bhuj (Kutch) earthquake, of magnitude about 7.7, killed about 20,000 people; Kutch is in the highest seismic zone.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q24 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 24,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Latur earthquake of 1993 occurred in",
+  "options": [
+   "Gujarat",
+   "Maharashtra",
+   "Karnataka",
+   "Andhra Pradesh"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Latur (Killari) earthquake of 30 September 1993 showed that the stable Peninsula can also have damaging earthquakes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q25 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 25,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The 2004 Indian Ocean tsunami was triggered by an earthquake near",
+  "options": [
+   "Andaman Islands",
+   "Sri Lanka",
+   "Maldives",
+   "Sumatra, Indonesia"
+  ],
+  "answerIndex": 3,
+  "explanation": "The magnitude-9.1 earthquake off northern Sumatra on 26 December 2004 caused a tsunami that hit the coasts of India, Sri Lanka, Thailand and Indonesia; Tamil Nadu and the Andamans suffered most in India.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q26 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 26,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "A \"cloudburst\" is defined by the IMD as rainfall of about",
+  "options": [
+   "50 mm in a day",
+   "500 mm in a month",
+   "100 mm or more in one hour over a small area",
+   "25 mm in an hour"
+  ],
+  "answerIndex": 2,
+  "explanation": "Cloudbursts are sudden, very intense downpours, common in the Himalaya, causing flash floods and debris flows.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q27 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 27,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "GLOF stands for",
+  "options": [
+   "Global Land Ocean Flux",
+   "Ground Level Ozone Formation",
+   "Glacial Lake Outburst Flood",
+   "Great Lakes Overflow Flood"
+  ],
+  "answerIndex": 2,
+  "explanation": "A GLOF happens when a lake dammed by ice or moraine bursts; the South Lhonak lake GLOF in Sikkim (October 2023) destroyed the Teesta III dam.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q28 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 28,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which coast of India is more prone to tropical cyclones?",
+  "options": [
+   "East coast",
+   "West coast",
+   "Both equally",
+   "Neither"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Bay of Bengal produces about four times as many cyclones as the Arabian Sea; Odisha and Andhra Pradesh are among the most affected.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q29 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 29,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The 1999 super cyclone hit which State?",
+  "options": [
+   "Andhra Pradesh",
+   "West Bengal",
+   "Tamil Nadu",
+   "Odisha"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Odisha super cyclone of October 1999 killed about 10,000 people; it led to the creation of the Odisha State Disaster Management Authority, the first in India.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q30 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 30,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Cyclone Hudhud (2014) caused severe damage to which city?",
+  "options": [
+   "Chennai",
+   "Visakhapatnam",
+   "Bhubaneswar",
+   "Kolkata"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hudhud made landfall at Visakhapatnam on 12 October 2014, causing huge damage to the city and its green cover.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q31 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 31,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which organisation names tropical cyclones of the north Indian Ocean?",
+  "options": [
+   "NASA",
+   "WMO/ESCAP Panel on Tropical Cyclones (13 countries)",
+   "NDMA alone",
+   "UNESCO"
+  ],
+  "answerIndex": 1,
+  "explanation": "Member countries contribute names in turn; the IMD at New Delhi is the Regional Specialised Meteorological Centre that names cyclones.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which is the Regional Specialised Meteorological Centre (RSMC) for tropical cyclones of the north Indian Ocean?",
+  "options": [
+   "IMD, New Delhi",
+   "INCOIS, Hyderabad",
+   "IITM, Pune",
+   "NCMRWF, Noida"
+  ],
+  "answerIndex": 0,
+  "explanation": "IMD New Delhi issues cyclone advisories for the Bay of Bengal and Arabian Sea and names the cyclones.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q33 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 33,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Heat waves in India most commonly occur during",
+  "options": [
+   "July to September",
+   "October to December",
+   "December to February",
+   "March to June"
+  ],
+  "answerIndex": 3,
+  "explanation": "Heat waves occur in the hot season before the monsoon, especially over north-west, central and east India and coastal Andhra Pradesh.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q34 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 34,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"Aapda Mitra\" scheme is about",
+  "options": [
+   "Building cyclone shelters",
+   "Insurance for disaster victims",
+   "Training community volunteers for disaster response",
+   "Early warning satellites"
+  ],
+  "answerIndex": 2,
+  "explanation": "Aapda Mitra, run by the NDMA, trains volunteers in flood-prone and other disaster-prone districts.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q35 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 35,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"Sachet\" app and Common Alerting Protocol (CAP) are used for",
+  "options": [
+   "Booking relief materials",
+   "Sending location-based disaster alerts to mobile phones",
+   "Tracking cyclones on maps only",
+   "Weather insurance claims"
+  ],
+  "answerIndex": 1,
+  "explanation": "The NDMA's CAP system with the Sachet portal sends SMS and app alerts in local languages to people in the affected area.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The National Disaster Response Force (NDRF) was constituted in",
+  "options": [
+   "2001",
+   "2005",
+   "2006",
+   "2010"
+  ],
+  "answerIndex": 2,
+  "explanation": "NDRF was raised in 2006 under the DM Act, 2005; it has 16 battalions.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which State of India set up the first State Disaster Management Authority?",
+  "options": [
+   "Gujarat",
+   "Andhra Pradesh",
+   "Kerala",
+   "Odisha"
+  ],
+  "answerIndex": 3,
+  "explanation": "Odisha set up the Odisha State Disaster Mitigation Authority after the 1999 super cyclone; Gujarat set up its GSDMA after the 2001 earthquake.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "An earthquake measuring 8 on the Richter scale releases about how many times the energy of one measuring 7?",
+  "options": [
+   "32 times",
+   "10 times",
+   "2 times",
+   "100 times"
+  ],
+  "answerIndex": 0,
+  "explanation": "Each step on the Richter scale means about 10 times more ground shaking and about 32 times more energy.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"Landslide Atlas of India\" (2023) was prepared by",
+  "options": [
+   "Geological Survey of India",
+   "National Remote Sensing Centre (ISRO)",
+   "NDMA",
+   "IMD"
+  ],
+  "answerIndex": 1,
+  "explanation": "ISRO's National Remote Sensing Centre, Hyderabad, prepared the Landslide Atlas, which ranked Rudraprayag and Tehri Garhwal as most exposed.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which of these is a slow-onset disaster?",
+  "options": [
+   "Earthquake",
+   "Cloudburst",
+   "Tsunami",
+   "Drought"
+  ],
+  "answerIndex": 3,
+  "explanation": "Droughts develop slowly over weeks and months; earthquakes, tsunamis and cloudbursts strike suddenly.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"Bhopal gas tragedy\" (1984) is an example of a",
+  "options": [
+   "Chemical (industrial) disaster",
+   "Biological disaster",
+   "Nuclear disaster",
+   "Natural disaster"
+  ],
+  "answerIndex": 0,
+  "explanation": "Methyl isocyanate (MIC) gas leaked from the Union Carbide plant in Bhopal on 2–3 December 1984; it is one of the worst industrial disasters.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Visakhapatnam LG Polymers gas leak (May 2020) involved which gas?",
+  "options": [
+   "Methyl isocyanate",
+   "Chlorine",
+   "Styrene",
+   "Ammonia"
+  ],
+  "answerIndex": 2,
+  "explanation": "Styrene vapour leaked from the LG Polymers plant at R. R. Venkatapuram, Visakhapatnam, on 7 May 2020.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which of the following is the first step in the disaster management cycle after a disaster strikes?",
+  "options": [
+   "Mitigation",
+   "Response (rescue and relief)",
+   "Preparedness",
+   "Reconstruction"
+  ],
+  "answerIndex": 1,
+  "explanation": "The cycle is: response, recovery (rehabilitation and reconstruction), mitigation and preparedness. Pre\u0002disaster phases are mitigation and preparedness.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Andhra Pradesh State Disaster Management Authority is chaired by the",
+  "options": [
+   "Governor",
+   "Chief Secretary",
+   "Revenue Minister",
+   "Chief Minister"
+  ],
+  "answerIndex": 3,
+  "explanation": "Under the DM Act, 2005 each SDMA is chaired by the Chief Minister; the Andhra Pradesh SDMA is headquartered at Tadepalli (Amaravati region).",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Indian Tsunami Early Warning Centre is run by",
+  "options": [
+   "INCOIS (Ministry of Earth Sciences)",
+   "IMD",
+   "NDMA",
+   "ISRO"
+  ],
+  "answerIndex": 0,
+  "explanation": "INCOIS, Hyderabad, set up the centre in 2007; it monitors seismic and sea-level data and issues warnings within minutes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit11-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "11.4 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which part of India is most prone to avalanches?",
+  "options": [
+   "Western Ghats",
+   "Thar desert",
+   "Jammu and Kashmir, Ladakh, Himachal Pradesh and Uttarakhand",
+   "Eastern coastal plains"
+  ],
+  "answerIndex": 2,
+  "explanation": "Avalanches occur on snow-covered steep Himalayan slopes; the Defence Geoinformatics Research Establishment (DGRE, earlier SASE) issues avalanche warnings.",
+  "source": "YUDDAM 2027 Geography QB · Unit 11 Disaster Management · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 11 · Disaster Management",
+   "chapter": "11.4 Extra single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

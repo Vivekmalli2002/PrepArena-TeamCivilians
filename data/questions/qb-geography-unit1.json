@@ -1,0 +1,1940 @@
+[
+ {
+  "id": "QB-geography-unit1-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "Which of the following evidences support the Big Bang Theory on the origin of the Universe?",
+  "options": [
+   "Expansion of the Universe",
+   "Rotation of planets",
+   "Explosion of stars even today",
+   "Maintenance of steady state by the Universe"
+  ],
+  "answerIndex": 0,
+  "explanation": "The expansion of the universe is the main evidence for the Big Bang. In 1929 Edwin Hubble showed that distant galaxies are moving away from us, and the farther they are, the faster they recede (red shift). If everything is moving apart now, it must once have been together at a single point.\n\nThe second piece of evidence is the cosmic microwave background radiation, discovered by Penzias and Wilson in 1965, which is the leftover heat of the early universe. The rotation of planets and the death of stars do not prove the Big Bang. The \"steady state\" idea of Hoyle, Bondi and Gold is the rival theory that the universe always looked the same, so it cannot be evidence for the Big Bang.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q1 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit1-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "Consider the following statements about the origin of the universe: I. The Big Bang is generally believed to have taken place about 13.8 billion years ago. II. Georges Lemaître first proposed the idea of a \"primeval atom\" from which the universe expanded. III. The Steady State theory says the universe began from a single point of infinite density. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It gives the Steady State theory the idea of a single starting point. In fact, the Steady State theory (Fred Hoyle, Hermann Bondi and Thomas Gold, 1948) says the universe has no beginning and looks roughly the same at all times, with new matter created as it expands. The single point of infinite density (singularity) belongs to the Big Bang theory.\n\nStatements I and II are correct. The Big Bang occurred about 13.8 billion years ago; the Earth formed much later, about 4.6 billion years ago. Lemaître proposed the primeval atom in 1927, and Hubble gave the observational support in 1929.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q2 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 2,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "Which one of the following is the correct sequence of units of distance in increasing order?",
+  "options": [
+   "Astronomical Unit – Kilometre – Parsec – Light year",
+   "Light year – Parsec – Astronomical Unit – Kilometre",
+   "Kilometre – Light year – Astronomical Unit – Parsec",
+   "Kilometre – Astronomical Unit – Light year – Parsec"
+  ],
+  "answerIndex": 3,
+  "explanation": "The correct order is kilometre, astronomical unit, light year and parsec. One astronomical unit (AU) is the mean distance between the Sun and the Earth, about 149.6 million km. One light year is the distance light travels in one year, about 9.46 trillion km (63,000 AU). One parsec is about 3.26 light years.\n\nA light year is a unit of distance, not of time; this is a favourite trap in single-line questions. Light from the Sun takes about 8 minutes 20 seconds to reach the Earth.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q3 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 3,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "Which one of the following is the nearest star to the Solar System?",
+  "options": [
+   "Sirius",
+   "Betelgeuse",
+   "Proxima Centauri",
+   "Polaris"
+  ],
+  "answerIndex": 2,
+  "explanation": "Proxima Centauri, about 4.2 light years away, is the nearest star to the Sun. It belongs to the Alpha Centauri system.\n\nSirius (the Dog Star) is the brightest star in the night sky but is about 8.6 light years away. Betelgeuse is a red supergiant in the constellation Orion. Polaris is the Pole Star, which lies almost directly above the North Pole and is used to find north.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q4 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 4,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "The colour of a star is an indication of its",
+  "options": [
+   "Temperature",
+   "Distance from the Sun",
+   "Distance from the Earth",
+   "Age"
+  ],
+  "answerIndex": 0,
+  "explanation": "The colour of a star shows its surface temperature. Blue and white stars are the hottest; yellow stars such as the Sun are of medium temperature; red stars are the coolest.\n\nDistance affects how bright a star looks, not its colour. Age is not read directly from colour.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q5 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 5,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "Match the following: List-I a. Chandrasekhar limit b. Pulsar c. Black hole d. Nebula List-II i. Cloud of gas and dust in which stars are born ii. Maximum mass (about 1.4 solar masses) of a stable white dwarf iii. Rapidly rotating neutron star that sends out regular pulses iv. Region from which even light cannot escape",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "Subrahmanyan Chandrasekhar showed that a white dwarf heavier than about 1.4 times the Sun's mass cannot remain stable; he received the Nobel Prize in Physics in 1983.\n\nA pulsar is a rotating neutron star; the first was discovered by Jocelyn Bell in 1967. A black hole was predicted by Einstein's general relativity (1916), and the term \"black hole\" was popularised by John Wheeler in 1967. A nebula is a cloud of gas and dust and is the birthplace of stars.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q6 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 6,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "Consider the following statements about galaxies: I. Our galaxy, the Milky Way (Akash Ganga), is a spiral galaxy. II. Andromeda is the nearest large spiral galaxy to the Milky Way. III. The Sun lies at the centre of the Milky Way. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It places the Sun at the centre of the galaxy. In fact, the Sun lies in one of the spiral arms (the Orion Arm), about 26,000 light years from the centre, which holds a supermassive black hole (Sagittarius A*).\n\nStatements I and II are correct. The Milky Way is a (barred) spiral galaxy. Andromeda, about 2.5 million light years away, is the nearest large galaxy and is approaching the Milky Way.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q7 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 7,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "The time taken by the Sun to complete one revolution around the centre of the Milky Way, called the cosmic year, is about",
+  "options": [
+   "25 million years",
+   "250 million years",
+   "2.5 billion years",
+   "250 thousand years"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Sun takes about 225–250 million years to go once round the centre of the Milky Way; this period is called the cosmic (galactic) year. Ramana Raju gives the figure of 250 million years.\n\nThe other figures are wrong by a factor of ten or more. The Sun itself rotates on its axis in about 25 days at its equator.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q8 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 8,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "Consider the following statements about the Sun: I. The diameter of the Sun is about 109 times that of the Earth. II. The Sun contains about 99.8 per cent of the total mass of the Solar System. III. The corona is cooler than the photosphere. IV. Sunspots appear dark because they are cooler than the surrounding photosphere. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It says the corona is cooler than the photosphere. In fact, the corona, the outer atmosphere of the Sun seen during a total solar eclipse, is extremely hot, above 1 million °C, while the photosphere (visible surface) is only about 5,500–6,000 °C.\n\nStatements I, II and IV are correct. The Sun is about 109 times wider than the Earth and holds about 99.86 per cent of the Solar System's mass. Sunspots are cooler (about 3,500–4,500 °C) and so look darker; they follow an 11-year cycle. Charged particles thrown out by the Sun (solar wind) produce auroras near the poles: Aurora Borealis in the north and Aurora Australis in the south.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q9 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 9,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.1 Universe, Stars and the Sun",
+  "subtopic": "Universe, Stars and the Sun",
+  "unit": null,
+  "question": "If a major solar storm reaches the Earth, which of the following are possible effects? I. GPS and navigation systems could fail. II. Tsunamis could occur in equatorial regions. III. Power grids could be damaged. IV. Intense auroras could occur over much of the Earth. Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, III and IV only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement II is wrong. Solar storms disturb the Earth's magnetic field and upper atmosphere; they cannot move ocean water, so they do not cause tsunamis. Tsunamis are caused mainly by undersea earthquakes (fault movement on the sea floor), and also by submarine landslides and volcanic eruptions.\n\nStatements I, III and IV are correct. Strong geomagnetic storms can disturb satellites and GPS signals, induce currents that damage power grids, and push auroras to much lower latitudes than usual. This question is adapted from UPSC 2022. India's Aditya-L1 mission (launched 2 September 2023 and placed in a halo orbit around the L1 point on 6 January 2024) studies the Sun from about 1.5 million km away.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q10 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.1 Universe, Stars and the Sun",
+   "chapterNo": 1,
+   "part": "Universe, Stars and the Sun",
+   "no": 10,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Arrange the following planets in decreasing order of their size (diameter): I. Earth II. Saturn III. Uranus IV. Jupiter V. Neptune Select the correct answer using the codes given below:",
+  "options": [
+   "IV, II, V, III, I",
+   "II, IV, III, V, I",
+   "IV, III, II, V, I",
+   "IV, II, III, V, I"
+  ],
+  "answerIndex": 3,
+  "explanation": "The correct order by size is Jupiter > Saturn > Uranus > Neptune > Earth. After the Earth come Venus, Mars and Mercury, which is the smallest planet.\n\nUranus is slightly larger in diameter than Neptune, but Neptune has more mass. The four giant planets are the outer (Jovian) planets; Mercury, Venus, Earth and Mars are the inner (terrestrial) planets.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q11 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 11,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Match the following planets with their special characteristics: List-I a. Venus b. Saturn c. Earth d. Uranus List-II i. Least dense planet ii. Hottest planet; rotates from east to west iii. Rotates on its side; axis tilted about 98° iv. Densest planet",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Venus is the hottest planet (surface about 465 °C) because its thick carbon dioxide atmosphere traps heat (runaway greenhouse effect), even though Mercury is nearer to the Sun. Venus rotates from east to west, so the Sun rises in the west there.\n\nSaturn is the least dense planet; it would float in water. The Earth is the densest planet (about 5.5 g/ cm³). Uranus has an axis tilted about 98°, so it \"rolls\" along its orbit; Venus and Uranus are the two planets with retrograde rotation.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q12 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 12,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Consider the following statements: I. Venus takes longer to rotate once on its axis than to revolve once around the Sun. II. Jupiter has the shortest day among the planets. III. Mercury takes the shortest time to go round the Sun. IV. Neptune takes the longest time to go round the Sun. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II, III and IV",
+   "II, III and IV only",
+   "I and IV only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All four statements are correct. Venus takes 243 Earth days to rotate once but only 225 days to orbit the Sun, so its day is longer than its year. Jupiter rotates in under 10 hours, the shortest day. Mercury orbits the Sun in 88 days, and Neptune in about 165 years.\n\nSince Pluto became a dwarf planet in 2006, Neptune is the planet with the longest revolution period.\n\nOrbital periods to remember: Mars 687 days, Jupiter about 12 years, Saturn 29.5 years, Uranus 84 years.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q13 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 13,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Which of the following pairs is not correctly matched?",
+  "options": [
+   "Mars – Its day and axial tilt are close to those of the Earth",
+   "Mercury – Planet with no natural satellite",
+   "Jupiter – Planet with the largest number of confirmed moons at present",
+   "Neptune – Coldest of the major planets in the Solar System"
+  ],
+  "answerIndex": 2,
+  "explanation": "The third pair is wrong. Saturn, not Jupiter, has the largest number of confirmed moons. In March 2025 the International Astronomical Union recognised 128 new moons of Saturn, taking its total to 274. Jupiter briefly led in early 2023, which is why older books and papers may give Jupiter.\n\nThe other pairs are correct. A Martian day is about 24 h 37 min and its axis tilts about 25°, close to the Earth's 23.5°. Mercury and Venus have no moons. Neptune is generally called the coldest planet, though Uranus records the lowest temperature in its atmosphere; exam keys normally accept Neptune.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q14 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 14,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Match the moons with their planets: List-I a. Ganymede b. Titan c. Phobos d. Triton List-II i. Mars ii. Jupiter iii. Neptune iv. Saturn",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ganymede, a moon of Jupiter, is the largest moon in the Solar System and is bigger than the planet Mercury. Titan, the largest moon of Saturn, is the only moon with a thick atmosphere (mostly nitrogen).\n\nPhobos and Deimos are the two small moons of Mars. Triton, Neptune's largest moon, moves in a direction opposite to its planet's rotation. Other moons in news: Europa (Jupiter) and Enceladus (Saturn) have oceans under ice; Io (Jupiter) is the most volcanically active body.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q15 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 15,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "With reference to Pluto, consider the following statements: I. The International Astronomical Union reclassified Pluto as a dwarf planet in 2006. II. Pluto lies in the asteroid belt between Mars and Jupiter. III. NASA's New Horizons spacecraft flew past Pluto in 2015. Which of the above statements are correct?",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement II is wrong. It places Pluto in the asteroid belt. In fact, Pluto lies in the Kuiper Belt beyond Neptune. The asteroid belt between Mars and Jupiter contains Ceres, which is also classed as a dwarf planet and is the largest body in that belt.\n\nStatements I and III are correct. Pluto lost planet status at the IAU General Assembly in Prague on 24 August 2006 because it has not cleared its orbit of other bodies. The recognised dwarf planets are Ceres, Pluto, Haumea, Makemake and Eris.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q16 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 16,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Consider the following statements about asteroids and comets: I. Most asteroids revolve between the orbits of Mars and Jupiter. II. The tail of a comet always points away from the Sun. III. Halley's Comet appears about every 76 years and will next be seen in 2061. IV. A meteorite is a meteor that burns up completely in the atmosphere. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV is wrong. A meteor (\"shooting star\") is the streak of light seen when a piece of rock burns up in the atmosphere, mostly in the mesosphere. A meteorite is the piece that survives and reaches the ground.\n\nStatements I, II and III are correct. A comet's tail points away from the Sun because the solar wind and radiation pressure push the gas and dust outward. Halley's Comet last appeared in 1986. Comets come from the Kuiper Belt and the far-off Oort Cloud.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q17 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 17,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Match the space missions with their targets: List-I a. Juno b. Cassini–Huygens c. Magellan d. Mangalyaan (Mars Orbiter Mission) List-II i. Venus ii. Mars iii. Saturn and its moon Titan iv. Jupiter",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Juno has orbited Jupiter since 2016. Cassini–Huygens studied Saturn, and its Huygens probe landed on Titan in 2005. Magellan mapped the surface of Venus with radar in the early 1990s.\n\nIndia's Mangalyaan was launched in November 2013 and entered Mars orbit on 24 September 2014, making India the first country to reach Mars orbit on its first attempt. Other targets: Europa Clipper (Jupiter's moon Europa, launched 2024), Parker Solar Probe (the Sun), New Horizons (Pluto).",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q18 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 18,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.2 Planets, Moons, Dwarf Planets and Missions",
+  "subtopic": "Planets, Moons, Dwarf Planets and Missions",
+  "unit": null,
+  "question": "Assertion (A): The existence of human life on Venus is highly unlikely. Reason (R): Venus has an extremely high level of carbon dioxide in its atmosphere.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are true and R explains A. The Venusian atmosphere is about 96 per cent carbon dioxide and about 90 times as dense as the Earth's; the resulting greenhouse effect keeps the surface at about 465 °C, hot enough to melt lead.\n\nClouds of sulphuric acid add to the hostile conditions. This Assertion–Reason pair was asked in UPSC 2005.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q19 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.2 Planets, Moons, Dwarf Planets and Missions",
+   "chapterNo": 2,
+   "part": "Planets, Moons, Dwarf Planets and Missions",
+   "no": 19,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Match the following List I with List II (Northern Hemisphere) and choose the correct answer. List I: a. Winter solstice b. Summer solstice c. Vernal equinox d. Autumnal equinox List II: I. December 22 II. June 21 III. March 21 IV. September 23",
+  "options": [
+   "a-I, b-II, c-III, d-IV",
+   "a-II, b-I, c-IV, d-III",
+   "a-I, b-II, c-IV, d-III",
+   "a-II, b-I, c-III, d-IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "The correct matching is a-I, b-II, c-III, d-IV. In the Northern Hemisphere the winter solstice falls on 22 December (Sun overhead on the Tropic of Capricorn), the summer solstice on 21 June (Sun overhead on the Tropic of Cancer), the vernal (spring) equinox on 21 March and the autumnal equinox on 23 September (Sun overhead on the Equator).\n\nIn the Southern Hemisphere the names are reversed: 22 December is the summer solstice there and 21 June is the winter solstice. On the equinox days day and night are equal everywhere.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q20 · PYQ APPSC G1 2018 · Q91",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 20,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit1-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Seasonal differences are maximum in",
+  "options": [
+   "Mid Latitudes",
+   "High Latitudes",
+   "Low Latitudes",
+   "Subtropics"
+  ],
+  "answerIndex": 0,
+  "explanation": "Seasonal differences are greatest in the mid latitudes. Near the Equator the length of day and the angle of the Sun change very little through the year, so temperature hardly varies by season.\n\nAs one moves away from the Equator, the change in the Sun's angle and in the length of day between summer and winter increases, so the mid latitudes have clear summer and winter seasons. Ramana Raju gives the same line: \"Seasonal contrasts are maximum in mid latitudes.\"",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q21 · PYQ APPSC G1 2022 · Q117",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 21,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit1-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Consider the following statements about the Earth: I. The Earth rotates from west to east. II. The Earth's axis is inclined at 66½° to the plane of its orbit. III. The rotation of the Earth causes the change of seasons. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It says rotation causes seasons. In fact, rotation causes day and night; seasons are caused by the revolution of the Earth round the Sun together with the tilt of its axis.\n\nStatements I and II are correct. The axis makes an angle of 66½° with the orbital plane, which is the same as a tilt of 23½° from the perpendicular. The Earth rotates once in about 24 hours (sidereal day 23 h 56 min 4 s) and revolves once in about 365¼ days at about 30 km per second.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q22 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 22,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "In the Southern Hemisphere, the summer solstice occurs on",
+  "options": [
+   "21 June",
+   "21 March",
+   "23 September",
+   "22 December"
+  ],
+  "answerIndex": 3,
+  "explanation": "On 22 December the Sun is vertically overhead on the Tropic of Capricorn, so the Southern Hemisphere has its longest day and summer; this day is the summer solstice for the south.\n\nOn 21 June the Sun is overhead on the Tropic of Cancer; it is summer solstice in the north and winter solstice in the south. 21 March and 23 September are equinoxes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q23 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 23,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Consider the following statements about 21 June: I. The Sun does not set below the horizon at the Arctic Circle. II. The Sun is vertically overhead at noon on the Tropic of Capricorn. III. All places within the Antarctic Circle have 24 hours of darkness. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement II is wrong. On 21 June the Sun is vertically overhead on the Tropic of Cancer (23½° N), not the Tropic of Capricorn; the Sun is over the Tropic of Capricorn on 22 December.\n\nStatements I and III are correct. On 21 June the North Pole is tilted towards the Sun, so the Arctic Circle has 24 hours of daylight (\"midnight sun\") and the Antarctic Circle has 24 hours of night. The opposite happens on 22 December.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q24 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 24,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "On which date is the Earth nearest to the Sun (perihelion)?",
+  "options": [
+   "About 4 July",
+   "About 3 January",
+   "21 June",
+   "23 September"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Earth is nearest to the Sun, about 147 million km away, on about 3 January (perihelion), and farthest, about 152 million km, on about 4 July (aphelion).\n\nThis is a common trap: the Northern Hemisphere has winter at perihelion, which shows that seasons are caused by the tilt of the axis and not by the distance from the Sun.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q25 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 25,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Which one of the following cities never receives the vertical rays of the Sun at noon at any time of the year?",
+  "options": [
+   "Srinagar",
+   "Chennai",
+   "Mumbai",
+   "Thiruvananthapuram"
+  ],
+  "answerIndex": 0,
+  "explanation": "Srinagar lies at about 34° N, north of the Tropic of Cancer. The vertical (overhead) Sun moves only between the Tropic of Cancer (23½° N) and the Tropic of Capricorn (23½° S), so places north of 23½° N never get vertical rays.\n\nChennai, Mumbai and Thiruvananthapuram lie south of the Tropic of Cancer, so the Sun is overhead there twice a year.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q26 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 26,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Consider the following statements about the Moon: I. The same side of the Moon always faces the Earth because it takes the same time to rotate on its axis as to revolve around the Earth. II. The Moon has no atmosphere because its gravity is too weak to hold gas molecules. III. A supermoon occurs when a full moon coincides with the Moon being at apogee. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. It links the supermoon with apogee. In fact, a supermoon occurs when a full moon coincides with perigee, the point where the Moon is closest to the Earth (about 3,63,000 km). A full moon at apogee (about 4,05,000 km) looks smaller and is called a micro moon.\n\nStatements I and II are correct. The Moon rotates and revolves in about 27.3 days (synchronous rotation), so we always see the same face. Its gravity is about one-sixth of the Earth's, and gas molecules escape easily, so it has no atmosphere. The average Earth–Moon distance is about 3,84,400 km.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q27 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 27,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Consider the following statements about eclipses: I. A solar eclipse can occur only on a new moon day. II. A lunar eclipse can occur only on a full moon day. III. Eclipses do not occur every month because the Moon's orbit is inclined to the Earth's orbit. IV. An annular solar eclipse occurs when the Moon is near perigee. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV is wrong. An annular (\"ring of fire\") eclipse happens when the Moon is near apogee, its farthest point; it then looks too small to cover the Sun completely, so a bright ring remains.\n\nStatements I, II and III are correct. In a solar eclipse the Moon comes between the Sun and the Earth (new moon); in a lunar eclipse the Earth comes between the Sun and the Moon (full moon). The Moon's orbit is tilted about 5° to the Earth's orbit, so the three bodies line up (syzygy) only on some new and full moons.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q28 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 28,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+  "subtopic": "Earth's Motions, Seasons, the Moon and Eclipses",
+  "unit": null,
+  "question": "Consider the following statements about India's lunar missions: I. Chandrayaan-1 (2008) helped confirm the presence of water molecules on the Moon. II. Chandrayaan-3's lander Vikram landed near the lunar south pole on 23 August 2023. III. India was the first country to land a spacecraft on the Moon. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. India was the fourth country to land softly on the Moon, after the former USSR, the USA and China. It was, however, the first to land near the lunar south pole region.\n\nStatements I and II are correct. Chandrayaan-1 was launched on 22 October 2008; its Moon Mineralogy Mapper helped detect water. Chandrayaan-3 was launched on 14 July 2023 by LVM3 from Sriharikota, and the landing site was named \"Shiv Shakti Point\"; 23 August is celebrated as National Space Day. The first humans on the Moon were Neil Armstrong and Buzz Aldrin (Apollo 11, July 1969), who landed in the Sea of Tranquility.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q29 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.3 Earth's Motions, Seasons, the Moon and Eclipses",
+   "chapterNo": 3,
+   "part": "Earth's Motions, Seasons, the Moon and Eclipses",
+   "no": 29,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "There is a Place-A with longitude 060° West. There is another Place-B with longitude 090° East. If the local time at Place-A is 10 AM, what would be the local time at Place-B?",
+  "options": [
+   "8 PM",
+   "10 PM",
+   "12 PM",
+   "6 PM"
+  ],
+  "answerIndex": 0,
+  "explanation": "The answer is 8 PM. The two places are on opposite sides of the Prime Meridian, so the longitudes are added: 60° + 90° = 150°. The Earth turns 1° in 4 minutes, so 150° × 4 = 600 minutes = 10 hours.\n\nPlace B is to the east, and places to the east are ahead in time, so 10 hours are added: 10 AM + 10 hours = 8 PM. This exact question was repeated in G1 2022 (Q110). Rule: same side of 0° → subtract the longitudes; opposite sides → add them; going east → add time; going west → subtract time.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q30 · PYQ APPSC G1 2018 · Q111 = G1 2022 · Q110",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 30,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit1-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "Which of the following States in India is not crossed by the Tropic of Cancer?",
+  "options": [
+   "Mizoram",
+   "Odisha",
+   "Chhattisgarh",
+   "Jharkhand"
+  ],
+  "answerIndex": 1,
+  "explanation": "Odisha is not crossed by the Tropic of Cancer; the whole State lies south of 23½° N.\n\nThe Tropic of Cancer passes through eight States: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram (memory aid: \"GRaM CJ WTM\"). Manipur lies north of it.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q31 · PYQ APPSC G2 Screening 2019",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 31,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit1-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "It is 12 noon at Greenwich. What will be the local time at a place situated at 60° East longitude?",
+  "options": [
+   "2 PM",
+   "8 AM",
+   "4 PM",
+   "4 AM"
+  ],
+  "answerIndex": 2,
+  "explanation": "The answer is 4 PM. The difference in longitude is 60°, and 60 × 4 minutes = 240 minutes = 4 hours. The place is east of Greenwich, so it is ahead: 12 noon + 4 hours = 4 PM.\n\nIf the place were at 60° West, the time would be 4 hours behind, that is 8 AM.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q32 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 32,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "The local time at a place is 6:00 AM when the Greenwich Mean Time (GMT) is 3:00 AM. What is the longitude of the place?",
+  "options": [
+   "45° West",
+   "90° East",
+   "45° East",
+   "120° West"
+  ],
+  "answerIndex": 2,
+  "explanation": "The place is 3 hours ahead of Greenwich. One hour equals 15° of longitude, so 3 hours = 45°. A place that is ahead of Greenwich lies to the east, so the longitude is 45° East.\n\nIf the local time were behind GMT, the place would lie to the west.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q33 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 33,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "When it is 10:00 AM IST, what is the local time at Shillong (92° E)?",
+  "options": [
+   "9:38 AM",
+   "10:22 AM",
+   "9:22 AM",
+   "10:38 AM"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Indian Standard Time meridian is 82°30′ E. Shillong is 92° − 82.5° = 9.5° to the east. At 4 minutes per degree, 9.5 × 4 = 38 minutes. A place to the east is ahead, so local time = 10:00 + 0:38 = 10:38 AM.\n\nThis shows why the north-eastern States see sunrise much earlier than the IST clock suggests, and why there have been demands for a separate time zone for the North-East.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q34 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 34,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "Consider the following statements about Indian Standard Time (IST): I. It is the local time of the meridian 82°30′ E. II. It is 5 hours 30 minutes ahead of Greenwich Mean Time. III. The standard meridian passes near Mirzapur in Uttar Pradesh. IV. The local time of Patna is the same as IST. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. Patna lies at about 85° E, east of the standard meridian (82°30′ E), so its local time is about 10 minutes ahead of IST. Only places on the 82°30′ E meridian have local time equal to IST.\n\nStatements I, II and III are correct. 82.5° × 4 minutes = 330 minutes = 5 hours 30 minutes, so IST = GMT + 5:30. The meridian passes near Mirzapur (UP) and through five States: Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha and Andhra Pradesh (near Kakinada). It does not pass through Maharashtra.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q35 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 35,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "The longitudinal extent of India is about 30°. What is the approximate difference in local time between the easternmost point (Arunachal Pradesh) and the westernmost point (Gujarat) of India?",
+  "options": [
+   "1 hour",
+   "2 hours",
+   "30 minutes",
+   "4 hours"
+  ],
+  "answerIndex": 1,
+  "explanation": "India extends from about 68°7′ E to 97°25′ E, nearly 30° of longitude. 30 × 4 minutes = 120 minutes, that is about 2 hours. So the Sun rises in Arunachal Pradesh (Dong, in the Anjaw district) about 2 hours earlier than in western Gujarat.\n\nThat is why a single standard time (IST) was adopted for the whole country, with 82°30′ E chosen as the central meridian.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q36 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 36,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "Consider the following statements about the International Date Line (IDL): I. It broadly follows the 180° meridian but zig-zags to avoid dividing land and island groups. II. A traveller crossing the IDL from west to east (from Asia to America) gains a day, so the same date is repeated. III. The IDL passes through the Strait of Gibraltar. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. The IDL passes through the Bering Strait (between Russia and Alaska), not the Strait of Gibraltar. It bends around the Aleutian Islands and around Kiribati, Fiji and Tonga.\n\nStatements I and II are correct. Crossing from west to east, the traveller sets the calendar back by one day (the date repeats); crossing from east to west, a day is added (skipped). The difference between the IDL (180°) and Greenwich (0°) is 12 hours. Kiribati's Line Islands are among the first places to see the New Year.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q37 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 37,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "Which one of the following lines of latitude is a great circle?",
+  "options": [
+   "Tropic of Cancer",
+   "Equator",
+   "Arctic Circle",
+   "Tropic of Capricorn"
+  ],
+  "answerIndex": 1,
+  "explanation": "A great circle divides the globe into two equal halves, and among the parallels of latitude only the Equator does this. Every meridian, together with its opposite meridian, also forms a great circle.\n\nThe shortest route between two places on the globe lies along a great circle, which is why long-distance flights follow great-circle (often polar) routes. All other parallels are small circles that get smaller towards the poles.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q38 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 38,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "Consider the following statements about latitudes and longitudes: I. The distance between two lines of longitude is greatest at the Equator and becomes zero at the poles. II. All meridians are of equal length. III. One degree of latitude is roughly 111 km everywhere. IV. There are 180 meridians of longitude in all. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. There are 360 meridians: 180 east and 180 west of the Prime Meridian; the 180° East and 180° West lines are the same line. There are 180 parallels of latitude (90 north and 90 south) plus the Equator.\n\nStatements I, II and III are correct. Meridians meet at the poles, so the gap between them is about 111 km at the Equator and zero at the poles. Every meridian is a semicircle of the same length. Parallels are evenly spaced, so a degree of latitude is roughly 111 km.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q39 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 39,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "An aeroplane takes off from 30° N latitude and 50° E longitude and lands at the exact opposite point (antipode) on the Earth. Where does it land?",
+  "options": [
+   "30° N latitude and 50° W longitude",
+   "30° S latitude and 50° W longitude",
+   "30° S latitude and 130° W longitude",
+   "50° N latitude and 30° W longitude"
+  ],
+  "answerIndex": 2,
+  "explanation": "The antipode of a place has the same value of latitude in the opposite hemisphere, so 30° N becomes 30° S. Its longitude is 180° minus the original value, in the opposite direction: 180° − 50° = 130°, and East becomes West. So the antipode is 30° S, 130° W.\n\nSimply changing the hemisphere signs (30° S, 50° W) does not give the opposite point. Some older guides print the wrong answer for this question.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q40 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 40,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "The point where the Prime Meridian meets the Equator lies in",
+  "options": [
+   "Ghana",
+   "The Indian Ocean",
+   "The Gulf of Guinea (Atlantic Ocean)",
+   "The Pacific Ocean"
+  ],
+  "answerIndex": 2,
+  "explanation": "The 0° latitude and 0° longitude point lies in the Gulf of Guinea in the Atlantic Ocean, south of Ghana.\n\nThe Prime Meridian, fixed at Greenwich by the International Meridian Conference of 1884, passes through the UK, France, Spain, Algeria, Mali, Burkina Faso, Togo and Ghana before entering the ocean.\n\nAccra, the capital of Ghana, lies very close to it.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q41 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 41,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "Which of the following places use a standard time that is the same as GMT? I. Accra II. Dublin III. Madrid IV. Lisbon Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, III and IV only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Madrid is the odd one out. Although Spain lies mostly west of Greenwich, it uses Central European Time (GMT + 1). Accra (Ghana), Dublin (Ireland) and Lisbon (Portugal) keep GMT as their standard time.\n\nA country's standard time is a political decision and does not always follow its longitude. Russia has 11 time zones, while China, which spans about five zones, uses a single time (Beijing time, GMT + 8).",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.4 Latitude, Longitude and Time",
+  "subtopic": "Latitude, Longitude and Time",
+  "unit": null,
+  "question": "The Tropic of Cancer and the Indian Standard Time meridian (82°30′ E) both pass through which of the following States?",
+  "options": [
+   "Odisha and Jharkhand",
+   "Uttar Pradesh and Bihar",
+   "Gujarat and Rajasthan",
+   "Chhattisgarh and Madhya Pradesh"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Tropic of Cancer passes through Madhya Pradesh and Chhattisgarh, and so does the 82°30′ E meridian, so both lines run through these two States and meet near their border (the Baghelkhand region).\n\nOdisha and Uttar Pradesh are crossed only by the IST meridian; Jharkhand, Gujarat and Rajasthan only by the Tropic of Cancer; Bihar by neither.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q43 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.4 Latitude, Longitude and Time",
+   "chapterNo": 4,
+   "part": "Latitude, Longitude and Time",
+   "no": 43,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.5 Maps and Navigation Satellites",
+  "subtopic": "Maps and Navigation Satellites",
+  "unit": null,
+  "question": "Identify the pair that is not correctly matched. (Satellite Navigation System – Owned by)",
+  "options": [
+   "GPS – United States of America",
+   "GLONASS – United Kingdom",
+   "Galileo – European Union",
+   "BeiDou – China"
+  ],
+  "answerIndex": 1,
+  "explanation": "The second pair is wrong. GLONASS (Global Navigation Satellite System) belongs to Russia, not the United Kingdom. The UK has no navigation system of its own.\n\nThe four global systems are GPS (USA), GLONASS (Russia), Galileo (European Union) and BeiDou (China).\n\nRegional systems are NavIC (India) and QZSS (Japan).",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q44 · PYQ APPSC G1 2018 · Q112",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.5 Maps and Navigation Satellites",
+   "chapterNo": 5,
+   "part": "Maps and Navigation Satellites",
+   "no": 44,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit1-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.5 Maps and Navigation Satellites",
+  "subtopic": "Maps and Navigation Satellites",
+  "unit": null,
+  "question": "Consider the following statements about NavIC: I. It is India's regional navigation satellite system developed by ISRO. II. It covers India and a region of about 1,500 km around it. III. GAGAN is a satellite-based augmentation system built by ISRO and the Airports Authority of India. IV. NavIC provides worldwide coverage like GPS. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV is wrong. NavIC (the Indian Regional Navigation Satellite System, IRNSS) is a regional system; it does not give worldwide coverage like GPS, GLONASS, Galileo or BeiDou.\n\nStatements I, II and III are correct. NavIC was designed with seven satellites. Second-generation NVS satellites have begun to replace the old ones. NVS-02 was launched by GSLV-F15 on 29 January 2025 (ISRO's 100th launch from Sriharikota), but it could not reach its working orbit because of a valve fault.\n\nGAGAN improves GPS accuracy for aircraft landing.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q45 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.5 Maps and Navigation Satellites",
+   "chapterNo": 5,
+   "part": "Maps and Navigation Satellites",
+   "no": 45,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit1-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.5 Maps and Navigation Satellites",
+  "subtopic": "Maps and Navigation Satellites",
+  "unit": null,
+  "question": "Match the \"iso-lines\" with what they join: List-I a. Isohyets b. Isobars c. Isohalines d. Isoseismals List-II i. Places of equal atmospheric pressure ii. Places of equal earthquake intensity iii. Places of equal rainfall iv. Places of equal salinity",
+  "options": [
+   "a-iii, b-ii, c-iv, d-i",
+   "a-iv, b-iii, c-i, d-ii",
+   "a-iii, b-i, c-ii, d-iv",
+   "a-iii, b-i, c-iv, d-ii"
+  ],
+  "answerIndex": 3,
+  "explanation": "Isohyets join places of equal rainfall and isobars join places of equal pressure. Isohalines join places of equal salinity in the ocean, and isoseismals join places that felt the same earthquake intensity.\n\nOther iso-lines: isotherms (equal temperature), isobaths (equal depth of water), isohels (equal sunshine), isonephs (equal cloudiness), and contours (equal height above sea level).",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q46 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.5 Maps and Navigation Satellites",
+   "chapterNo": 5,
+   "part": "Maps and Navigation Satellites",
+   "no": 46,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.5 Maps and Navigation Satellites",
+  "subtopic": "Maps and Navigation Satellites",
+  "unit": null,
+  "question": "Consider the following statements about maps: I. A large-scale map shows a small area in great detail. II. Closely spaced contour lines indicate a gentle slope. III. The Mercator projection shows the shape of small areas correctly but greatly exaggerates the size of areas near the poles. Which of the above statements are correct?",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement II is wrong. Contour lines that are close together show a steep slope; widely spaced contours show a gentle slope. Contours are the most accurate method of showing relief on a map.\n\nStatements I and III are correct. A large-scale map (for example 1:10,000, or cadastral village maps) covers a small area in detail, while a small-scale map (for example 1:10,00,000) covers a large area. On a Mercator map Greenland looks about as large as Africa, though Africa is about 14 times bigger; the projection is used for sea navigation because it keeps directions true. Survey of India (founded 1767, headquarters Dehradun) prepares the topographical sheets of India.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q47 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.5 Maps and Navigation Satellites",
+   "chapterNo": 5,
+   "part": "Maps and Navigation Satellites",
+   "no": 47,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The shape of the Earth is best described as a",
+  "options": [
+   "Perfect sphere",
+   "Prolate spheroid",
+   "Ellipse",
+   "Geoid (oblate spheroid)"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Earth is a geoid, an oblate spheroid that bulges slightly at the Equator and is flattened at the poles.\n\nThe equatorial radius (about 6,378 km) is about 21 km longer than the polar radius (about 6,357 km).\n\nBecause of this shape and rotation, gravity is slightly stronger at the poles, so a person weighs a little more at the poles than at the Equator.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The theory that the Sun is at the centre of the Solar System (heliocentric theory) was put forward in 1543 by",
+  "options": [
+   "Ptolemy",
+   "Galileo Galilei",
+   "Nicolaus Copernicus",
+   "Johannes Kepler"
+  ],
+  "answerIndex": 2,
+  "explanation": "Nicolaus Copernicus, a Polish astronomer, published the heliocentric theory in 1543. Ramana Raju notes that Ptolemy's geocentric (Earth-centred) theory had been the accepted view since about 140 AD.\n\nKepler later gave the laws of planetary motion (elliptical orbits), and Galileo supported Copernicus with telescope observations. In ancient India, Aryabhata had said that the Earth rotates on its axis.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Olympus Mons, the largest volcano in the Solar System, is found on",
+  "options": [
+   "Mars",
+   "Venus",
+   "Jupiter's moon Io",
+   "The Moon"
+  ],
+  "answerIndex": 0,
+  "explanation": "Olympus Mons on Mars is about 22 km high, nearly three times the height of Mount Everest; it is a shield volcano. Mars also has Valles Marineris, one of the largest canyon systems in the Solar System.\n\nMars is called the Red Planet because of iron oxide in its soil. Io has the most active volcanoes today, but none is as large as Olympus Mons.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The \"Great Red Spot\", a giant storm that has lasted for centuries, is a feature of",
+  "options": [
+   "Mars",
+   "Saturn",
+   "Jupiter",
+   "Neptune"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Great Red Spot is a huge anticyclonic storm on Jupiter, larger than the Earth.\n\nNeptune had a \"Great Dark Spot\" seen by Voyager 2 in 1989, which later disappeared. Jupiter, the largest planet, is also called a \"failed star\" because it is made mainly of hydrogen and helium, like the Sun.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which one of the following years will NOT be a leap year?",
+  "options": [
+   "2028",
+   "2100",
+   "2400",
+   "2096"
+  ],
+  "answerIndex": 1,
+  "explanation": "A year divisible by 4 is a leap year, but a century year is a leap year only if it is divisible by 400. 2100 is divisible by 100 but not by 400, so it is not a leap year.\n\nThe extra day exists because the Earth takes about 365¼ days (365 days, 5 hours, 48 minutes) to revolve round the Sun; the quarter day is added up as one day every fourth year in February.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q52 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Equator, the Tropic of Cancer and the Tropic of Capricorn all pass through which continent?",
+  "options": [
+   "Asia",
+   "South America",
+   "Australia",
+   "Africa"
+  ],
+  "answerIndex": 3,
+  "explanation": "Africa is the only continent crossed by the Equator, the Tropic of Cancer and the Tropic of Capricorn.\n\nAsia has the Equator (Indonesia) and the Tropic of Cancer but not the Tropic of Capricorn; South America has the Equator and the Tropic of Capricorn; Australia has only the Tropic of Capricorn. The Prime Meridian and the Equator both cross Africa too.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q53 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit1-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The line that divides the Earth into a lit half (day) and a dark half (night) is called the",
+  "options": [
+   "Circle of illumination",
+   "Great circle",
+   "Terminator meridian",
+   "Ecliptic"
+  ],
+  "answerIndex": 0,
+  "explanation": "The circle of illumination separates the half of the Earth facing the Sun (day) from the half facing away (night). Because the axis is tilted, it does not pass through the poles except at the equinoxes.\n\nThe ecliptic is the apparent yearly path of the Sun across the sky. A great circle is any circle that divides the globe into two equal halves.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "When a second full moon occurs within the same calendar month, it is called a",
+  "options": [
+   "Supermoon",
+   "Blue moon",
+   "Harvest moon",
+   "Blood moon"
+  ],
+  "answerIndex": 1,
+  "explanation": "The second full moon in a calendar month is popularly called a blue moon; Ramana Raju notes that it happens once every two or three years.\n\nA supermoon is a full moon at perigee. A blood moon is the reddish Moon seen during a total lunar eclipse, caused by sunlight bent through the Earth's atmosphere. A harvest moon is the full moon nearest the autumnal equinox.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Prime Meridian passing through Greenwich was accepted as 0° longitude at the International Meridian Conference held in 1884 at",
+  "options": [
+   "London",
+   "Paris",
+   "Washington, D.C.",
+   "Geneva"
+  ],
+  "answerIndex": 2,
+  "explanation": "The International Meridian Conference of October 1884 was held in Washington, D.C., and chose the meridian through the Royal Observatory at Greenwich (London) as the Prime Meridian.\n\nFrom it the world was divided into 24 time zones of 15° each, and the 180° meridian became the basis of the International Date Line.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit1-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "1.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which planet is called the \"Earth's twin\" because of its similar size, mass and density?",
+  "options": [
+   "Mars",
+   "Mercury",
+   "Neptune",
+   "Venus"
+  ],
+  "answerIndex": 3,
+  "explanation": "Venus is called the Earth's twin (or sister planet) because it is close to the Earth in size, mass and density.\n\nIt is also the nearest planet to the Earth at its closest approach and the brightest planet in the sky.\n\nVenus is known as both the \"morning star\" and the \"evening star\", because it is seen in the east before sunrise and in the west after sunset.",
+  "source": "YUDDAM 2027 Geography QB · Unit 1 Earth, Solar System and Time · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 1 · Earth, Solar System and Time",
+   "chapter": "1.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

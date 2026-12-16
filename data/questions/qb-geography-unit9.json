@@ -1,0 +1,2008 @@
+[
+ {
+  "id": "QB-geography-unit9-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "Consider the following statement and answer the question. Statement: It took more than a million years for the world human population to attain the one billion mark. But it took only 12 years for it to rise from 5 billion to 6 billion. Which of the following time period can be represented from the statement?",
+  "options": [
+   "1987 – 1999",
+   "1974 – 1986",
+   "1999 – 2011",
+   "1960 – 1972"
+  ],
+  "answerIndex": 0,
+  "explanation": "The world population reached 5 billion in 1987 and 6 billion in 1999, a gap of only 12 years.\n\nOther milestones: 1 billion around 1804, 7 billion in 2011, 8 billion on 15 November 2022 (UN). The UN expects the population to peak at about 10.3 billion in the 2080s.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q1 · PYQ APPSC G1 2022 · Q91",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "A country with a crude birth rate of 44 and a crude death rate of 11 would have an annual rate of natural increase of",
+  "options": [
+   "5.5%",
+   "3.3%",
+   "4.4%",
+   "1.1%"
+  ],
+  "answerIndex": 1,
+  "explanation": "Natural increase = crude birth rate − crude death rate = 44 − 11 = 33 per 1,000 people, which is 3.3 per cent a year.\n\nCrude birth and death rates are given per 1,000 people, so divide by 10 to get a percentage. India's birth rate is now about 19 and death rate about 7 per 1,000 (SRS), giving natural growth of about 1.2 per cent.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q2 · PYQ APPSC G1 2018 · Q116",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "Match the following (Sex Ratio, Census 2011): List I: a. Puducherry b. Tamil Nadu c. Lakshadweep d. Andhra Pradesh List II: I. 993 II. 1037 III. 996 IV. 946",
+  "options": [
+   "a-II, b-III, c-IV, d-I",
+   "a-I, b-II, c-III, d-IV",
+   "a-III, b-II, c-I, d-IV",
+   "a-II, b-I, c-IV, d-III"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key is a-II, b-III, c-IV, d-I: Puducherry 1,037, Tamil Nadu 996, Lakshadweep 946 and Andhra Pradesh 993 females per 1,000 males (Census 2011).\n\nIndia's sex ratio in 2011 was 943. Kerala had the highest (1,084) and Haryana the lowest among States (879); among Union Territories Puducherry was highest and Daman and Diu lowest (618). NFHS-5 (2019– 21) estimated India's sex ratio at 1,020, the first time above 1,000 in a survey.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q3 · PYQ APPSC G1 2022 · Q94",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "As per the fifth round of the National Family Health Survey (2019-21), the sex ratio of the population (females per 1000 males) for India was estimated as ______.",
+  "options": [
+   "1005",
+   "1010",
+   "1015",
+   "1020"
+  ],
+  "answerIndex": 3,
+  "explanation": "NFHS-5 estimated the sex ratio of the total population at 1,020 females per 1,000 males, the first time a national survey showed more women than men.\n\nIts sex ratio at birth (for children born in the last five years) was 929. Census 2011 had given an overall sex ratio of 943.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q4 · PYQ APPSC CBRT · DyEO Screening 25 May 2024",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "What was the literacy rate of India as per Census 2011?",
+  "options": [
+   "71.04%",
+   "72.04%",
+   "73.04%",
+   "74.04%"
+  ],
+  "answerIndex": 3,
+  "explanation": "The literacy rate of India in Census 2011 was 74.04 per cent (males 82.14, females 65.46).\n\nKerala had the highest literacy (94.0 per cent) and Bihar the lowest (61.8 per cent). Andhra Pradesh (undivided) had 67.0 per cent; the residual Andhra Pradesh about 67.4 per cent.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q5 · PYQ APPSC CBRT · DyEO Screening 25 May 2024",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "Match the following columns I and II and choose the correct answer. Column I (Religion): A. Sikhs B. Christians C. Buddhists D. Jains Column II (Population as per Census 2011): 1. 1.7% 2. 2.3% 3. 0.4% 4. 0.7%",
+  "options": [
+   "A-1, B-2, C-3, D-4",
+   "A-1, B-2, C-4, D-3",
+   "A-2, B-1, C-4, D-3",
+   "A-2, B-1, C-3, D-4"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct matching is A-1, B-2, C-4, D-3: Sikhs 1.7 per cent, Christians 2.3 per cent, Buddhists 0.7 per cent and Jains 0.4 per cent of the population in Census 2011.\n\nHindus were 79.8 per cent and Muslims 14.2 per cent. Christians numbered about 2.8 crore (28 million).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q6 · PYQ APPSC CBRT · DyEO Screening 25 May 2024",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 6,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "Between 2001 and 2011, which religion in India recorded the highest growth rate according to the 2011 Census?",
+  "options": [
+   "Islam",
+   "Hinduism",
+   "Sikhism",
+   "Christianity"
+  ],
+  "answerIndex": 0,
+  "explanation": "Muslims recorded the highest decadal growth (about 24.6 per cent) between 2001 and 2011, though it was lower than in the previous decade.\n\nHindus grew by about 16.8 per cent, Christians about 15.5 per cent, Sikhs about 8.4 per cent and Jains about 5.4 per cent.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q7 · PYQ APPSC CBRT · Junior Lecturer GS Jul 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "According to the 2011 Census of India, what was the estimated Christian population in the country?",
+  "options": [
+   "25 million",
+   "28 million",
+   "32 million",
+   "35 million"
+  ],
+  "answerIndex": 1,
+  "explanation": "Census 2011 counted about 2.78 crore (about 28 million) Christians, 2.3 per cent of the population.\n\nChristians form a majority in Nagaland, Mizoram and Meghalaya.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q8 · PYQ APPSC CBRT · Junior Lecturer GS Jul 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 8,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+  "subtopic": "Population Size, Sex Ratio, Literacy and Religion",
+  "unit": null,
+  "question": "Among all the States and Union territories, which of the following was the most urbanized state/ UT in India in 2024?",
+  "options": [
+   "Chandigarh",
+   "Goa",
+   "Kerala",
+   "National Capital Territory of Delhi"
+  ],
+  "answerIndex": 3,
+  "explanation": "The official key is the National Capital Territory of Delhi, which is almost entirely urban (about 97.5 per cent in Census 2011).\n\nAmong States, Goa is the most urbanised (about 62 per cent in 2011), followed by Mizoram and Tamil Nadu; Himachal Pradesh is the least. India's urban share was 31.1 per cent in 2011.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q9 · PYQ APPSC CBRT · Common GS 28 Apr 2025",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.1 Population Size, Sex Ratio, Literacy and Religion",
+   "chapterNo": 1,
+   "part": "Population Size, Sex Ratio, Literacy and Religion",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.2 Languages, Tribes and Functional Towns",
+  "subtopic": "Languages, Tribes and Functional Towns",
+  "unit": null,
+  "question": "Identify the incorrect statement on the linguistic diversity of India:",
+  "options": [
+   "In 1961 census, 1652 languages were listed as mother tongues in India.",
+   "Kachchhi and Sindhi are Indo-European languages.",
+   "Austric languages are spoken by the tribal groups in Jharkhand.",
+   "Dardi is a Sino-Tibetan language."
+  ],
+  "answerIndex": 3,
+  "explanation": "The fourth statement is incorrect. Dardi (Dardic: Kashmiri, Shina) is an Indo-Aryan branch of the Indo\u0002European family, not Sino-Tibetan.\n\nThe other statements are correct. The 1961 Census listed 1,652 mother tongues. India's four language families are Indo-European (Aryan; about 73 per cent), Dravidian (about 20 per cent), Austric (Munda languages such as Santali, Ho and Mundari, spoken in Jharkhand and nearby) and Sino-Tibetan (north\u0002east and Himalaya).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q10 · PYQ APPSC G1 2024 · Q112",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.2 Languages, Tribes and Functional Towns",
+   "chapterNo": 2,
+   "part": "Languages, Tribes and Functional Towns",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.2 Languages, Tribes and Functional Towns",
+  "subtopic": "Languages, Tribes and Functional Towns",
+  "unit": null,
+  "question": "Match the following: List I (Scheduled Tribe): a. Gaddis b. Jarawas c. Santhals d. Bhutias List II (State/UT): I. Sikkim II. Jharkhand III. Andaman and Nicobar Islands IV. Himachal Pradesh",
+  "options": [
+   "a-IV, b-III, c-II, d-I",
+   "a-III, b-IV, c-I, d-II",
+   "a-IV, b-II, c-III, d-I",
+   "a-II, b-III, c-IV, d-I"
+  ],
+  "answerIndex": 0,
+  "explanation": "The standard key is a-IV, b-III, c-II, d-I: Gaddis are shepherds of Himachal Pradesh; the Jarawas live in the Andaman Islands; the Santhals are the largest tribe of Jharkhand (also found in West Bengal and Odisha); the Bhutias live in Sikkim.\n\nItem b is not fully legible in our copy of the paper; it is an Andaman tribe, so the answer stays the same.\n\n(APPSC has not published a G2 2024 key.)",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q11 · PYQ APPSC G2 2024 · Q50",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.2 Languages, Tribes and Functional Towns",
+   "chapterNo": 2,
+   "part": "Languages, Tribes and Functional Towns",
+   "no": 11,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.2 Languages, Tribes and Functional Towns",
+  "subtopic": "Languages, Tribes and Functional Towns",
+  "unit": null,
+  "question": "According to the Scheduled Castes and Scheduled Tribes Orders (Amendment) Act, 1976, how many Scheduled Tribes are notified in the State of Andhra Pradesh?",
+  "options": [
+   "33",
+   "35",
+   "31",
+   "37"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key is 33. Undivided Andhra Pradesh had 33 notified Scheduled Tribe communities under the 1976 order.\n\nMain tribes of Andhra Pradesh: Konda Reddis, Koya, Savara, Jatapu, Gadaba, Konda Dora, Bagata, Valmiki, Yanadi and Yerukula, and the Chenchus of the Nallamala forests (a particularly vulnerable tribal group).\n\nTribal areas are in the Fifth Schedule (Agency areas).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q12 · PYQ APPSC G1 2022 · Q92",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.2 Languages, Tribes and Functional Towns",
+   "chapterNo": 2,
+   "part": "Languages, Tribes and Functional Towns",
+   "no": 12,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.2 Languages, Tribes and Functional Towns",
+  "subtopic": "Languages, Tribes and Functional Towns",
+  "unit": null,
+  "question": "Match the following: List I (Functional classification of town): a. Mining town b. Industrial town c. Administrative town d. Garrison Cantonment town List II (Example): I. Jamshedpur II. Ankleshwar III. Udhampur IV. Gandhinagar",
+  "options": [
+   "a-II, b-I, c-IV, d-III",
+   "a-I, b-II, c-III, d-IV",
+   "a-II, b-I, c-III, d-IV",
+   "a-IV, b-III, c-I, d-II"
+  ],
+  "answerIndex": 0,
+  "explanation": "The standard key is a-II, b-I, c-IV, d-III: Ankleshwar (oil) is a mining town, Jamshedpur an industrial town, Gandhinagar an administrative town and Udhampur a garrison (cantonment) town.\n\nNCERT examples: industrial – Mumbai, Salem, Coimbatore, Bhilai; mining – Raniganj, Jharia, Digboi, Singrauli; garrison – Ambala, Jalandhar, Mhow, Babina; educational – Roorkee, Varanasi, Aligarh, Pilani; religious – Varanasi, Mathura, Tirupati, Puri; tourist – Nainital, Mussoorie, Shimla, Ooty. (APPSC has not published a G2 2024 key.)",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q13 · PYQ APPSC G2 2024 · Q52",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.2 Languages, Tribes and Functional Towns",
+   "chapterNo": 2,
+   "part": "Languages, Tribes and Functional Towns",
+   "no": 13,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit9-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "subtopic": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "unit": null,
+  "question": "Consider the following statements based on Census 2011: I. Bihar had the highest population density among States. II. Uttar Pradesh had the largest population. III. Arunachal Pradesh had the lowest population density. IV. India's decadal growth rate in 2001–2011 was about 17.7 per cent. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four statements are correct. Bihar had the highest density (1,106 persons per km²); among Union Territories Delhi had the highest (11,320). Uttar Pradesh had the largest population (about 20 crore).\n\nArunachal Pradesh had the lowest density (17).\n\nIndia's population in 2011 was about 121 crore, and the 2001–11 growth rate (17.7 per cent) was the lowest since Independence. The next Census, with caste enumeration, is planned with reference date 1 March 2027 (1 October 2026 for snow-bound areas).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q14 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "chapterNo": 3,
+   "part": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "no": 14,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit9-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "subtopic": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "unit": null,
+  "question": "Arrange the following phases of India's population growth in chronological order: I. Period of steady growth II. Period of stagnant or stationary growth III. Period of high growth but definite signs of slowing down IV. Period of population explosion Select the correct answer using the codes given below:",
+  "options": [
+   "I, II, IV, III",
+   "II, IV, I, III",
+   "II, I, IV, III",
+   "I, IV, II, III"
+  ],
+  "answerIndex": 2,
+  "explanation": "According to the NCERT, the phases are: stagnant growth (1901–1921), steady growth (1921–1951), population explosion (1951–1981) and high growth with signs of slowing down (1981 to the present).\n\n1921 is called the \"year of the great divide\", after which population grew every decade. 1911–21 was the only decade with negative growth (influenza pandemic and famines).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "chapterNo": 3,
+   "part": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit9-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "subtopic": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "unit": null,
+  "question": "Consider the following statements about Scheduled Tribes in India (Census 2011): I. Scheduled Tribes form about 8.6 per cent of India's population. II. Madhya Pradesh has the largest Scheduled Tribe population. III. Punjab and Haryana have no notified Scheduled Tribes. IV. The Bhils are the most numerous tribe in India. Which of the above statements are correct?",
+  "options": [
+   "I, II, III and IV",
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All four statements are correct. STs were 8.6 per cent of the population (about 10.4 crore). Madhya Pradesh has the largest ST population, and Mizoram and Lakshadweep have the highest share. Punjab, Haryana, Delhi, Chandigarh and Puducherry have no notified STs.\n\nThe Bhils (Madhya Pradesh, Gujarat, Rajasthan, Maharashtra) are the largest tribe, followed by the Gonds.\n\nIn Andhra Pradesh, STs were about 5.5 per cent (2011, residual State).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q16 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "chapterNo": 3,
+   "part": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "no": 16,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit9-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "subtopic": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "unit": null,
+  "question": "Match the tribes with their States: List-I a. Todas b. Khasis c. Chenchus d. Apatanis List-II i. Arunachal Pradesh (Ziro valley) ii. Tamil Nadu (Nilgiris) iii. Meghalaya iv. Andhra Pradesh and Telangana (Nallamala)",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Todas are buffalo-herding pastoralists of the Nilgiris; the Khasis of Meghalaya are matrilineal; the Chenchus are a food-gathering tribe of the Nallamala forests in Andhra Pradesh and Telangana; the Apatanis practise wet-rice farming with fish in the Ziro valley.\n\nOther tribes: Bhils (Madhya Pradesh, Rajasthan), Gonds (Madhya Pradesh, Chhattisgarh), Santhals (Jharkhand), Mundas and Oraons (Jharkhand), Nagas (Nagaland), Garos (Meghalaya), Onges, Jarawas, Sentinelese, Shompens (Andaman and Nicobar), Kotas and Kurumbas (Nilgiris).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q17 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "chapterNo": 3,
+   "part": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "no": 17,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit9-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "subtopic": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "unit": null,
+  "question": "Consider the following statements about urbanisation in India (Census 2011): I. About 31 per cent of the population lived in urban areas. II. There were 53 million-plus cities. III. Greater Mumbai was the largest urban agglomeration. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three statements are correct. The urban population was 31.16 per cent; there were 53 urban agglomerations or cities with over 10 lakh people; Greater Mumbai (18.4 million) was the largest, followed by Delhi and Kolkata.\n\nA \"census town\" must have a population of at least 5,000, a density of at least 400 per km² and 75 per cent of male workers in non-farm work. In Andhra Pradesh, Visakhapatnam and Vijayawada were million-plus cities.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q18 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "chapterNo": 3,
+   "part": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "no": 18,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit9-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "subtopic": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "unit": null,
+  "question": "Match the settlement patterns with their typical locations: List-I a. Clustered (compact) b. Semi-clustered c. Hamleted d. Dispersed List-II i. Gujarat plains and parts of Rajasthan ii. Fertile alluvial plains and north-east States iii. Tribal areas of central India, Meghalaya, Uttarakhand, Himachal hills iv. Middle and lower Ganga plain, Chhattisgarh, lower Himalaya",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "NCERT describes clustered villages in the fertile plains, where houses are close together; semi-clustered villages where a large village tends to split; hamleted villages (panna, para, palli, nagla, dhani) in the middle Ganga plain and Himalayan valleys; and dispersed settlements in hilly, forested and tribal areas.\n\nPhysical factors (water, relief, fertility), cultural factors (caste, ethnicity) and security decide the type.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q19 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "chapterNo": 3,
+   "part": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "no": 19,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit9-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "subtopic": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+  "unit": null,
+  "question": "Consider the following statements about migration in India (Census 2011): I. Most migrants move from one rural area to another rural area. II. Marriage is the main reason for migration among women. III. Employment is the main reason for migration among men. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three statements are correct. Rural-to-rural migration is the largest stream, dominated by women moving after marriage. Among men, work and employment is the main reason.\n\nMaharashtra, Delhi, Gujarat and Haryana receive the most migrants; Uttar Pradesh and Bihar send the most. Remittances support the economies of Kerala and other States.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q20 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.3 Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "chapterNo": 3,
+   "part": "Density, Growth, Tribes, Urbanisation, Settlements and Migration",
+   "no": 20,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit9-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "Which State had the highest sex ratio in Census 2011?",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Andhra Pradesh",
+   "Mizoram"
+  ],
+  "answerIndex": 0,
+  "explanation": "Kerala had the highest sex ratio (1,084 females per 1,000 males) in Census 2011.\n\nHaryana had the lowest among States (879). India's child sex ratio (0–6 years) fell to 918, a cause for concern.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q21 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill",
+   "no": 21,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The most populous country in the world, according to UN estimates since 2023, is",
+  "options": [
+   "China",
+   "USA",
+   "Indonesia",
+   "India"
+  ],
+  "answerIndex": 3,
+  "explanation": "UN estimates show India overtaking China as the most populous country in April 2023. UNFPA's State of World Population 2025 put India's population at about 146 crore.\n\nChina, the USA, Indonesia and Pakistan follow. India's total fertility rate has fallen to about 2.0 (NFHS-5), below the replacement level of 2.1.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q22 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill",
+   "no": 22,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The Chenchus, a particularly vulnerable tribal group (PVTG) of Andhra Pradesh, live mainly in the",
+  "options": [
+   "Nallamala hills",
+   "Araku valley",
+   "Papikonda hills",
+   "Horsley hills"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Chenchus are a food-gathering and hunting tribe of the Nallamala forests (Nandyal, Prakasam, Palnadu and Kurnool areas), inside the Nagarjunasagar–Srisailam Tiger Reserve.\n\nOther PVTGs of the AP region include the Konda Reddis (Papikonda hills, Godavari gorge), Bondos, Dongria Khonds, Gadabas, Savaras, Porajas and Kolams. The PM-JANMAN scheme (2023) targets development of PVTG habitations.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q23 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill",
+   "no": 23,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit9-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "India's national family planning programme, the first in the world, was launched in",
+  "options": [
+   "1947",
+   "1965",
+   "1976",
+   "1952"
+  ],
+  "answerIndex": 3,
+  "explanation": "India launched the first national family planning programme in the world in 1952.\n\nThe National Population Policy, 2000 aimed at replacement-level fertility (TFR 2.1) by 2010; this was reached nationally by NFHS-5 (2019–21).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q24 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill",
+   "no": 24,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill",
+  "unit": null,
+  "question": "The language family to which Telugu belongs is",
+  "options": [
+   "Indo-European",
+   "Dravidian",
+   "Austric",
+   "Sino-Tibetan"
+  ],
+  "answerIndex": 1,
+  "explanation": "Telugu, Tamil, Kannada and Malayalam are the main Dravidian languages. Telugu is the most spoken Dravidian language and was declared a classical language in 2008.\n\nBrahui, spoken in Pakistan's Balochistan, is a Dravidian language far from the south.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q25 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill",
+   "no": 25,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "India's population according to Census 2011 was about",
+  "options": [
+   "102 crore",
+   "131 crore",
+   "121 crore",
+   "141 crore"
+  ],
+  "answerIndex": 2,
+  "explanation": "Census 2011 counted 121.09 crore people (about 17.5 per cent of the world population on 2.4 per cent of its land).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q26 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 26,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The population density of India in 2011 was",
+  "options": [
+   "325 persons per sq km",
+   "412 persons per sq km",
+   "382 persons per sq km",
+   "267 persons per sq km"
+  ],
+  "answerIndex": 2,
+  "explanation": "India's density rose from 325 (2001) to 382 persons per km² (2011).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q27 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 27,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which State had the lowest sex ratio in Census 2011?",
+  "options": [
+   "Haryana",
+   "Punjab",
+   "Rajasthan",
+   "Bihar"
+  ],
+  "answerIndex": 0,
+  "explanation": "Haryana had 879 females per 1,000 males, the lowest among States; the Beti Bachao Beti Padhao scheme was launched at Panipat (Haryana) in 2015.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q28 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 28,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "India's child sex ratio (0–6 years) in Census 2011 was",
+  "options": [
+   "927",
+   "943",
+   "933",
+   "918"
+  ],
+  "answerIndex": 3,
+  "explanation": "The child sex ratio fell from 927 (2001) to 918 (2011), the lowest since Independence.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q29 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 29,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which State had the lowest literacy rate in Census 2011?",
+  "options": [
+   "Rajasthan",
+   "Bihar",
+   "Jharkhand",
+   "Uttar Pradesh"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bihar had the lowest literacy (61.8 per cent); Kerala had the highest (94.0 per cent).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q30 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 30,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which district of India had the highest population in Census 2011?",
+  "options": [
+   "Bengaluru Urban",
+   "North 24 Parganas",
+   "Pune",
+   "Thane"
+  ],
+  "answerIndex": 3,
+  "explanation": "Thane (Maharashtra) was the most populous district in 2011, followed by North 24 Parganas.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q31 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 31,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which is the least populous State of India (Census 2011)?",
+  "options": [
+   "Goa",
+   "Mizoram",
+   "Sikkim",
+   "Arunachal Pradesh"
+  ],
+  "answerIndex": 2,
+  "explanation": "Sikkim had the smallest population (about 6.1 lakh); Lakshadweep was the least populous Union Territory.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"demographic dividend\" refers to",
+  "options": [
+   "A fall in death rate",
+   "The economic benefit of a large working-age population",
+   "High fertility rate",
+   "Rural-to-urban migration"
+  ],
+  "answerIndex": 1,
+  "explanation": "When the share of working-age people (15–64) is high and dependants are fewer, a country can grow faster if it uses this labour well. India's window is expected to last until about the 2050s.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q33 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 33,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "India's total fertility rate according to NFHS-5 (2019–21) was",
+  "options": [
+   "2.0",
+   "2.2",
+   "2.7",
+   "1.6"
+  ],
+  "answerIndex": 0,
+  "explanation": "NFHS-5 put India's TFR at 2.0, below the replacement level of 2.1; Bihar had the highest (about 3.0).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q34 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 34,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Sample Registration System (SRS), which estimates birth and death rates, is run by the",
+  "options": [
+   "Office of the Registrar General of India",
+   "NITI Aayog",
+   "National Statistical Office",
+   "Ministry of Health"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Registrar General and Census Commissioner of India (Ministry of Home Affairs) runs both the Census and the SRS.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q35 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 35,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which tribe is the largest in India by population?",
+  "options": [
+   "Gond",
+   "Bhil",
+   "Santhal",
+   "Munda"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Bhils are the largest Scheduled Tribe, followed by the Gonds and the Santhals.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Todas, a pastoral tribe that worships buffaloes, live in the",
+  "options": [
+   "Aravalli hills",
+   "Garo hills",
+   "Rajmahal hills",
+   "Nilgiri hills"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Todas of the Nilgiris (Tamil Nadu) live in barrel-shaped huts called \"munds\" and keep buffaloes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Khasis of Meghalaya follow which family system?",
+  "options": [
+   "Patrilineal",
+   "Polyandrous only",
+   "Matrilineal",
+   "Nomadic"
+  ],
+  "answerIndex": 2,
+  "explanation": "Among the Khasis and Garos, descent and property pass through the mother; the youngest daughter (khatduh) inherits the ancestral property.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Sentinelese, who avoid all contact with outsiders, live on",
+  "options": [
+   "North Sentinel Island, Andaman",
+   "Great Nicobar",
+   "Minicoy",
+   "Car Nicobar"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Sentinelese are a particularly vulnerable tribal group protected by law from outside contact.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Gaddis are transhumant shepherds of",
+  "options": [
+   "Assam",
+   "Odisha",
+   "Himachal Pradesh",
+   "Kerala"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Gaddis move their sheep and goats to the high Dhauladhar pastures in summer and down to the valleys in winter.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Konda Reddis, a PVTG of Andhra Pradesh, live mainly along the",
+  "options": [
+   "Nallamala forests",
+   "Godavari gorge in the Papikonda hills",
+   "Seshachalam hills",
+   "Pulicat lake"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Konda Reddis live on the hills on both banks of the Godavari in the Papikonda area; many villages are affected by the Polavaram project.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Savaras (Sauras), known for their wall paintings (idital), live in",
+  "options": [
+   "Nellore",
+   "Kurnool",
+   "Krishna delta",
+   "Srikakulam–Parvathipuram region and Odisha"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Savaras live in the hills of northern Andhra Pradesh and southern Odisha.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Yanadis, one of the larger tribes of Andhra Pradesh, live mainly in",
+  "options": [
+   "Nellore and Tirupati districts",
+   "Srikakulam",
+   "Visakhapatnam agency",
+   "Anantapur"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Yanadis live around Sriharikota, Pulicat and the Nellore coast; they traditionally hunted, fished and gathered forest produce.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The largest language family of India by number of speakers is",
+  "options": [
+   "Dravidian",
+   "Austric",
+   "Indo-European (Indo-Aryan)",
+   "Sino-Tibetan"
+  ],
+  "answerIndex": 2,
+  "explanation": "About 73 per cent of Indians speak Indo-Aryan languages; Hindi is the most spoken language.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "How many languages are in the Eighth Schedule of the Constitution?",
+  "options": [
+   "18",
+   "22",
+   "24",
+   "14"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Eighth Schedule lists 22 languages; the last four (Bodo, Dogri, Maithili, Santali) were added in 2003.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Santali belongs to which language family?",
+  "options": [
+   "Dravidian",
+   "Indo-Aryan",
+   "Sino-Tibetan",
+   "Austric (Munda)"
+  ],
+  "answerIndex": 3,
+  "explanation": "Santali, written in the Ol Chiki script, is the main Austric language of India; it was added to the Eighth Schedule in 2003.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which Indian State has the highest percentage of urban population among the major States (Census 2011)?",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Maharashtra",
+   "Gujarat"
+  ],
+  "answerIndex": 1,
+  "explanation": "Among the large States Tamil Nadu (48.4 per cent) was the most urbanised; among all States Goa (62.2 per cent) was first.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "A \"Census Town\" must have a minimum population of",
+  "options": [
+   "10,000",
+   "1,00,000",
+   "5,000",
+   "2,000"
+  ],
+  "answerIndex": 2,
+  "explanation": "A census town needs at least 5,000 people, a density of at least 400 per km² and at least 75 per cent of male workers in non-farm work.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "A city with a population of over 10 lakh is called a",
+  "options": [
+   "Million city (metropolitan city)",
+   "Megacity",
+   "Census town",
+   "Statutory town"
+  ],
+  "answerIndex": 0,
+  "explanation": "Cities with over 1 million people are million-plus cities; those with over 10 million are megacities (Greater Mumbai, Delhi, Kolkata in 2011).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which city was the largest urban agglomeration in India in Census 2011?",
+  "options": [
+   "Delhi",
+   "Kolkata",
+   "Chennai",
+   "Greater Mumbai"
+  ],
+  "answerIndex": 3,
+  "explanation": "Greater Mumbai (18.4 million) was the largest urban agglomeration in 2011, followed by Delhi (16.3 million) and Kolkata (14.1 million).",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The decade 1911–1921 is notable in India's population history because",
+  "options": [
+   "It was the only decade with negative population growth",
+   "Population doubled",
+   "It had the highest growth",
+   "The first Census was held"
+  ],
+  "answerIndex": 0,
+  "explanation": "Famines, epidemics and the 1918 influenza pandemic caused a fall in population; 1921 is called the \"year of the great divide\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The first synchronous Census of India was held in",
+  "options": [
+   "1872",
+   "1901",
+   "1881",
+   "1951"
+  ],
+  "answerIndex": 2,
+  "explanation": "The first, non-synchronous Census was held in 1872 under Lord Mayo; the first synchronous Census was held in 1881 under Lord Ripon.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The next Census of India, with caste enumeration, has its reference date as",
+  "options": [
+   "1 March 2026",
+   "1 March 2027",
+   "1 October 2025",
+   "1 January 2028"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Census reference date is 00:00 hours on 1 March 2027 (1 October 2026 for snow-bound areas of Ladakh, J&K, Himachal Pradesh and Uttarakhand). It will be the first digital Census.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which State had the highest decadal growth rate between 2001 and 2011?",
+  "options": [
+   "Bihar",
+   "Uttar Pradesh",
+   "Rajasthan",
+   "Meghalaya"
+  ],
+  "answerIndex": 3,
+  "explanation": "Meghalaya (27.9 per cent) had the highest growth rate among States; Dadra and Nagar Haveli had the highest overall; Nagaland had negative growth.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which State recorded negative population growth in 2001–2011?",
+  "options": [
+   "Kerala",
+   "Nagaland",
+   "Goa",
+   "Mizoram"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nagaland's population fell by about 0.6 per cent, partly due to corrections of earlier over-counting.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Andhra Pradesh's (residual State) population in Census 2011 was about",
+  "options": [
+   "8.46 crore",
+   "3.5 crore",
+   "4.94 crore",
+   "6.2 crore"
+  ],
+  "answerIndex": 2,
+  "explanation": "The residual Andhra Pradesh had about 4.94 crore people in 2011; undivided Andhra Pradesh had about 8.46 crore.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The process in which people move with their herds between mountain pastures in summer and valleys in winter is called",
+  "options": [
+   "Transhumance",
+   "Shifting cultivation",
+   "Migration",
+   "Nomadic herding only"
+  ],
+  "answerIndex": 0,
+  "explanation": "Transhumance is practised by the Gujjars, Bakarwals, Gaddis and Bhotiyas of the Himalaya.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which type of settlement is typical of the hill and forest tribal areas of central India?",
+  "options": [
+   "Compact",
+   "Linear",
+   "Planned",
+   "Dispersed or hamleted"
+  ],
+  "answerIndex": 3,
+  "explanation": "Hilly terrain, small patches of cultivable land and forest make houses scattered in small hamlets.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit9-059",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "9.5 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "\"Smart Cities Mission\" was launched in",
+  "options": [
+   "2005",
+   "2015",
+   "2019",
+   "2012"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Smart Cities Mission (June 2015) selected 100 cities, including Visakhapatnam, Kakinada, Tirupati and Amaravati in Andhra Pradesh. AMRUT was launched at the same time.",
+  "source": "YUDDAM 2027 Geography QB · Unit 9 Population and Human Geography · Q59 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 9 · Population and Human Geography",
+   "chapter": "9.5 Extra single-fact drill (one-liners)",
+   "chapterNo": 5,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 59,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

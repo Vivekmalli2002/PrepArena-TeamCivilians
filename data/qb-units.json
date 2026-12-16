@@ -106,5 +106,113 @@
     ]
    ]
   ]
+ },
+ "geography-unit1": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit2": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit3": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit4": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit5": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit6": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit7": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit8": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit9": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit10": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit11": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "geography-unit12": {
+  "subjectId": "geography",
+  "subjectName": "Geography",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
  }
 }
