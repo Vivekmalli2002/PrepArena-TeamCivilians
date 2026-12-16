@@ -1,0 +1,2688 @@
+[
+ {
+  "id": "QB-economy-unit1-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "National Income refers to:",
+  "options": [
+   "Current market value of consumer goods only",
+   "Current market value of all final goods and services produced in a year",
+   "Current market value of capital goods only",
+   "Total money supply in the economy"
+  ],
+  "answerIndex": 1,
+  "explanation": "National income is the money value of all final goods and services produced by the normal residents of a country in a year. Only final goods are counted, which avoids double counting of intermediate goods.\n\nConsumer goods alone or capital goods alone are only parts of final output. Money supply is not output at all, so it is not part of national income.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q1 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "The main difference between GDP and GNP is:",
+  "options": [
+   "Capital gains",
+   "Transfer payments",
+   "Capital consumption allowance",
+   "Net factor income from abroad"
+  ],
+  "answerIndex": 3,
+  "explanation": "GNP = GDP + Net Factor Income from Abroad (NFIA). GDP counts production inside the country; GNP counts income earned by its residents anywhere.\n\nCapital consumption allowance (depreciation) separates gross from net figures (GNP and NNP), not GDP from GNP. Transfer payments and capital gains are excluded from national income altogether.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q2 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Among the following National Income concepts, find out the correct one:",
+  "options": [
+   "GDP at market price = GNP at market price + Depreciation",
+   "NNP at factor cost = GNP at market price + Indirect taxes",
+   "GDP at market price = GNP at market price – Net factor income from abroad",
+   "GNP at factor cost = GDP at factor cost – Subsidies"
+  ],
+  "answerIndex": 2,
+  "explanation": "Since GNP = GDP + NFIA, it follows that GDP = GNP – NFIA. This is the only correct identity among the options.\n\nDepreciation separates gross from net (NNP = GNP – depreciation). Indirect taxes are subtracted, not added, when moving from market price to factor cost. Subsidies are added when moving from market price to factor cost.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q3 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Which sector comprises water supply?",
+  "options": [
+   "Secondary sector",
+   "Primary sector",
+   "Tertiary sector",
+   "Quaternary sector"
+  ],
+  "answerIndex": 0,
+  "explanation": "In Indian national accounts, \"electricity, gas, water supply and other utility services\" are part of the secondary (industry) sector, together with manufacturing and construction.\n\nThe primary sector uses natural resources directly (agriculture, fisheries, forestry, mining). The tertiary sector covers trade, transport, banking and other services.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q4 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Match the following: List-I a. Trade b. Water Supply c. Fisheries d. GDP List-II i. Central Statistical Organisation ii. Service Sector iii. Industrial Sector iv. Primary Sector",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "Trade is a tertiary (service) activity. Water supply is part of the industrial (secondary) sector. Fisheries is a primary activity. GDP estimates were prepared by the Central Statistical Organisation (CSO), now part of the National Statistical Office (NSO) since 2019.\n\nAPPSC repeated the \"water supply = secondary sector\" idea in both 2018 and 2022.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q5 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "The economist who said that \"Net Social Product and the Social Income are one and the same thing\" is",
+  "options": [
+   "Adam Smith",
+   "Alfred Marshall",
+   "P.A. Samuelson",
+   "J.R. Hicks"
+  ],
+  "answerIndex": 3,
+  "explanation": "J.R. Hicks treated national income as the net social product, i.e. NNP at factor cost; the total income received and the total net output are the same flow seen from two sides.\n\nAdam Smith wrote the Wealth of Nations (1776). Marshall defined national income as the \"national dividend\". Samuelson is known for his textbook Economics and the multiplier–accelerator model.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q6 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 6,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Which of the following is not included in the National Income?",
+  "options": [
+   "Wages and Salaries",
+   "Tax Revenue",
+   "Interest Receipts from Public Debt",
+   "Profits of Public Sector Undertakings"
+  ],
+  "answerIndex": 2,
+  "explanation": "Interest on public debt is treated as a transfer payment: government borrowing is mostly for consumption or war, not for production, so the interest paid is not a factor payment for current output.\n\nIt is therefore excluded.\n\nWages and salaries and PSU profits are factor incomes and are included. The official key accepted \"Interest receipts from public debt\" as the answer.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q7 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Assertion (A): The National Product measures all goods and services that arise out of economic activity, whereas National Income is the sum of all incomes as a result of the economic activity. These two are synonymous. Reason (R): The production of goods and services is the outcome of the use of capital and labour, along with the raw materials, and this automatically generates income.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. Production uses factors (land, labour, capital, enterprise), and every rupee of output value is paid out as rent, wages, interest or profit. So the product side and the income side of the circular flow are equal, which is why national product and national income are synonymous.\n\nThis is the logic behind the identity Output = Income = Expenditure used in the three methods of measuring national income.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q8 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 8,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Assertion (A): Transfer earnings are not to be included in the estimation of National Income. Reason (R): Transfer earnings are not payments for factor services.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. Transfer payments such as old-age pensions, scholarships and unemployment allowances are received without supplying any factor service in return, so including them would overstate the value of current production.\n\nTransfer payments are, however, added when calculating personal income.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q9 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Which of the following is not a method of measurement of National Income?",
+  "options": [
+   "Value added method",
+   "Income method",
+   "Expenditure method",
+   "Cost and Accounting method"
+  ],
+  "answerIndex": 3,
+  "explanation": "The three methods are the product (value added) method, the income method and the expenditure method. There is no \"cost and accounting method\".\n\nIn India the product method is used for agriculture and industry and the income method for services; the expenditure method is a cross-check.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q10 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "What item(s) account for the difference between GDP at factor cost and GDP at market prices?",
+  "options": [
+   "Depreciation",
+   "Direct taxes net of subsidies",
+   "Indirect taxes and subsidies",
+   "Direct taxes and depreciation"
+  ],
+  "answerIndex": 2,
+  "explanation": "GDP at market prices = GDP at factor cost + indirect taxes – subsidies. Net indirect taxes (indirect taxes minus subsidies) explain the gap between the two.\n\nDepreciation separates gross from net figures. Direct taxes are paid out of income already earned, so they do not affect the market price of output.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q11 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 11,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "The part of investment (increase or decrease) which takes place due to change in the level of national income is termed as",
+  "options": [
+   "Gross investment",
+   "Net investment",
+   "Induced investment",
+   "Autonomous investment"
+  ],
+  "answerIndex": 2,
+  "explanation": "Induced investment depends on income and profit: when income rises, demand rises and firms invest more. This is the accelerator idea.\n\nAutonomous investment does not depend on income; public investment in roads or defence is a typical example. Gross and net investment differ only by depreciation.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q12 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 12,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "What impact does an increase in the GNP deflator have on the purchasing power of money?",
+  "options": [
+   "Increases purchasing power",
+   "Decreases purchasing power",
+   "No impact on purchasing power",
+   "Enhances the value of currency"
+  ],
+  "answerIndex": 1,
+  "explanation": "A rising deflator means the general price level has risen. Each rupee now buys fewer goods, so the purchasing power of money falls.\n\nThe purchasing power of money moves inversely with the price level.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q13 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 13,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "GDP deflator is the most comprehensive measure of inflation as it is the ratio of",
+  "options": [
+   "GDP at national prices to local prices",
+   "Real GDP to nominal GDP",
+   "Nominal GDP to real GDP",
+   "GDP at factor cost to GDP at market prices"
+  ],
+  "answerIndex": 2,
+  "explanation": "GDP deflator = (Nominal GDP ÷ Real GDP) × 100. It covers every good and service in GDP, including services and investment goods, so it is broader than CPI or WPI.\n\nReal GDP ÷ nominal GDP is the inverse ratio and is not used. The deflator is published only quarterly with the GDP data, so it is not used for monthly inflation targeting.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q14 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 14,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Consider the following statements: I. For India, Net Factor Income from Abroad is negative, so GNP is less than GDP. II. National Income is NNP at factor cost. III. Depreciation is the difference between GDP and GNP. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It treats depreciation as the GDP–GNP gap. In fact, depreciation is the gap between gross and net figures (GNP – NNP, GDP – NDP); the GDP–GNP gap is net factor income from abroad.\n\nStatements I and II are correct. India pays more to foreign investors (interest, dividends, profits) than its residents earn abroad, so NFIA is negative. National income = NNP at factor cost.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Which of the following are excluded while estimating national income? I. Old-age pension II. Imputed rent of owner-occupied houses III. Sale of second-hand goods IV. Lottery winnings V. Value of production for self-consumption by farmers Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "I, III and IV only",
+   "II, IV and V only",
+   "I, III, IV and V only"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statements II and V should not be in the excluded list. Imputed rent of owner-occupied houses and own-account (self-consumed) production are included in national income, because they are real output even though no money changes hands.\n\nOld-age pension (transfer payment), sale of second-hand goods (already counted when produced) and lottery winnings (windfall gains) are excluded. Unpaid domestic work of housewives is also excluded.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q16 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 16,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Arrange the following national income aggregates for India in decreasing order of size: I. GDP at market prices II. GNP at market prices III. NNP at market prices IV. NNP at factor cost Select the correct answer using the codes given below:",
+  "options": [
+   "I – II – III – IV",
+   "II – I – III – IV",
+   "I – II – IV – III",
+   "II – I – IV – III"
+  ],
+  "answerIndex": 0,
+  "explanation": "For India NFIA is negative, so GDP > GNP. NNP = GNP – depreciation, so GNP > NNP (MP). Net indirect taxes in India are positive (taxes exceed subsidies), so NNP at market prices > NNP at factor cost.\n\nThe order is therefore GDP (MP) > GNP (MP) > NNP (MP) > NNP (FC). In a country with positive NFIA, GNP would be above GDP.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q17 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 17,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Match the following national income identities: List-I a. GNP (MP) b. NNP (FC) c. GDP d. Disposable personal income List-II i. NNP (MP) – indirect taxes + subsidies ii. GDP (MP) + NFIA iii. Personal income – direct personal taxes iv. GVA at basic prices + product taxes – product subsidies",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "GNP adds net factor income from abroad to GDP. National income (NNP at factor cost) removes net indirect taxes from NNP at market prices.\n\nSince the 2015 revision, sectors are measured as GVA at basic prices, and GDP = GVA at basic prices + product taxes – product subsidies. Disposable income is what households can spend or save after paying direct taxes.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q18 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 18,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "With reference to the methods of estimating national income in India, consider the following statements: I. The product (value added) method is mainly used for agriculture and industry. II. The income method is mainly used for the services sector. III. The expenditure method is the only method used for official GDP estimates in India. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. It says only the expenditure method is used. In fact, India uses a combination of the product and income methods; the expenditure method is used mainly as a cross-check.\n\nStatements I and II are correct. Measurement problems in India include non-monetised (barter and self) consumption, a large unorganised sector and poor record keeping.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q19 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 19,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Consider the following statements regarding the new series of national accounts released by MoSPI in February 2026: I. The base year has been changed from 2011-12 to 2022-23. II. The new series uses GST and e-Vahan data and the Supply-Use Table framework. III. In the new series the nominal size of GDP was revised upward by about 10 per cent. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It says nominal GDP was revised up by about 10 per cent. In fact, the nominal size was revised down by about 3.3–3.8 per cent, while real growth for 2025-26 was revised up to 7.6 per cent.\n\nStatements I and II are correct. The new series (27 February 2026) chose 2022-23, a post-Covid \"normal\" year, as the base. It uses GST, e-Vahan and PFMS data, double deflation and the Supply-Use Table framework.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q20 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 20,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Arrange the following events in national income estimation in India in chronological order: I. National Income Committee chaired by P.C. Mahalanobis II. First scientific estimate by V.K.R.V. Rao III. Merger of CSO and NSSO into NSO IV. GDP at market prices adopted as headline with base year 2011-12 Select the correct answer using the codes given below:",
+  "options": [
+   "I – II – IV – III",
+   "II – I – III – IV",
+   "I – II – III – IV",
+   "II – I – IV – III"
+  ],
+  "answerIndex": 3,
+  "explanation": "V.K.R.V. Rao gave the first scientific estimate for 1931-32. The National Income Committee under Mahalanobis was set up in 1949. The 2011-12 base year with GDP at market prices as headline came in January 2015. CSO and NSSO were merged into the NSO in 2019.\n\nDadabhai Naoroji gave the first estimate of all (₹20 per capita for 1867-68) in \"Poverty and Un-British Rule in India\".",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q21 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 21,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Which one of the following is the correct formula of the GDP deflator?",
+  "options": [
+   "(Real GDP ÷ Nominal GDP) × 100",
+   "(Nominal GDP ÷ Real GDP) × 100",
+   "(Nominal GDP – Real GDP) × 100",
+   "(GNP ÷ GDP) × 100"
+  ],
+  "answerIndex": 1,
+  "explanation": "The GDP deflator is nominal GDP divided by real GDP, multiplied by 100. If nominal GDP grows faster than real GDP, the deflator rises, which shows inflation.\n\nIn 2025-26 nominal GDP grew 8.6 per cent and real GDP 7.6 per cent, so the implicit deflator rose only about 1 per cent, a sign of very low inflation in that year.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q22 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 22,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Assertion (A): In India, per capita income at current prices has grown faster than per capita income at constant prices. Reason (R): Per capita income at current prices includes the effect of a rise in the general price level.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. Current-price income = real income × price level, so when prices rise, current-price income grows faster than constant-price income.\n\nThat is why real (constant-price) per capita income is used to compare welfare over time.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q23 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 23,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Which one of the following is NOT a part of national wealth?",
+  "options": [
+   "Buildings and machinery",
+   "Land and forests",
+   "Money supply",
+   "Inventories"
+  ],
+  "answerIndex": 2,
+  "explanation": "Money is a claim on goods, not a real asset of the nation, so money supply is not part of national wealth.\n\nBuildings, machinery, land, forests and inventories are real assets that make up the stock of national wealth.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q24 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 24,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Match the following economists with their ideas: List-I a. Ragnar Nurkse b. A.O. Hirschman c. Harvey Leibenstein d. W.W. Rostow List-II i. Critical minimum effort ii. Vicious circle of poverty iii. Stages of economic growth (take-off) iv. Unbalanced growth",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Nurkse explained the vicious circle of poverty (low income → low saving → low investment → low income) and supported balanced growth. Hirschman argued for unbalanced growth through key sectors with strong linkages.\n\nLeibenstein said a minimum big effort is needed to break out of poverty. Rostow gave the five stages, from traditional society to high mass consumption. Rosenstein-Rodan gave the Big Push theory.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q25 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 25,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Consider the following statements: I. A mixed economy is one in which the public and private sectors co-exist. II. India adopted the mixed economy model through the Industrial Policy Resolutions of 1948 and 1956. III. Shortage of natural resources is a basic feature of the Indian economy. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It calls shortage of natural resources a feature of India. In fact, India is rich in land, water, minerals and labour; its problems are low productivity, poverty, unemployment and inequality.\n\nStatements I and II are correct. India is classified by the World Bank as a lower-middle-income, developing, mixed economy.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q26 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 26,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.1 Basics, Sectors and National Income Concepts",
+  "subtopic": "Basics, Sectors and National Income Concepts",
+  "unit": null,
+  "question": "Which one of the following correctly describes a closed economy?",
+  "options": [
+   "An economy with no government sector",
+   "An economy where all prices are fixed by the State",
+   "An economy with no foreign trade",
+   "An economy without a central bank"
+  ],
+  "answerIndex": 2,
+  "explanation": "A closed economy has neither exports nor imports. An open economy trades with the world, and its expenditure identity is Y = C + I + G + (X – M).\n\nAn economy where the State fixes prices is a command (socialist) economy.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q27 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.1 Basics, Sectors and National Income Concepts",
+   "chapterNo": 1,
+   "part": "Basics, Sectors and National Income Concepts",
+   "no": 27,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Assertion (A): There is a structural change in the composition of National Income in India. Reason (R): The process of economic growth was initiated in India.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. With planned growth after 1951, the share of agriculture in national income fell from over half to below one-fifth, and services became the largest sector. Such a shift in sector shares is called structural change.\n\nStructural change is a sign of development; the Colin Clark–Fisher hypothesis says the workforce and output shift from primary to secondary to tertiary as income rises.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q28 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 28,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Assertion (A): Per Capita Income decreases in a developing country even though National Income increases. Reason (R): The rate of growth of population is higher than the rate of growth of National Income.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. Per capita income = national income ÷ population. If population grows faster than national income, per capita income falls even though total income rises.\n\nThis is why per capita income, not total national income, is used to judge welfare.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q29 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 29,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Assertion (A): National Income growth fluctuates with fluctuations in Agriculture growth in India. Reason (R): Weather conditions, especially rains, are uncertain in India.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. About half of India's net sown area is still rain-fed, so a weak monsoon cuts farm output, rural incomes and demand, which pulls down overall growth.\n\nThe link has weakened as the share of agriculture in GVA fell below one-fifth, but it still matters for rural demand and food inflation.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q30 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 30,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Which is the curve that explains the relationship between economic growth and environmental degradation?",
+  "options": [
+   "Kuznets Curve",
+   "Phillips Curve",
+   "Laffer Curve",
+   "Lorenz Curve"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Environmental Kuznets Curve is an inverted U: pollution first rises as per capita income grows and then falls after a turning point. Simon Kuznets first used the inverted U for income inequality.\n\nThe Phillips curve links inflation and unemployment, the Laffer curve links tax rates and tax revenue, and the Lorenz curve shows income distribution.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q31 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 31,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "According to the 2010 Human Development Index compiled by UNDP for 169 countries, what is the rank of India?",
+  "options": [
+   "124",
+   "128",
+   "134",
+   "119"
+  ],
+  "answerIndex": 3,
+  "explanation": "India was ranked 119th of 169 countries in HDR 2010, the first report to use the new geometric-mean method.\n\nLatest: in HDR 2026 (released 1 December 2026) India is 127th of 193 with HDI 0.700 and has entered the high human development category for the first time.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q32 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 32,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "In recent times, many leading agencies have reaffirmed high growth for the Indian Economy. Which of the following statement/statements can be the best reason/reasons for India's projected high growth? I. Strong Private Final Consumption Expenditure (PFCE) II. Government's shift of focus from large capital expenditure towards private investment III. Increase in domestic air passenger traffic along with a reduction in the volume of Fast-Moving Consumer Goods (FMCG) IV. Fading of the El Nino oscillation and better Rabi crop prospects Select the correct answer using the codes given below:",
+  "options": [
+   "I and IV",
+   "II and III",
+   "I, III and IV",
+   "Only IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "I and IV are valid. Strong private consumption and a better farm outlook after El Niño faded were the main reasons agencies raised India's growth forecasts.\n\nII is wrong because the Government kept public capex high (about 3 per cent of GDP) to crowd in private investment. III is wrong because FMCG volumes were rising, not falling.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q33 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 33,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Which of the following statements are valid regarding Human Development? I. Two countries with the same level of Gross National Income (GNI) per capita, but ending with different human development outcomes is indicative of the importance of growth over development. II. A country's score on the Inequality-Adjusted Human Development Index (IHDI) is not the same as its Human Development Index (HDI) even when there is no inequality among people. III. In Gender Development Index (GDI), values below 1 indicate higher development for women than men. IV. Planetary Pressures-adjusted Human Development Index (PHDI) focuses on intergenerational inequality just the same way as the Inequality-adjusted Human Development Index (IHDI) focuses on intragenerational inequality. V. According to the Human Development Report 2021-22, a new uncertainty complex is emerging, which comprises of three new concerns — planetary changes, sweeping social transformations and polarized societies. Select the correct answer using the codes given below:",
+  "options": [
+   "IV and V",
+   "I, III and V",
+   "II and III",
+   "I, II and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "IV and V are valid. PHDI adjusts HDI for CO₂ emissions and material footprint, a burden on future generations. HDR 2021-22 (\"Uncertain Times, Unsettled Lives\") described this new uncertainty complex.\n\nI is wrong: same income but different outcomes shows that policy choices for development matter, not growth alone. II is wrong: with no inequality, IHDI equals HDI. III is wrong: a GDI below 1 means women lag behind men (India's GDI is 0.880 in HDR 2026).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q34 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 34,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Which of the following is not counted in the Human Development Index (HDI)?",
+  "options": [
+   "Per capita income",
+   "Number of years of schooling",
+   "Ownership of basic assets",
+   "Life expectancy at birth"
+  ],
+  "answerIndex": 2,
+  "explanation": "HDI has three dimensions: a long and healthy life (life expectancy at birth), knowledge (expected and mean years of schooling) and a decent standard of living (GNI per capita in PPP dollars). Asset ownership is not one of them.\n\nAsset ownership appears in the Multidimensional Poverty Index (living standards dimension), not in HDI.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q35 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 35,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Assertion (A): The Indian economy demonstrated resilience despite global geopolitical challenges. Reason (R): India's fiscal and monetary policies ensured economic and financial stability.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A (standard key). The Economic Survey credits fiscal consolidation with high public capex and inflation-focused monetary policy for keeping growth high while the world faced wars, high oil prices and tight money.\n\nVerify with the APPSC final key. Such Economic Survey \"theme\" assertions are usually keyed as both true with R explaining A.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q36 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 36,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Assertion (A): India's real GDP grew by 8.2% in FY24 despite global and external challenges. Reason (R): The focus on maintaining macroeconomic stability ensured that these challenges had minimal impact on India's economy.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A (standard key). The Economic Survey 2024-25 recorded 8.2 per cent real growth in 2023-24 and linked it to macroeconomic stability.\n\nUnder the new 2022-23 base series, 2024-25 growth is 7.1 per cent and 2025-26 growth is 7.6 per cent.\n\nAPPSC asks the previous year's Survey figures, so remember both series.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q37 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 37,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Statement A: All India Per Capita Income for the year 2023-24 (PE) is estimated at Rs. 1,84,205. Statement B: All India Per Capita Income given above is lower than the Andhra Pradesh Per Capita Income for the year 2023-24 (AE).",
+  "options": [
+   "Only statement A is correct",
+   "Only statement B is correct",
+   "Both statements A and B are correct",
+   "Both statements A and B are incorrect"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both are correct. India's per capita NNI at current prices was ₹1,84,205 in 2023-24, while AP's per capita income was about ₹2.4 lakh in the same year, well above the national average.\n\nLatest: India's per capita NNI for 2025-26 is ₹2,08,090 (new series), and AP's per capita income for 2025-26 is ₹2,94,507 (SES 2025-26).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q38 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 38,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "India's rank in the World Bank's Logistics Performance Index 2023 is",
+  "options": [
+   "38",
+   "44",
+   "22",
+   "54"
+  ],
+  "answerIndex": 0,
+  "explanation": "India ranked 38th of 139 countries in LPI 2023, up from 44th in 2018. The improvement is linked to PM Gati Shakti, the National Logistics Policy (2022) and port modernisation.\n\nThe LPI is published by the World Bank; it measures customs, infrastructure, international shipments, logistics competence, tracking and timeliness.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q39 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 39,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit1-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Consider the following statements about the Human Development Report 2026 released by UNDP on 1 December 2026: I. India is ranked 127th out of 193 countries. II. India's HDI value is 0.700, placing it in the high human development category for the first time. III. India loses about 30 per cent of its HDI value when adjusted for inequality. IV. Norway tops the HDI ranking. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV is wrong. It names Norway as the top country. In fact, Iceland (HDI 0.975) tops HDR 2026, followed by Norway and Switzerland; South Sudan is last.\n\nStatements I, II and III are correct. India's IHDI is about 0.490, a loss of about 30 per cent due to inequality. Its HDI rose from 0.436 in 1990 to 0.700 in 2025, an average annual growth of 1.36 per cent against a world average of 0.66 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q40 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 40,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Which of the following are the dimensions of the Human Development Index? I. Life expectancy at birth II. Expected and mean years of schooling III. GNI per capita (PPP $) IV. Infant mortality rate Select the correct answer using the codes given below:",
+  "options": [
+   "I, III and IV only",
+   "II and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement IV should not be included. Infant mortality is not an HDI indicator. It was part of the PQLI (Morris D. Morris, 1979), which used life expectancy at age one, infant mortality and basic literacy.\n\nHDI was designed by Mahbub ul Haq with Amartya Sen; the first report was in 1990. Since 2010 it uses the geometric mean of the three dimension indices.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q41 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 41,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Arrange the following measures of development in the order in which they were introduced: I. Human Development Index II. Per capita income III. Physical Quality of Life Index IV. Multidimensional Poverty Index Select the correct answer using the codes given below:",
+  "options": [
+   "II – III – I – IV",
+   "III – II – I – IV",
+   "II – I – III – IV",
+   "III – I – II – IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Per capita income was the earliest measure. PQLI came in 1979 (Morris D. Morris), HDI in 1990 (UNDP) and MPI in 2010 (UNDP with OPHI, Oxford), replacing the Human Poverty Index of 1997.\n\nThe sequence shows a move from income alone to multiple dimensions of well-being.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q42 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 42,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Consider the following statements: I. Economic growth is a quantitative concept, while economic development is both quantitative and qualitative. II. Development is possible without growth in the long run. III. If real GNP rises but poverty and unemployment also rise, there is growth without development. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement II is wrong. It says development is possible without growth in the long run. In fact, growth is a necessary (though not sufficient) condition for development; sustained development needs rising output.\n\nStatements I and III are correct. Growth measures the rise in real output; development also includes poverty reduction, health, education and structural change.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q43 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 43,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Match the following indices with the organisations that release them: List-I a. Global Hunger Index b. Global Gender Gap Index c. World Competitiveness Index d. Global Innovation Index List-II i. IMD, Lausanne ii. WIPO iii. World Economic Forum iv. Concern Worldwide and Welthungerhilfe",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Global Hunger Index is released by Concern Worldwide and Welthungerhilfe; in 2026 India is 100th of 122 (\"serious\"). The Global Gender Gap Index is by the WEF; India is 131st of 145 in 2026.\n\nThe World Competitiveness Index is by IMD (Lausanne) — APPSC G1 2022 asked this. The Global Innovation Index is by WIPO.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q44 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 44,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "The term \"Hindu rate of growth\" refers to",
+  "options": [
+   "The growth of the Indian economy after the 1991 reforms",
+   "The growth rate of the agricultural sector during the Green Revolution",
+   "The slow growth of about 3.5 per cent per year in India during 1950–80",
+   "The rate of growth of population in India"
+  ],
+  "answerIndex": 2,
+  "explanation": "Prof. Raj Krishna coined the term for India's slow growth of about 3.5 per cent a year between 1950 and 1980.\n\nAfter 1991, and especially after 2003, growth rose to 6–8 per cent. India grew 7.6 per cent in 2025-26 (new series).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q45 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 45,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Consider the following statements about India's national accounts (new series, base 2022-23): I. Real GDP growth for 2025-26 is 7.6 per cent. II. Per capita NNI at current prices for 2025-26 is about ₹2.08 lakh. III. Real GDP growth in the first half (H1) of 2026-27 is 7.9 per cent. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three are correct. NSO's Second Advance Estimates (February 2026) put 2025-26 growth at 7.6 per cent (7.1 per cent in 2024-25). The Provisional Estimates (June 2026) put per capita NNI at ₹2,08,090. Q2 and H1 2026-27 growth was 7.9 per cent (30 November 2026).\n\nThe Economic Survey 2025-26 (old series) had put FY26 growth at 7.4 per cent and projected 6.8–7.2 per cent for FY27.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q46 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 46,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "According to the Economic Survey 2025-26, consider the following statements: I. India's medium-term potential growth has been raised to about 7 per cent. II. The share of private final consumption expenditure in GDP rose to 61.5 per cent in FY26. III. The agriculture sector was the fastest-growing sector in FY26. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It calls agriculture the fastest-growing sector. In fact, services grew fastest (9.1 per cent) in FY26, while agriculture grew 3.1 per cent and industry 6.2 per cent.\n\nStatements I and II are correct. The Survey raised potential growth from 6.5 to about 7 per cent because of the \"Reform Express\". The PFCE share of 61.5 per cent is the highest since FY12.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q47 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 47,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Assertion (A): Agriculture employs about 46 per cent of India's workforce but contributes less than one-fifth of GVA. Reason (R): There is disguised unemployment and low productivity in Indian agriculture.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. Too many workers share limited land, so the marginal productivity of some workers is near zero (disguised unemployment), which keeps output per worker low.\n\nThe Lewis model says such surplus labour should move to industry; India's shift has mostly been from agriculture to services (\"services-led growth\").",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q48 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 48,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit1-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "As per Census 2011, between 2001 and 2011",
+  "options": [
+   "Cultivators increased and agricultural labourers decreased",
+   "Both cultivators and agricultural labourers decreased",
+   "Both cultivators and agricultural labourers increased",
+   "Cultivators decreased and agricultural labourers increased"
+  ],
+  "answerIndex": 3,
+  "explanation": "Census 2011 showed that, for the first time, agricultural labourers (about 14.4 crore) outnumbered cultivators (about 11.9 crore). The number of cultivators fell by about 86 lakh.\n\nThis was asked in APPSC G1 2017. Census 2011 groups workers as cultivators, agricultural labourers, household industry workers and other workers.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q49 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 49,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Which one of the following measures income inequality?",
+  "options": [
+   "Consumer Price Index",
+   "Gini coefficient",
+   "Laffer curve",
+   "Capital-output ratio"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Gini coefficient, derived from the Lorenz curve, ranges from 0 (perfect equality) to 1 (perfect inequality). The Theil index and the Palma ratio also measure inequality.\n\nCPI measures retail inflation, the Laffer curve relates tax rate to revenue, and the capital-output ratio shows the capital needed per unit of output.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q50 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 50,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "A high Incremental Capital Output Ratio (ICOR) in an economy indicates",
+  "options": [
+   "High productivity of capital",
+   "High rate of saving",
+   "Low rate of inflation",
+   "Low productivity of capital"
+  ],
+  "answerIndex": 3,
+  "explanation": "ICOR is the additional capital needed to produce one more unit of output. A high ICOR means more investment is needed for the same growth, i.e. capital is less productive.\n\nGrowth rate ≈ investment rate ÷ ICOR (Harrod–Domar). That is why high saving with a high ICOR still gives slow growth.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q51 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 51,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.2 Growth, Structural Change, Development and Indices",
+  "subtopic": "Growth, Structural Change, Development and Indices",
+  "unit": null,
+  "question": "Consider the following statements: I. The 11th Five Year Plan aimed at \"faster and more inclusive growth\". II. A high growth rate of national income by itself ensures inclusive growth. III. Self-help groups, MSMEs and skilling promote inclusive growth. Which of the above statements are correct?",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement II is wrong. It says high growth by itself ensures inclusion. In fact, if assets and skills are unequally distributed, the benefits do not trickle down automatically; targeted policies are needed.\n\nStatements I and III are correct. The 12th Plan aimed at \"faster, more inclusive and sustainable growth\" (APPSC G1 2018 Q70).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q52 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.2 Growth, Structural Change, Development and Indices",
+   "chapterNo": 2,
+   "part": "Growth, Structural Change, Development and Indices",
+   "no": 52,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit1-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Who called economics the \"science of scarcity\"?",
+  "options": [
+   "Adam Smith",
+   "Alfred Marshall",
+   "Lionel Robbins",
+   "J.M. Keynes"
+  ],
+  "answerIndex": 2,
+  "explanation": "Lionel Robbins (1935) defined economics in terms of scarce means and alternative uses.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "\"Wealth of Nations\" (1776) was written by",
+  "options": [
+   "David Ricardo",
+   "J.S. Mill",
+   "Adam Smith",
+   "Karl Marx"
+  ],
+  "answerIndex": 2,
+  "explanation": "Adam Smith, the \"father of economics\", introduced the \"invisible hand\" of the market.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Who is regarded as the father of macroeconomics?",
+  "options": [
+   "Adam Smith",
+   "Milton Friedman",
+   "Paul Samuelson",
+   "J.M. Keynes"
+  ],
+  "answerIndex": 3,
+  "explanation": "Keynes wrote the General Theory of Employment, Interest and Money (1936).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "\"Bad money drives out good money\" is known as",
+  "options": [
+   "Gresham's Law",
+   "Say's Law",
+   "Engel's Law",
+   "Wagner's Law"
+  ],
+  "answerIndex": 0,
+  "explanation": "Under Gresham's Law, good money is hoarded, melted or exported.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A market with a single buyer is called",
+  "options": [
+   "Monopoly",
+   "Monopsony",
+   "Oligopoly",
+   "Duopoly"
+  ],
+  "answerIndex": 1,
+  "explanation": "Monopoly is a single seller; oligopoly is a few sellers.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The theory of comparative cost advantage in trade was given by",
+  "options": [
+   "David Ricardo",
+   "Adam Smith",
+   "Heckscher and Ohlin",
+   "Paul Krugman"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ricardo said trade benefits both countries when their cost ratios differ.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-059",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The \"Big Push\" theory of development is associated with",
+  "options": [
+   "Ragnar Nurkse",
+   "Rosenstein-Rodan",
+   "A.O. Hirschman",
+   "W.W. Rostow"
+  ],
+  "answerIndex": 1,
+  "explanation": "Rosenstein-Rodan argued for a big, simultaneous investment push.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q59 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 59,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-060",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The concept of \"shadow prices\" for public projects is associated with",
+  "options": [
+   "J.R. Hicks",
+   "Simon Kuznets",
+   "Amartya Sen",
+   "J. Tinbergen"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tinbergen used shadow (accounting) prices to evaluate projects.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q60 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 60,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-061",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Who first estimated India's national income?",
+  "options": [
+   "V.K.R.V. Rao",
+   "P.C. Mahalanobis",
+   "Dadabhai Naoroji",
+   "R.C. Desai"
+  ],
+  "answerIndex": 2,
+  "explanation": "Naoroji estimated ₹20 per capita for 1867-68 in \"Poverty and Un-British Rule in India\".",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q61 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 61,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-062",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Who gave the first scientific estimate of India's national income (1931-32)?",
+  "options": [
+   "Dadabhai Naoroji",
+   "D.R. Gadgil",
+   "V.K.R.V. Rao",
+   "P.C. Mahalanobis"
+  ],
+  "answerIndex": 2,
+  "explanation": "The National Income Committee (1949) was chaired by P.C. Mahalanobis.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q62 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 62,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-063",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The National Statistical Office was formed in 2019 by merging",
+  "options": [
+   "CSO and NSSO",
+   "CSO and RBI's statistics wing",
+   "NSSO and Census Office",
+   "CSO and Labour Bureau"
+  ],
+  "answerIndex": 0,
+  "explanation": "NSO works under the Ministry of Statistics and Programme Implementation (MoSPI).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q63 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 63,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-064",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The base year of the new national accounts series released in February 2026 is",
+  "options": [
+   "2011-12",
+   "2017-18",
+   "2020-21",
+   "2022-23"
+  ],
+  "answerIndex": 3,
+  "explanation": "The earlier base year was 2011-12 (adopted in January 2015).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q64 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 64,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-065",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "National Income in India is",
+  "options": [
+   "GDP at market prices",
+   "NNP at factor cost",
+   "GNP at market prices",
+   "NDP at factor cost"
+  ],
+  "answerIndex": 1,
+  "explanation": "NNP (FC) = NNP (MP) – indirect taxes + subsidies.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q65 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 65,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-066",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The difference between GNP and NNP is",
+  "options": [
+   "Net factor income from abroad",
+   "Depreciation",
+   "Indirect taxes",
+   "Subsidies"
+  ],
+  "answerIndex": 1,
+  "explanation": "NNP = GNP – consumption of fixed capital (depreciation).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q66 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 66,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-067",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which of the following is a transfer payment?",
+  "options": [
+   "Old-age pension",
+   "Wages of teachers",
+   "Rent received",
+   "Profits of a company"
+  ],
+  "answerIndex": 0,
+  "explanation": "Transfer payments are excluded from national income but added in personal income.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q67 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 67,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-068",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which of the following is included in national income?",
+  "options": [
+   "Sale of a second-hand car",
+   "Lottery winnings",
+   "Old-age pension",
+   "Imputed rent of owner-occupied houses"
+  ],
+  "answerIndex": 3,
+  "explanation": "Imputed rent and own-account production are counted; second-hand sales, windfalls and transfers are not.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q68 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 68,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-069",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Y = C + I + G + (X – M) represents national income of",
+  "options": [
+   "A closed economy",
+   "A barter economy",
+   "An open economy",
+   "A two-sector economy"
+  ],
+  "answerIndex": 2,
+  "explanation": "X – M is net exports; a closed economy has no foreign trade.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q69 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 69,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-070",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "PQLI was developed by",
+  "options": [
+   "Mahbub ul Haq",
+   "Morris D. Morris",
+   "Amartya Sen",
+   "Simon Kuznets"
+  ],
+  "answerIndex": 1,
+  "explanation": "PQLI (1979) uses life expectancy at age one, infant mortality and basic literacy.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q70 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 70,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-071",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first Human Development Report was published in",
+  "options": [
+   "1985",
+   "1995",
+   "1990",
+   "2000"
+  ],
+  "answerIndex": 2,
+  "explanation": "HDI was designed by Mahbub ul Haq with Amartya Sen for UNDP.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q71 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 71,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-072",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The upper goalpost of life expectancy in HDI is",
+  "options": [
+   "75 years",
+   "80 years",
+   "90 years",
+   "85 years"
+  ],
+  "answerIndex": 3,
+  "explanation": "Goalposts are 20 to 85 years for life expectancy.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q72 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 72,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-073",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "An HDI value of 0.700–0.799 is classified as",
+  "options": [
+   "High human development",
+   "Very high human development",
+   "Medium human development",
+   "Low human development"
+  ],
+  "answerIndex": 0,
+  "explanation": "India entered the high category with 0.700 in HDR 2026.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q73 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 73,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-074",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The term \"Hindu rate of growth\" was coined by",
+  "options": [
+   "K.N. Raj",
+   "Raj Krishna",
+   "Jagdish Bhagwati",
+   "Amartya Sen"
+  ],
+  "answerIndex": 1,
+  "explanation": "It refers to India's growth of about 3.5 per cent a year during 1950–80.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q74 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 74,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-075",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's World Bank income classification is",
+  "options": [
+   "Low income",
+   "Upper-middle income",
+   "High income",
+   "Lower-middle income"
+  ],
+  "answerIndex": 3,
+  "explanation": "The World Bank uses GNI per capita (Atlas method).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q75 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 75,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-076",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The World Competitiveness Index is released by",
+  "options": [
+   "IMD, Lausanne",
+   "World Economic Forum",
+   "World Bank",
+   "UNDP"
+  ],
+  "answerIndex": 0,
+  "explanation": "The WEF publishes the Global Competitiveness Report (APPSC G1 2022).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q76 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 76,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-077",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "RESIDEX, an index of residential prices, was launched by",
+  "options": [
+   "RBI",
+   "SEBI",
+   "National Housing Bank",
+   "NITI Aayog"
+  ],
+  "answerIndex": 2,
+  "explanation": "NHB launched RESIDEX in 2007.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q77 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 77,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-078",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which sector contributes the largest share of India's GVA?",
+  "options": [
+   "Agriculture",
+   "Services",
+   "Manufacturing",
+   "Construction"
+  ],
+  "answerIndex": 1,
+  "explanation": "Services contribute over half of GVA (53.6 per cent of GDP in H1 FY26).",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q78 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 78,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit1-079",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "1.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "According to ES 2025-26, India's medium-term potential growth is about",
+  "options": [
+   "5.5 per cent",
+   "6 per cent",
+   "8.5 per cent",
+   "7 per cent"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Survey raised it from 6.5 per cent (ES 2022-23) to about 7 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 1 Basics, National Income and Development · Q79 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 1 · Basics, National Income and Development",
+   "chapter": "1.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 79,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

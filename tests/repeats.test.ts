@@ -17,7 +17,7 @@ describe("questions that repeat the same fact are hidden, the best one stays", (
     }
   });
   it("never hides a question-bank unit question", () => {
-    expect(cbrt.items).toHaveLength(828 + 817); // Polity Units 6–10 + the Geography book
+    expect(cbrt.items).toHaveLength(828 + 817 + 706); // Polity Units 6–10 + the Geography and Economy books
     for (const it of cbrt.items) expect(String(it[0]) in repeats).toBe(false);
   });
 });

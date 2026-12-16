@@ -1,0 +1,2314 @@
+[
+ {
+  "id": "QB-economy-unit3-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "In the context of India's fight against poverty, consider the following statements: I. Unlike the Global Multidimensional Poverty Index (MPI), the National MPI developed by NITI Aayog does not make use of the Alkire-Foster (AF) methodology. II. The urban population witnessed a larger decline in poverty as compared to the rural population. III. Pradhan Mantri Garib Kalyan Package (PMGKP) includes the coverage of food grain entitlements. IV. The Multidimensional Poverty Index (MPI) is computed by adding the incidence of multidimensional poverty and the intensity of poverty. Which of the above statements is/are valid?",
+  "options": [
+   "I and IV",
+   "Only III",
+   "I and III",
+   "None are valid"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only III is valid. PMGKP (2020) included free foodgrains under PM Garib Kalyan Anna Yojana. Statement I is wrong: the National MPI also uses the Alkire–Foster method.\n\nStatement II is wrong: NITI found a much faster fall in rural MPI poverty (32.6 to 19.3 per cent) than urban (8.7 to 5.3 per cent) between 2015-16 and 2019-21. Statement IV is wrong: MPI = incidence (H) × intensity (A), a product, not a sum.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q1 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Which Indian organization is responsible for estimating the National Multidimensional Poverty Index?",
+  "options": [
+   "Planning Commission",
+   "NITI Aayog",
+   "Reserve Bank of India",
+   "Ministry of Finance"
+  ],
+  "answerIndex": 1,
+  "explanation": "NITI Aayog prepares the National MPI using NFHS data: 3 dimensions and 12 indicators (adding maternal health and bank account to the global 10).\n\nIts January 2024 paper showed MPI poverty falling from 29.17 per cent (2013-14) to 11.28 per cent (2022-23), with 24.82 crore people escaping poverty.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q2 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "According to the United Nations Millennium Development Goals Programme (2011-2012), what is the percentage of population below the poverty line in India?",
+  "options": [
+   "29.5%",
+   "21.9%",
+   "25.7%",
+   "37.2%"
+  ],
+  "answerIndex": 1,
+  "explanation": "21.9 per cent is the Tendulkar-method poverty ratio for 2011-12, used in India's MDG report. Rural poverty was 25.7 per cent and urban 13.7 per cent.\n\n29.5 per cent is the Rangarajan estimate for 2011-12, and 37.2 per cent is Tendulkar's estimate for 2004-05.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q3 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Arrange the following expert groups on poverty in chronological order: I. Tendulkar Committee II. Lakdawala Expert Group III. Rangarajan Committee IV. Alagh Task Force Select the correct answer using the codes given below:",
+  "options": [
+   "II – IV – I – III",
+   "IV – II – III – I",
+   "II – IV – III – I",
+   "IV – II – I – III"
+  ],
+  "answerIndex": 3,
+  "explanation": "Alagh Task Force (1979) fixed the calorie norm of 2,400 kcal rural and 2,100 kcal urban. Lakdawala (1993) gave State-specific lines. Tendulkar (2009) moved to a wider basket including health and education.\n\nRangarajan (2014) gave ₹32 rural and ₹47 urban per day.\n\nNo official poverty line has been notified after 2011-12.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q4 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 4,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Consider the following statements about the Rangarajan Committee (2014): I. It fixed the poverty line at ₹32 per day in rural areas and ₹47 per day in urban areas. II. It estimated poverty at 29.5 per cent in 2011-12. III. Its estimate was officially adopted by the Government of India. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It says the Rangarajan estimate was officially adopted. In fact, the government never formally adopted it; the last official poverty estimate remains the Tendulkar figure of 21.9 per cent for 2011-12.\n\nStatements I and II are correct. ₹32 and ₹47 per day work out to ₹972 and ₹1,407 per month.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q5 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 5,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Consider the following statements about the National Multidimensional Poverty Index of NITI Aayog: I. It has three dimensions and twelve indicators. II. It adds maternal health and bank account to the indicators of the Global MPI. III. A person deprived in one-third or more of the weighted indicators is counted as MPI poor. IV. Per capita income is one of its indicators. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. It includes per capita income. In fact, MPI measures deprivations in health, education and living standards (such as electricity, cooking fuel, sanitation, housing, assets); income is not an indicator.\n\nStatements I, II and III are correct. The Global MPI (UNDP with OPHI, 2010) has 10 indicators.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q6 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 6,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Consider the following statements regarding the World Bank's poverty estimates for India released in June 2025: I. The new International Poverty Line is $3.00 per day at 2021 PPP. II. India's extreme poverty fell from 27.1 per cent in 2011-12 to 5.3 per cent in 2022-23. III. The earlier poverty line was $1.90 per day at 2017 PPP. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It pairs $1.90 with 2017 PPP. In fact, the earlier line was $2.15 at 2017 PPP; $1.90 was at 2011 PPP.\n\nStatements I and II are correct. About 7.5 crore Indians were extremely poor in 2022-23 at $3 a day; at the old $2.15 line the ratio was only 2.3 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q7 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 7,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "According to the Household Consumption Expenditure Survey 2023-24, consider the following statements: I. Average monthly per capita consumption expenditure (MPCE) was about ₹4,122 in rural areas and ₹6,996 in urban areas. II. The consumption Gini coefficient declined in both rural and urban areas compared with 2022-23. III. The urban–rural MPCE gap widened compared with 2022-23. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. It says the gap widened. In fact, rural consumption grew faster, and the urban– rural gap narrowed (from about 71 per cent to about 70 per cent; it was 84 per cent in 2011-12).\n\nStatements I and II are correct. The rural Gini fell from 0.266 to 0.237 and the urban Gini from 0.314 to 0.284.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q8 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 8,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Poverty lines differ from State to State in India mainly because",
+  "options": [
+   "Calorie requirements differ across States",
+   "Population differs across States",
+   "Price levels differ across States",
+   "Each State uses a different survey agency"
+  ],
+  "answerIndex": 2,
+  "explanation": "Since the Lakdawala method, State-specific poverty lines are worked out by adjusting a common basket for State price differences, using CPI-AL for rural and CPI-IW for urban areas.\n\nThe consumption data for all States came from the same NSSO surveys.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q9 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 9,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Match the following committees with their work: List-I a. N.C. Saxena Committee b. Hashim Committee c. Tendulkar Committee d. Alagh Task Force List-II i. Poverty basket including health and education ii. Calorie norm of 2,400 and 2,100 kcal iii. Identification of rural BPL households iv. Identification of urban BPL families",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iv, b-ii, c-i, d-iii",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "answerIndex": 3,
+  "explanation": "N.C. Saxena (2009) worked on rural BPL identification and S.R. Hashim (2012) on urban BPL identification.\n\nTendulkar (2009) gave the official line for 2004-05 and 2011-12.\n\nThe Alagh Task Force (1979) gave the calorie norm. SECC 2011, the first paperless socio-economic census, is now used to identify beneficiaries.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q10 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 10,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.1 Poverty and Inequality",
+  "subtopic": "Poverty and Inequality",
+  "unit": null,
+  "question": "Which one of the following measures is the best to reduce inequality of income?",
+  "options": [
+   "Indirect taxation of essential goods",
+   "Progressive taxation combined with progressive public expenditure on the poor",
+   "Reduction of public expenditure",
+   "Uniform flat tax on all incomes"
+  ],
+  "answerIndex": 1,
+  "explanation": "Progressive taxes take a larger share from higher incomes, and spending on health, education and transfers raises the incomes of the poor; together they redistribute income.\n\nIndirect taxes on essentials are regressive, and a flat tax does not reduce inequality.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q11 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.1 Poverty and Inequality",
+   "chapterNo": 1,
+   "part": "Poverty and Inequality",
+   "no": 11,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "What is the method used to calculate chronic unemployment?",
+  "options": [
+   "Current weekly status",
+   "Current daily status",
+   "Usual status unemployment",
+   "Current monthly status"
+  ],
+  "answerIndex": 2,
+  "explanation": "Usual status uses a reference period of 365 days; a person unemployed for the major part of the year is counted. It therefore captures chronic (long-term) unemployment.\n\nCurrent weekly status uses 7 days and current daily status each day of the week; there is no \"current monthly status\".",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q12 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 12,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Which among the following classifications of unemployment is predominantly correlated with the agricultural sector?",
+  "options": [
+   "Cyclical unemployment",
+   "Seasonal unemployment",
+   "Structural unemployment",
+   "Frictional unemployment"
+  ],
+  "answerIndex": 1,
+  "explanation": "Farm work peaks at sowing and harvest; in the off-season many rural workers have no work, which is seasonal unemployment. Disguised unemployment is also typical of agriculture.\n\nCyclical unemployment arises in recessions, structural from a mismatch of capital and skills, and frictional while changing jobs.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q13 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 13,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Which principal methodology is employed by the National Statistical Office (NSO) as the standard mechanism for assessing the unemployment rate in India?",
+  "options": [
+   "Quarterly Employment Survey (QES)",
+   "Annual Economic Survey",
+   "Periodic Labour Force Survey (PLFS)",
+   "Census of India"
+  ],
+  "answerIndex": 2,
+  "explanation": "PLFS, started by NSO in 2017-18, is the standard source; since January 2025 it gives monthly CWS estimates for rural and urban areas, and the annual report now follows the calendar year.\n\nThe Quarterly Employment Survey of the Labour Bureau covers only establishments with 10 or more workers.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q14 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 14,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "What could be the main reason for jobless growth in the reform period after 1991?",
+  "options": [
+   "Reforms were mainly confined to the formal sector",
+   "Majority of the labour force was already employed",
+   "The informal sector opposed the reforms",
+   "People were not willing to do menial jobs"
+  ],
+  "answerIndex": 0,
+  "explanation": "Reforms mostly benefited the organised, capital- and skill-intensive formal sector (IT, finance, telecom), which creates few jobs per unit of output, while most workers are in the informal sector.\n\nThe other options are not supported by data.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q15 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 15,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "What is the mandate of the MGNREGA scheme in terms of days of guaranteed wage employment for those who volunteer to work in a financial year?",
+  "options": [
+   "100 days to every adult in the village",
+   "150 days to every adult in the village",
+   "100 days to every household in the village who volunteers",
+   "150 days to every household in the village who volunteers"
+  ],
+  "answerIndex": 2,
+  "explanation": "MGNREGA guaranteed 100 days of unskilled wage work per rural household per year, not per adult.\n\nLatest: the VB-G RAM G Act, 2025 replaced MGNREGA from 1 July 2026 and guarantees 125 days per rural household.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q16 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 16,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "The implementation agency for Prime Minister Rozgar Yojana (PMRY) is",
+  "options": [
+   "Nationalised Bank",
+   "Small Industry Service Institute",
+   "District Industries Centre",
+   "District Employment Exchange"
+  ],
+  "answerIndex": 2,
+  "explanation": "PMRY (1993) gave self-employment loans to educated unemployed youth through the District Industries Centres, with bank finance.\n\nIn 2008 PMRY and REGP were merged into PMEGP, implemented by KVIC.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q17 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 17,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "At present with which name is Swarnajayanti Gram Swarozgar Yojana (1999) implemented?",
+  "options": [
+   "Jawahar Rozgar Yojana",
+   "Sampoorna Grameen Rozgar Yojana",
+   "Bharat Nirman",
+   "Aajeevika"
+  ],
+  "answerIndex": 3,
+  "explanation": "SGSY was restructured as the National Rural Livelihoods Mission (NRLM) — \"Aajeevika\" — in June 2011; it is now DAY-NRLM.\n\nJRY and SGRY were wage-employment schemes; SGSY was a self-employment scheme based on SHGs.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q18 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 18,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Which of the following in general is eligible as a borrower under the National Rural Livelihood Mission (NRLM)?",
+  "options": [
+   "Women self-help groups",
+   "Individual male farmers",
+   "Large cooperatives",
+   "Panchayats"
+  ],
+  "answerIndex": 0,
+  "explanation": "NRLM mobilises at least one woman from each poor household into SHGs and their federations; SHGs get revolving funds and bank linkage.\n\nBudget 2026-27 announced SHE Marts (Self-Help Entrepreneur Marts) for SHG federations.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q19 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 19,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Consider the following statements about the PLFS Annual Report 2025: I. The unemployment rate (usual status, 15+) was 3.1 per cent. II. The youth (15–29) unemployment rate was 9.9 per cent. III. Rural youth unemployment was higher than urban youth unemployment. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It says rural youth unemployment was higher. In fact, urban youth unemployment (13.6 per cent) was much higher than rural youth unemployment (8.3 per cent).\n\nStatements I and II are correct. LFPR was 59.3 per cent and WPR 57.4 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q20 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 20,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Consider the following statements about the Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G) Act, 2025: I. It replaced MGNREGA. II. It guarantees 125 days of wage employment per rural household per year. III. It came into force in all rural areas from 1 July 2026. IV. Like MGNREGA, its funding is fully demand-driven. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. It calls the funding demand-driven. In fact, VB-G RAM G uses State-wise normative allocation and Viksit Gram Panchayat Plans, unlike MGNREGA's demand-driven funding.\n\nStatements I, II and III are correct. It got ₹95,692 crore in BE 2026-27, the largest single scheme allocation.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q21 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 21,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Match the following types of unemployment with their descriptions: List-I a. Disguised unemployment b. Structural unemployment c. Frictional unemployment d. Cyclical unemployment List-II i. Lack of capital and productive capacity to absorb labour ii. Temporary, while changing jobs iii. Due to recession in the business cycle iv. Marginal productivity of labour is zero",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iii, b-i, c-ii, d-iv",
+   "a-ii, b-i, c-iii, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "Disguised unemployment, common in agriculture, means more people work on a task than needed, so removing some does not reduce output. Indian unemployment is mostly structural.\n\nFrictional unemployment exists even at full employment. Cyclical unemployment rises in a recession and falls in a boom.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q22 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 22,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Match the following old schemes with what they became: List-I a. NREP and RLEGP b. IRDP, TRYSEM and DWCRA c. Nehru Rozgar Yojana d. PMRY and REGP List-II i. SJSRY (1997) ii. PMEGP (2008) iii. Jawahar Rozgar Yojana (1989) iv. SGSY (1999)",
+  "options": [
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iii, b-i, c-iv, d-ii",
+   "a-iii, b-iv, c-i, d-ii",
+   "a-iv, b-i, c-iii, d-ii"
+  ],
+  "answerIndex": 2,
+  "explanation": "NREP (1980) and RLEGP (1983) were merged into JRY in April 1989. IRDP, TRYSEM, DWCRA, SITRA, GKY and MWS were merged into SGSY on 1 April 1999; JRY was not merged into SGSY.\n\nNRY (1989) became SJSRY (1 December 1997), then NULM (2013). PMRY and REGP became PMEGP (2008).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q23 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 23,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Consider the following statements about labour welfare schemes: I. PM Shram Yogi Maan-dhan gives a pension of ₹3,000 per month after age 60 to unorganised workers. II. Atal Pension Yojana is for persons aged 18 to 40 years. III. PM Vishwakarma was launched by the President of India in 2023. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It says the President launched PM Vishwakarma. In fact, the Prime Minister launched it on 17 September 2023 for artisans in 18 traditional trades.\n\nStatements I and II are correct. APY (2015) replaced Swavalamban. More than 31 crore unorganised workers are registered on e-Shram (January 2026).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q24 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 24,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Consider the following statements regarding the National Statistical Office approaches to measure employment: I. Usual status uses a reference period of 365 days. II. Current weekly status uses a reference period of 7 days. III. Current daily status records the activity of each day of the reference week. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three are correct. Usual status (principal + subsidiary) captures chronic unemployment; CWS captures weekly unemployment; CDS captures daily (time-based) unemployment and gives the highest rate.\n\nLFPR = labour force ÷ population; WPR = employed ÷ population; UR = unemployed ÷ labour force.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q25 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 25,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.2 Unemployment and Employment Programmes",
+  "subtopic": "Unemployment and Employment Programmes",
+  "unit": null,
+  "question": "Which one of the following is the share of women in MGNREGS person-days in FY25, according to the Economic Survey 2025-26?",
+  "options": [
+   "About 33 per cent",
+   "About 58 per cent",
+   "About 48 per cent",
+   "About 70 per cent"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Survey says women's share in MGNREGS person-days rose from 48 per cent in FY14 to 58.1 per cent in FY25.\n\nThe law required at least one-third of beneficiaries to be women; actual participation is far above that.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q26 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.2 Unemployment and Employment Programmes",
+   "chapterNo": 2,
+   "part": "Unemployment and Employment Programmes",
+   "no": 26,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "What is the age-group of higher proportion of working population required for Demographic Dividend?",
+  "options": [
+   "15–64 years",
+   "18–65 years",
+   "18–60 years",
+   "15–60 years"
+  ],
+  "answerIndex": 0,
+  "explanation": "Demographic dividend is the growth benefit when the working-age (15–64) population is a large share and the dependency ratio is low.\n\nIndia's dividend window is expected to last till around the 2040s. A screening paper of 2019 keyed 15–59 years from a different option set; the international definition is 15–64.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q27 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 27,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "\"Demographic Dividend\" refers to an increase in the population in the age group of:",
+  "options": [
+   "1–14 years",
+   "15–59 years",
+   "60–74 years",
+   "above 74 years"
+  ],
+  "answerIndex": 1,
+  "explanation": "Among these options only 15–59 is a working-age group; the official key is 15–59 years.\n\nIn 2022 APPSC used 15–64 years. Read the options carefully — both bands mean working age.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q28 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 28,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Child mortality implies children dying before their:",
+  "options": [
+   "1st birthday",
+   "2nd birthday",
+   "5th birthday",
+   "3rd birthday"
+  ],
+  "answerIndex": 2,
+  "explanation": "Under-five (child) mortality counts deaths before the fifth birthday per 1,000 live births.\n\nInfant mortality counts deaths before the first birthday. India's IMR was 25 in 2023 (SRS).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q29 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 29,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Match the following (Sex Ratio, Census 2011): List-I a. Puducherry b. Tamil Nadu c. Lakshadweep d. Andhra Pradesh List-II i. 946 ii. 993 iii. 1037 iv. 996",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-iv, c-i, d-ii",
+   "a-i, b-iv, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii"
+  ],
+  "answerIndex": 1,
+  "explanation": "Puducherry has the highest sex ratio among UTs (1,037). Tamil Nadu is 996, Lakshadweep 946 and undivided Andhra Pradesh 993.\n\nIndia's sex ratio was 943; Kerala was highest among States (1,084) and Haryana lowest (879).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q30 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 30,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "The most important reason for higher absolute increase in urban population in India compared to rural population in the decade from 2001 to 2011 could be due to",
+  "options": [
+   "Migration from rural to urban areas",
+   "Higher death rate in rural areas",
+   "Better methods of birth control in rural areas",
+   "Categorization of erstwhile rural areas as urban"
+  ],
+  "answerIndex": 3,
+  "explanation": "For the first time since independence, the absolute increase in urban population was more than that in rural areas in 2001–11. A major reason was reclassification: census towns rose from 1,362 to 3,894.\n\nA census town has population ≥ 5,000, at least 75 per cent of male workers in non-farm work, and density ≥ 400 per sq km.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q31 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 31,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "As per Census 2011, what percentage (rounded off to nearest integer) of ST households have walls made of burnt bricks or concrete?",
+  "options": [
+   "22%",
+   "23%",
+   "24%",
+   "25%"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Census 2011 houselisting tables showed about 24 per cent of ST households with walls of burnt brick or concrete.\n\nSuch data-specific questions come from the census houselisting tables; the general trend is that ST households lag in housing quality.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q32 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 32,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit3-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Consider the following statements about Census 2027: I. It will be the 16th Census and the 8th after independence. II. It will be India's first digital census. III. It will include caste enumeration for the first time since 1931. IV. The reference date for population enumeration is 1 March 2026. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. It gives the reference date as 1 March 2026. In fact, the reference date is 00:00 hours on 1 March 2027; population enumeration is 25 January – 28 February 2027 (September 2026 for snow-bound areas).\n\nStatements I, II and III are correct. Houselisting was done in April–September 2026; the outlay is ₹11,718 crore. Caste enumeration was approved on 30 April 2025.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q33 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 33,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Consider the following statements about Census 2011: I. Decadal growth of population during 2001–11 was the lowest since independence. II. Nagaland recorded negative population growth. III. The child sex ratio (0–6 years) was the highest since independence. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. It calls the child sex ratio the highest since independence. In fact, the child sex ratio of 918 (914 provisional) was the lowest since independence.\n\nStatements I and II are correct. Decadal growth was 17.7 per cent; the highest was 24.8 per cent in 1961– 71. Meghalaya had the highest growth (27.9 per cent).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q34 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 34,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Match the following as per Census 2011: List-I a. Highest density (State) b. Most urbanised State c. Highest SC share d. Largest ST population List-II i. Punjab ii. Madhya Pradesh iii. Bihar iv. Goa",
+  "options": [
+   "a-iii, b-iv, c-i, d-ii",
+   "a-i, b-iii, c-iv, d-ii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-i, c-iv, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Bihar had the highest density (1,106 per sq km) and Arunachal Pradesh the lowest (17). Goa was the most urbanised (62 per cent) and Himachal Pradesh the least.\n\nPunjab has the highest SC share and Mizoram the lowest. Madhya Pradesh has the largest ST population; STs are 8.6 per cent of India.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q35 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 35,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Consider the following statements regarding vital statistics as per SRS 2023: I. India's Total Fertility Rate is 1.9, below the replacement level. II. Bihar has the highest TFR among States. III. India's Infant Mortality Rate is 25 per 1,000 live births. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three are correct. TFR is 1.9 (replacement level 2.1); Bihar is highest (2.8) and Delhi lowest (1.2). IMR is 25; the crude birth rate is 18.4 and the crude death rate 6.4.\n\nSRS is the best source for birth rate, death rate, IMR and TFR.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q36 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 36,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit3-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Arrange the following in chronological order: I. India's first National Population Policy II. Start of the Family Planning Programme III. National Population Policy 2000 IV. India becomes the world's most populous country (UN) Select the correct answer using the codes given below:",
+  "options": [
+   "I – II – III – IV",
+   "II – III – I – IV",
+   "II – I – III – IV",
+   "I – III – II – IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "India started the world's first family planning programme in 1952. The first National Population Policy came on 16 April 1976 and NPP 2000 aimed at stable population by 2045. The UN reported that India overtook China in 2023.\n\nNPP 2000's medium-term goal was to bring TFR to replacement level by 2010.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q37 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 37,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "Consider the following statements about literacy as per Census 2011: I. The literacy rate is calculated for the population aged 7 years and above. II. Female literacy was lowest in Bihar. III. Serchhip district of Mizoram was the most literate district. Which of the above statements are correct?",
+  "options": [
+   "I and III only",
+   "I and II only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement II is wrong. It says female literacy was lowest in Bihar. In fact, Rajasthan had the lowest female literacy; Bihar had the lowest overall literacy.\n\nStatements I and III are correct. India's literacy was 74.04 per cent (male 82.14, female 65.46). Kerala was highest.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q38 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 38,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.3 Census and Demography",
+  "subtopic": "Census and Demography",
+  "unit": null,
+  "question": "The period of \"population explosion\" in India refers to",
+  "options": [
+   "1901–1921",
+   "1921–1951",
+   "1981–2001",
+   "1951–1981"
+  ],
+  "answerIndex": 3,
+  "explanation": "In 1951–81 the death rate fell sharply while the birth rate stayed high, so population grew very fast; 1961– 71 had the highest decadal growth (24.8 per cent).\n\n1901–21 was the stagnant phase, and 1921 is called the \"great divide\" because growth was negative in 1911– 21.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q39 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.3 Census and Demography",
+   "chapterNo": 3,
+   "part": "Census and Demography",
+   "no": 39,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit3-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The calorie norm for the rural poverty line (Alagh Task Force) is",
+  "options": [
+   "2,100 kcal per person per day",
+   "2,250 kcal per person per day",
+   "1,800 kcal per person per day",
+   "2,400 kcal per person per day"
+  ],
+  "answerIndex": 3,
+  "explanation": "The urban norm was 2,100 kcal.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Tendulkar Committee estimated poverty in 2004-05 at",
+  "options": [
+   "27.5 per cent",
+   "29.8 per cent",
+   "37.2 per cent",
+   "21.9 per cent"
+  ],
+  "answerIndex": 2,
+  "explanation": "Its estimate for 2011-12 was 21.9 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Rangarajan Committee urban poverty line (2011-12) was",
+  "options": [
+   "₹47 per day",
+   "₹32 per day",
+   "₹33 per day",
+   "₹27 per day"
+  ],
+  "answerIndex": 0,
+  "explanation": "The rural line was ₹32 per day.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Identification of BPL families in urban areas was done by the",
+  "options": [
+   "N.C. Saxena Committee",
+   "Hashim Committee",
+   "Lakdawala Committee",
+   "Tendulkar Committee"
+  ],
+  "answerIndex": 1,
+  "explanation": "N.C. Saxena (2009) dealt with rural BPL identification.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Global MPI was developed in 2010 by UNDP and",
+  "options": [
+   "World Bank",
+   "NITI Aayog",
+   "OPHI, Oxford",
+   "IMF"
+  ],
+  "answerIndex": 2,
+  "explanation": "It replaced the Human Poverty Index (1997).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "According to NITI Aayog, multidimensional poverty in India in 2022-23 was about",
+  "options": [
+   "29.17 per cent",
+   "11.28 per cent",
+   "21.9 per cent",
+   "5.3 per cent"
+  ],
+  "answerIndex": 1,
+  "explanation": "It fell from 29.17 per cent in 2013-14; about 24.82 crore escaped poverty.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which State had the largest number of people escaping multidimensional poverty (2013-14 to 2022-23)?",
+  "options": [
+   "Bihar",
+   "Madhya Pradesh",
+   "Rajasthan",
+   "Uttar Pradesh"
+  ],
+  "answerIndex": 3,
+  "explanation": "About 5.94 crore people in UP escaped MPI poverty.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The World Bank's new International Poverty Line (June 2025) is",
+  "options": [
+   "$3.00 per day (2021 PPP)",
+   "$2.15 per day (2017 PPP)",
+   "$1.90 per day (2011 PPP)",
+   "$4.20 per day (2021 PPP)"
+  ],
+  "answerIndex": 0,
+  "explanation": "$4.20 is the lower-middle-income line.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Average rural MPCE in HCES 2023-24 (excluding free items) was about",
+  "options": [
+   "₹6,996",
+   "₹2,630",
+   "₹4,122",
+   "₹3,773"
+  ],
+  "answerIndex": 2,
+  "explanation": "Urban MPCE was about ₹6,996.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Palma ratio compares the income share of the",
+  "options": [
+   "Top 10 per cent with the bottom 40 per cent",
+   "Top 20 per cent with the bottom 20 per cent",
+   "Top 1 per cent with the rest",
+   "Urban with rural households"
+  ],
+  "answerIndex": 0,
+  "explanation": "Gini, Theil and Palma all measure inequality.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "When marginal productivity of labour is zero, it is called",
+  "options": [
+   "Frictional unemployment",
+   "Disguised unemployment",
+   "Cyclical unemployment",
+   "Open unemployment"
+  ],
+  "answerIndex": 1,
+  "explanation": "It is common in Indian agriculture.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Current Weekly Status uses a reference period of",
+  "options": [
+   "30 days",
+   "365 days",
+   "1 day",
+   "7 days"
+  ],
+  "answerIndex": 3,
+  "explanation": "Usual status uses 365 days.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "PLFS was started by NSO in",
+  "options": [
+   "2011-12",
+   "2017-18",
+   "2014-15",
+   "2019-20"
+  ],
+  "answerIndex": 1,
+  "explanation": "It was revamped from January 2025 with monthly estimates.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's unemployment rate (usual status, 15+) in the PLFS Annual Report 2025 was",
+  "options": [
+   "6.1 per cent",
+   "4.8 per cent",
+   "9.9 per cent",
+   "3.1 per cent"
+  ],
+  "answerIndex": 3,
+  "explanation": "Youth (15–29) unemployment was 9.9 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's first employment guarantee scheme was started in",
+  "options": [
+   "Kerala (1980)",
+   "Andhra Pradesh (1985)",
+   "Maharashtra (1972)",
+   "Rajasthan (2001)"
+  ],
+  "answerIndex": 2,
+  "explanation": "MGNREGA came in 2005 (implemented 2 February 2006).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "NREGA was renamed MGNREGA on",
+  "options": [
+   "2 October 2009",
+   "2 February 2006",
+   "15 August 2008",
+   "26 January 2010"
+  ],
+  "answerIndex": 0,
+  "explanation": "It was repealed when VB-G RAM G came into force on 1 July 2026.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The job card under MGNREGA was valid for",
+  "options": [
+   "5 years",
+   "1 year",
+   "3 years",
+   "10 years"
+  ],
+  "answerIndex": 0,
+  "explanation": "At least one-third of beneficiaries were to be women.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "SGSY (1999) did NOT merge which of the following schemes?",
+  "options": [
+   "IRDP",
+   "TRYSEM",
+   "Jawahar Rozgar Yojana",
+   "DWCRA"
+  ],
+  "answerIndex": 2,
+  "explanation": "SGSY merged IRDP, TRYSEM, DWCRA, SITRA, GKY and MWS.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "PMEGP (2008) is implemented by",
+  "options": [
+   "NABARD",
+   "KVIC",
+   "SIDBI",
+   "District Employment Exchange"
+  ],
+  "answerIndex": 1,
+  "explanation": "It merged PMRY and REGP.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-059",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The e-Shram portal (August 2021) is a national database of",
+  "options": [
+   "Government employees",
+   "Pensioners",
+   "Gig platform companies",
+   "Unorganised workers"
+  ],
+  "answerIndex": 3,
+  "explanation": "Over 31 crore workers were registered by January 2026.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q59 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 59,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-060",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first synchronous census in India was held in",
+  "options": [
+   "1881",
+   "1872",
+   "1891",
+   "1901"
+  ],
+  "answerIndex": 0,
+  "explanation": "The 1872 census was non-synchronous (Lord Mayo).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q60 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 60,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-061",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Census 2011 was the",
+  "options": [
+   "14th census and 6th after independence",
+   "15th census and 7th after independence",
+   "16th census and 8th after independence",
+   "15th census and 6th after independence"
+  ],
+  "answerIndex": 1,
+  "explanation": "Census 2027 will be the 16th and the first digital census.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q61 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 61,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-062",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The decade with the highest population growth in India was",
+  "options": [
+   "1951–61",
+   "1971–81",
+   "1981–91",
+   "1961–71"
+  ],
+  "answerIndex": 3,
+  "explanation": "Decadal growth was 24.8 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q62 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 62,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-063",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The State with the highest sex ratio in Census 2011 was",
+  "options": [
+   "Tamil Nadu",
+   "Andhra Pradesh",
+   "Kerala",
+   "Puducherry"
+  ],
+  "answerIndex": 2,
+  "explanation": "Kerala had 1,084; Haryana was lowest (879).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q63 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 63,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-064",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The State with the lowest population density in Census 2011 was",
+  "options": [
+   "Arunachal Pradesh",
+   "Sikkim",
+   "Mizoram",
+   "Nagaland"
+  ],
+  "answerIndex": 0,
+  "explanation": "Arunachal had 17 persons per sq km; Bihar was highest (1,106).",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q64 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 64,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-065",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The most urbanised State in Census 2011 was",
+  "options": [
+   "Kerala",
+   "Tamil Nadu",
+   "Goa",
+   "Maharashtra"
+  ],
+  "answerIndex": 2,
+  "explanation": "Goa was 62 per cent urban; Himachal Pradesh was the least.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q65 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 65,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-066",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The best source of birth rate, death rate, IMR and TFR in India is",
+  "options": [
+   "Census",
+   "Sample Registration System",
+   "NFHS",
+   "PLFS"
+  ],
+  "answerIndex": 1,
+  "explanation": "SRS 2023: TFR 1.9, IMR 25.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q66 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 66,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-067",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "World Population Day (11 July) marks the",
+  "options": [
+   "UN founding day",
+   "First census of the world",
+   "Day India crossed one billion",
+   "Five-billion day of 1987"
+  ],
+  "answerIndex": 3,
+  "explanation": "The world population reached 5 billion on 11 July 1987.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q67 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 67,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit3-068",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "3.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The push–pull theory of migration was given by",
+  "options": [
+   "Everett Lee",
+   "Thomas Malthus",
+   "Zelinsky",
+   "Ravenstein"
+  ],
+  "answerIndex": 0,
+  "explanation": "Zelinsky gave the mobility transition model.",
+  "source": "YUDDAM 2027 Economy QB · Unit 3 Poverty, Unemployment and Population · Q68 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 3 · Poverty, Unemployment and Population",
+   "chapter": "3.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 68,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

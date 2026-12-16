@@ -125,6 +125,54 @@
  ],
  "economy": [
   {
+   "chapter": "Unit 1 · Basics, National Income and Development",
+   "match": "^1\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 2 · Planning, NITI Aayog and Reforms",
+   "match": "^2\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 3 · Poverty, Unemployment and Population",
+   "match": "^3\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 4 · Social Sector and Sustainable Development",
+   "match": "^4\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 5 · Money, Banking, Markets and Inflation",
+   "match": "^5\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 6 · Public Finance and GST",
+   "match": "^6\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 7 · External Sector",
+   "match": "^7\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 8 · Agriculture",
+   "match": "^8\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 9 · Industry and Services",
+   "match": "^9\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "match": "^10\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 11 · AP Sectors and Welfare",
+   "match": "^11\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 12 · Current Economy 2026 (Annex)",
+   "match": "^12\\.\\d+ "
+  },
+  {
    "chapter": "Basics: Indian economy, theory, planning & national income",
    "match": "^([1-4]\\. |National income|Features of Indian|Economic development|Planning|Development, poverty|Sectors & capital)"
   },

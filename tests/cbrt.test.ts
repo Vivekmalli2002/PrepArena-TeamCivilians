@@ -91,3 +91,23 @@ describe("Geography question bank in CBRT practice", () => {
     expect(t.qids).toHaveLength(39);
   });
 });
+
+describe("Economy question bank in CBRT practice", () => {
+  it("lists the book's 12 units in order, each with its parts in the book's order", () => {
+    const e = unitsOf(all).filter((x) => x.subject === "Economy");
+    expect(e.map((x) => [x.unit.split(" · ")[0], x.count, x.pyqs])).toEqual([
+      ["Unit 1", 79, 26], ["Unit 2", 70, 19], ["Unit 3", 68, 17], ["Unit 4", 58, 16], ["Unit 5", 80, 29], ["Unit 6", 58, 16],
+      ["Unit 7", 50, 13], ["Unit 8", 51, 10], ["Unit 9", 53, 12], ["Unit 10", 55, 14], ["Unit 11", 63, 19], ["Unit 12", 21, 0],
+    ]);
+    for (const [i, x] of e.entries()) {
+      const nos = x.chapters.map((c) => Number(/^\d+\.(\d+) /.exec(c.name)![1]));
+      expect(nos, x.unit).toEqual([...nos].sort((a, b) => a - b));
+      expect(x.chapters.every((c) => c.name.startsWith(`${i + 1}.`)), x.unit).toBe(true);
+    }
+  });
+  it("builds a previous-year-only Economy set from one unit", () => {
+    const pool = all.filter((x) => x.subject === "Economy" && x.unit.startsWith("Unit 5 "));
+    const t = cbrtTest({ ...base, pool, count: 500, expected: false }, {}, 3)!;
+    expect(t.qids).toHaveLength(29);
+  });
+});

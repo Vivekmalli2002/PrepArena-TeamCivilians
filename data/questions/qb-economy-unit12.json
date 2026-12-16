@@ -1,0 +1,716 @@
+[
+ {
+  "id": "QB-economy-unit12-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements about inflation data released on 14 December 2026: I. CPI (base 2024) inflation for November 2026 was 6.17 per cent. II. Food inflation (CFPI) was above 9 per cent. III. Urban inflation was higher than rural inflation. IV. CPI inflation stayed above RBI's upper tolerance limit for the second consecutive month. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It says urban inflation was higher. In fact, rural inflation (6.74 per cent) was higher than urban inflation (5.46 per cent) in November 2026.\n\nStatements I, II and IV are correct. Food inflation was 9.04 per cent. October CPI was 6.09 per cent, so November was the second month above 6 per cent. December CPI comes out on 12 January 2027.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q1 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 1,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Which one of the following is the correct order of the following policy and inflation numbers in December 2026, from highest to lowest? I. WPI inflation (November 2026) II. CPI food inflation (November 2026) III. CPI headline inflation (November 2026) IV. Repo rate Select the correct answer using the codes given below:",
+  "options": [
+   "II – I – III – IV",
+   "I – II – IV – III",
+   "II – I – IV – III",
+   "I – II – III – IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "WPI inflation was 11.92 per cent (down from 12.29 per cent in October), CPI food inflation 9.04 per cent, headline CPI 6.17 per cent and the repo rate 6.00 per cent.\n\nA real repo rate (repo minus CPI) close to zero is one reason the MPC chose \"calibrated tightening\".",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q2 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 2,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements about the Monetary Policy Committee meeting of 3–4 December 2026: I. It raised the repo rate by 50 basis points to 6.00 per cent. II. It was the second consecutive rate hike after October 2026. III. It changed the stance from \"calibrated tightening\" to \"neutral\". Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It says the stance changed to neutral. In fact, the MPC retained the stance of calibrated tightening, adopted in October 2026.\n\nStatements I and II are correct. The vote was 5–1. SDF is 5.75 per cent and MSF/Bank Rate 6.25 per cent.\n\nMPC minutes are due on 18 December 2026; the next meeting is on 3–5 February 2027.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q3 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 3,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "India's foreign exchange reserves in the week ended 4 December 2026 stood at about",
+  "options": [
+   "$698.6 billion",
+   "$598.6 billion",
+   "$798.6 billion",
+   "$648.6 billion"
+  ],
+  "answerIndex": 0,
+  "explanation": "RBI data showed reserves of $698.59 billion, down $802 million in the week; foreign currency assets fell to $579.59 billion while gold rose.\n\nReserves were $699.39 billion on 27 November 2026 and about $701.4 billion in mid-January 2026 (ES 2025-26).",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q4 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 4,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit12-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements about GST collections in November 2026: I. Gross GST collections were about ₹2.16 lakh crore. II. They grew by about 27 per cent over November 2025. III. Revenue from imports grew faster than domestic revenue. Which of the above statements are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three are correct. Gross collections were ₹2,16,548 crore (up 27.2 per cent). Import GST rose about 41 per cent and domestic GST about 22 per cent. Cumulative April–November 2026 collections were ₹16.94 lakh crore (up 14.8 per cent).\n\nThe base month (November 2025) was low because of the GST 2.0 rate cuts of 22 September 2025.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q5 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 5,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements about India's national accounts released in 2026: I. MoSPI released a new series with base year 2022-23 on 27 February 2026. II. Real GDP growth for 2025-26 is 7.6 per cent in the new series. III. Real GDP growth in Q2 (July–September) 2026-27 is 7.9 per cent. IV. In the new series, mining was the fastest-growing sector in Q2 2026-27. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. It calls mining the fastest-growing sector. In fact, mining contracted in Q2 2026-27, while construction (9.8 per cent) and manufacturing (9.3 per cent) led growth.\n\nStatements I, II and III are correct. Per capita NNI for 2025-26 is ₹2,08,090 at current prices.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q6 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 6,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Which one of the following correctly describes India's position in the Human Development Report 2026 (released 1 December 2026)?",
+  "options": [
+   "130th of 193; HDI 0.685; medium human development",
+   "134th of 193; HDI 0.644; medium human development",
+   "127th of 193; HDI 0.700; high human development",
+   "119th of 169; HDI 0.519; medium human development"
+  ],
+  "answerIndex": 2,
+  "explanation": "HDR 2026, titled \"Thriving Together\", ranks India 127th with HDI 0.700 — high human development for the first time. Iceland is first.\n\nThe other options are HDR 2025 (130th, 0.685), HDR 2023-24 (134th, 0.644) and HDR 2010 (119th of 169) — APPSC G1 2018 asked the 2010 rank.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q7 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 7,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Match the following 2026 indices with India's rank: List-I a. Human Development Index (UNDP) b. Global Hunger Index c. Global Gender Gap Index (WEF) d. Global Innovation Index 2025 (WIPO) List-II i. 131st ii. 38th iii. 127th iv. 100th",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iv, b-ii, c-i, d-iii",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "answerIndex": 3,
+  "explanation": "HDI 2026: 127th of 193. GHI 2026: 100th of 122, score 24.1, \"serious\". Global Gender Gap 2026: 131st of 145.\n\nGlobal Innovation Index 2025: 38th (66th in 2019).\n\nUnder the PHDI (planetary pressures-adjusted HDI), India ranks 18 places higher than in the HDI because of its low per capita emissions.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q8 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 8,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements about the Union Budget 2026-27: I. It was the first Union Budget presented on a Sunday. II. It was Nirmala Sitharaman's ninth consecutive Budget. III. The fiscal deficit target is 4.3 per cent of GDP. IV. It reduced the States' share in the divisible pool to 40 per cent. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV is wrong. It says the States' share was cut to 40 per cent. In fact, the Union Government accepted the 16th Finance Commission's recommendation to keep the share at 41 per cent.\n\nStatements I, II and III are correct. 1 February 2026 was a Sunday; the Budget was built on \"three kartavyas\".",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q9 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 9,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Which of the following were announced in the Union Budget 2026-27? I. SHE Marts for SHG federations II. Bharat-VISTAAR, a multilingual AI tool for farmers III. A girls' hostel in every district for STEM higher education IV. Restoration of the plan/non-plan classification of expenditure Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement IV should not be included. The plan/non-plan classification was abolished from 2017-18 and has not been restored.\n\nOther announcements: Divyangjan Kaushal and Divyang Sahara schemes, a Dankuni–Surat freight corridor, seven high-speed rail corridors and higher STT on futures and options.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q10 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 10,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit12-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements: I. The inflation target of CPI 4 ± 2 per cent was renewed on 25 March 2026 for 1 April 2026 to 31 March 2031. II. The new CPI series has base year 2024 and food weight of about 36.75 per cent. III. CPI inflation in January 2026, the first reading of the new series, was 2.75 per cent. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three are correct. This was the second renewal of the target under Section 45ZA of the RBI Act.\n\nInflation rose from very low levels in early 2026 to above 6 per cent by October because of an oil shock and rupee depreciation.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements about 2026 reforms: I. The Income-tax Act, 2025 came into force on 1 April 2026. II. The VB-G RAM G Act replaced MGNREGA from 1 July 2026. III. The four Labour Codes came into force on 21 November 2025. IV. The Census 2027 population enumeration began in January 2026. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. It dates population enumeration to January 2026. In fact, Phase I houselisting was in April–September 2026; population enumeration is from 25 January to 28 February 2027, with reference date 1 March 2027.\n\nStatements I, II and III are correct.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q12 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 12,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Match the following persons with their 2026 positions: List-I a. Ashok Kumar Lahiri b. Anurag Jain c. Sanjay Malhotra d. Arvind Panagariya List-II i. CEO, NITI Aayog ii. Governor, RBI iii. Chairman, 16th Finance Commission iv. Vice-Chairperson, NITI Aayog",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iii, b-i, c-ii, d-iv",
+   "a-ii, b-i, c-iii, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "Lahiri became NITI Aayog Vice-Chairperson in April 2026 and Anurag Jain CEO on 17 August 2026. Sanjay Malhotra is the 26th RBI Governor (since December 2024).\n\nArvind Panagariya, NITI's first Vice-Chairperson, chaired the 16th Finance Commission (award period 2026–31).",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q13 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 13,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+  "subtopic": "National Economy — Data and Policy (to 16 Dec 2026)",
+  "unit": null,
+  "question": "Consider the following statements about India's climate commitments: I. India crossed 50 per cent non-fossil installed power capacity on 30 June 2025. II. NDC 3.0, submitted in April 2026, targets 60 per cent non-fossil capacity by 2035. III. India's net-zero target year is 2070. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three are correct. The 2030 target of 50 per cent non-fossil capacity (NDC 2022) was met five years early. NDC 3.0 also targets a 47 per cent cut in emissions intensity by 2035.\n\nThe net-zero target of 2070 was announced at COP26, Glasgow (2021).",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q14 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.1 National Economy — Data and Policy (to 16 Dec 2026)",
+   "chapterNo": 1,
+   "part": "National Economy — Data and Policy (to 16 Dec 2026)",
+   "no": 14,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit12-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.2 AP and Survey Updates",
+  "subtopic": "AP and Survey Updates",
+  "unit": null,
+  "question": "Consider the following statements about Andhra Pradesh in 2025–26: I. Google announced a $15 billion, 1 GW AI hub (data centre campus) at Visakhapatnam. II. The first validation flight landed at Bhogapuram International Airport on 4 January 2026. III. AP's Quantum Valley Tech Park is being developed at Tirupati. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It places Quantum Valley at Tirupati. In fact, the Quantum Valley Tech Park (with IBM, TCS and L&T) is at Amaravati.\n\nStatements I and II are correct. Google's announcement on 14 October 2025 is its largest investment in India. Bhogapuram (Vizianagaram district) is a PPP airport.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.2 AP and Survey Updates",
+   "chapterNo": 2,
+   "part": "AP and Survey Updates",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.2 AP and Survey Updates",
+  "subtopic": "AP and Survey Updates",
+  "unit": null,
+  "question": "Consider the following statements about the AP Budget 2026-27 and SES 2025-26: I. AP's GSDP growth at constant prices in 2025-26 (9.88 per cent) is higher than India's. II. AP's fiscal deficit is budgeted to fall below 4 per cent of GSDP in 2026-27. III. AP's outstanding debt exceeds 50 per cent of GSDP. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It puts AP's debt above 50 per cent of GSDP. In fact, AP's outstanding debt is about 36 per cent of GSDP (₹6.35 lakh crore, 2025-26 RE).\n\nStatements I and II are correct. The fiscal deficit is budgeted at 3.84 per cent of GSDP (5.11 per cent in 2024-25). Total outlay is ₹3,32,205 crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q16 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.2 AP and Survey Updates",
+   "chapterNo": 2,
+   "part": "AP and Survey Updates",
+   "no": 16,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit12-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.2 AP and Survey Updates",
+  "subtopic": "AP and Survey Updates",
+  "unit": null,
+  "question": "Consider the following AP welfare schemes and the dates they began: I. NTR Bharosa pensions raised to ₹4,000 — July 2024 II. Stree Shakti free bus travel for women — 15 August 2025 III. Swarna Andhra P4 Foundation — Ugadi 2025 IV. Swarna Andhra @2047 Vision document — 13 December 2024 Which of the above pairs are correctly matched?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four pairs are correct.\n\nUnder P4, Margadarsis (prosperous citizens) adopt Bangaru Kutumbam (poor families) towards \"Zero Poverty\".",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q17 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.2 AP and Survey Updates",
+   "chapterNo": 2,
+   "part": "AP and Survey Updates",
+   "no": 17,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit12-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.2 AP and Survey Updates",
+  "subtopic": "AP and Survey Updates",
+  "unit": null,
+  "question": "Consider the following statements about banking and finance in 2025–26: I. Gross NPAs of scheduled commercial banks fell to about 2.2 per cent in September 2025. II. The number of Regional Rural Banks was reduced to 28 under \"One State One RRB\". III. FDI in insurance was raised to 100 per cent. IV. RBI transferred a surplus of ₹2.68 lakh crore to the Government for FY25. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I and IV only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All four are correct (ES 2025-26 and RBI). The GNPA peak was 11.2 per cent in March 2018.\n\nThe IBC recovery rate improved to 36.6 per cent in FY25.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q18 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.2 AP and Survey Updates",
+   "chapterNo": 2,
+   "part": "AP and Survey Updates",
+   "no": 18,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit12-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.2 AP and Survey Updates",
+  "subtopic": "AP and Survey Updates",
+  "unit": null,
+  "question": "According to the Economic Survey 2025-26, which one of the following statements is NOT correct?",
+  "options": [
+   "India is the world's largest recipient of remittances, with about $135 billion in FY25",
+   "Gross NPAs of banks have risen to a ten-year high",
+   "India's foodgrain production reached a record of about 357.7 million tonnes in 2024-25",
+   "Jan Dhan accounts crossed 55 crore by March 2025"
+  ],
+  "answerIndex": 1,
+  "explanation": "The NPA statement is wrong: gross NPAs fell to multi-decade lows (2.2 per cent in September 2025).\n\nThe other statements are correct. Note that the Survey (old series) gives FY26 growth as 7.4 per cent, while the new NSO series gives 7.6 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q19 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.2 AP and Survey Updates",
+   "chapterNo": 2,
+   "part": "AP and Survey Updates",
+   "no": 19,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit12-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.2 AP and Survey Updates",
+  "subtopic": "AP and Survey Updates",
+  "unit": null,
+  "question": "Consider the following statements about trade agreements signed by India: I. India–UK CETA was signed in 2025. II. India–EFTA TEPA was signed in 2024. III. The India–Oman CEPA gives duty-free access to over 99 per cent of India's exports to Oman. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three are correct (ES 2025-26). Earlier agreements were the India–UAE CEPA and India–Australia ECTA (both 2022).\n\nEFTA members are Switzerland, Norway, Iceland and Liechtenstein.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q20 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.2 AP and Survey Updates",
+   "chapterNo": 2,
+   "part": "AP and Survey Updates",
+   "no": 20,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit12-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "12.2 AP and Survey Updates",
+  "subtopic": "AP and Survey Updates",
+  "unit": null,
+  "question": "Which of the following figures relating to Andhra Pradesh is correctly given according to SES 2025-26?",
+  "options": [
+   "Per capita income ₹2,94,507",
+   "Coastline 975 km — the longest in India",
+   "Milk production — first in India",
+   "Industry share in GVA — about 43 per cent"
+  ],
+  "answerIndex": 0,
+  "explanation": "AP's per capita income for 2025-26 is ₹2,94,507.\n\nThe coastline is 1,053 km, third after Gujarat and Tamil Nadu (975 km is an old figure). AP is 7th in milk.\n\nServices, not industry, have about 43 per cent of GVA.",
+  "source": "YUDDAM 2027 Economy QB · Unit 12 Current Economy 2026 · Q21 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 12 · Current Economy 2026 (Annex)",
+   "chapter": "12.2 AP and Survey Updates",
+   "chapterNo": 2,
+   "part": "AP and Survey Updates",
+   "no": 21,
+   "pyq": false,
+   "stars": 2
+  }
+ }
+]

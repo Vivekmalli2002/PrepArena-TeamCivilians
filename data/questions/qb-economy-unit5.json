@@ -1,0 +1,2722 @@
+[
+ {
+  "id": "QB-economy-unit5-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Repo Rate is the rate at which:",
+  "options": [
+   "RBI borrows money from the commercial banks",
+   "RBI lends money to the commercial banks",
+   "RBI lends money to the capital market",
+   "RBI borrows money from the capital market"
+  ],
+  "answerIndex": 1,
+  "explanation": "Repo is the rate at which RBI lends short-term funds to banks against government securities under the Liquidity Adjustment Facility; it is the main policy rate.\n\nLatest: on 4 December 2026 the MPC raised the repo by 50 bps to 6.00 per cent (stance: calibrated tightening); SDF is 5.75 and MSF/Bank Rate 6.25 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q1 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "When the Central Bank increases the Cash Reserve Ratio, it leads to I. Fall in money circulation. II. Low demand for goods and services. III. Rise in purchasing power of the people. IV. Rise in bank's lending capacity. Choose the correct answer using the codes given below:",
+  "options": [
+   "I, III and IV",
+   "I and II only",
+   "I, II and III",
+   "I, II and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "A higher CRR locks more bank deposits with RBI, so banks lend less; money supply and demand fall. This is contractionary policy.\n\nPurchasing power and lending capacity fall, not rise, so III and IV are wrong.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q2 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Statutory Liquidity Ratio is to be maintained by banks in the form of I. Cash. II. Gold. III. Unencumbered investments in specified instruments. IV. Priority sector loans. Choose the correct answer using the codes given below:",
+  "options": [
+   "I, II and III",
+   "II, III and IV",
+   "I, II and IV",
+   "I, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "SLR is kept by the bank itself in liquid assets — cash, gold and unencumbered approved government securities — as a share of NDTL (now 18 per cent; legal maximum 40 per cent).\n\nLoans of any kind, including priority sector loans, are not SLR assets.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q3 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Statement A: The RBI announced a temporary incremental CRR (I-CRR) of 10 per cent on 10 August 2023. Statement B: This action impounded about ₹1.1 lakh crore from the banking system.",
+  "options": [
+   "Only statement A is correct",
+   "Only statement B is correct",
+   "Both statements A and B are correct",
+   "Both statements A and B are incorrect"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both are correct. The I-CRR of 10 per cent applied to the increase in NDTL between 19 May and 28 July 2023, to absorb surplus liquidity after ₹2,000 notes were deposited back into banks; it impounded about ₹1.1 lakh crore and was withdrawn in phases.\n\nUnlike normal CRR, I-CRR applies only to the increase in deposits over a set period.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q4 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "What was the purpose of the 49 fine-tuning operations conducted by the RBI during FY 2024?",
+  "options": [
+   "To maintain liquidity conditions in line with the policy stance",
+   "To change the repo rate every week",
+   "To fix the exchange rate of the rupee",
+   "To finance the fiscal deficit directly"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fine-tuning operations are short variable-rate repo or reverse repo auctions used to manage day-to-day liquidity so that the overnight rate (WACR) stays close to the policy repo rate.\n\nThey do not change the policy rate; the MPC alone does that. (Options rebuilt from the official paper; standard key.)",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q5 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "How does the introduction of the Standing Deposit Facility (SDF) enhance the Reserve Bank of India's liquidity management framework?",
+  "options": [
+   "By allowing RBI to absorb surplus liquidity without the need for collateral",
+   "By giving long-term loans to banks at lower rates",
+   "By replacing the repo rate as the policy rate",
+   "By raising the CRR automatically"
+  ],
+  "answerIndex": 0,
+  "explanation": "SDF (April 2022) lets RBI absorb surplus funds from banks without giving government securities as collateral. It replaced fixed-rate reverse repo as the floor of the LAF corridor (SDF = repo – 0.25 per cent).\n\nThe MSF (repo + 0.25 per cent) is the ceiling. (Options rebuilt from the official paper; standard key.)",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q6 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 6,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Which of the following are used for measuring the high-powered money (H) by RBI in India?",
+  "options": [
+   "Currency held by the public + Other deposits with the RBI",
+   "Cash reserves of the commercial banks + Other deposits with the RBI",
+   "Currency held by the public + Cash reserves of the commercial banks + Other deposits with the RBI",
+   "Currency held by the public + Cash reserves of the commercial banks + Time deposits of the commercial banks + Other deposits with the RBI"
+  ],
+  "answerIndex": 2,
+  "explanation": "Reserve money (M0, high-powered money) = currency held by the public + cash reserves of banks (with RBI and in hand) + other deposits with RBI.\n\nTime deposits are part of M3 (broad money), not of reserve money. Money multiplier = M3 ÷ M0.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q7 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Which organization launched the RuPay card?",
+  "options": [
+   "RBI",
+   "SBI",
+   "Ministry of Finance",
+   "NPCI"
+  ],
+  "answerIndex": 3,
+  "explanation": "The National Payments Corporation of India (2008), promoted by RBI and the Indian Banks' Association, launched RuPay. It also runs UPI (2016), IMPS, NACH, AePS and FASTag.\n\nRBI regulates payment systems but did not itself launch RuPay.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q8 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 8,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "With regard to the progress of Digital Payments in India, which of the following statements is/ are valid? I. Promotion of Digital Payments has been transferred from the Ministry of Electronics and Information Technology (MeitY) to the Department of Financial Services. II. e-RUPI is an institution-based voucher management system instead of being person and purpose specific. III. 'Hello! UPI' is an AI voice-enabled payment feature built by a consortium of private sponsored startups recognised by the NPCI. IV. 'UPI LITE X' addresses challenges of remote areas by enabling offline UPI payments. Select the correct answer using the codes given below:",
+  "options": [
+   "I, III and IV",
+   "III and IV",
+   "Only III",
+   "I and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "I and IV are valid. Digital payments promotion moved to the Department of Financial Services in 2024, and UPI LITE X allows offline payments using NFC.\n\nII is wrong: e-RUPI is a person- and purpose-specific prepaid digital voucher. III is wrong: \"Hello! UPI\" conversational payments were launched by NPCI itself (Global Fintech Fest 2023).",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q9 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Consider the following statements regarding the RBI's Digital Payments Index (RBI-DPI): I. The Reserve Bank of India has been publishing the RBI-DPI with 2021 as the base year. II. The RBI-DPI consists of 6 broad parameters that have in turn sub-parameters. III. There has been a constant increase in the RBI-DPI since the time of its inception. IV. 'Consumer Centricity' is one of the parameters in the RBI-DPI. Which of the above statements is/are valid?",
+  "options": [
+   "II and IV",
+   "I, II and IV",
+   "III and IV",
+   "Only III"
+  ],
+  "answerIndex": 2,
+  "explanation": "The official key is III and IV. Statement I is wrong: the base period is March 2018 = 100.\n\nStatement II is wrong: RBI-DPI has five parameters — payment enablers, payment infrastructure (demand-side), payment infrastructure (supply-side), payment performance and consumer centricity.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q10 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "FICN is the common acronym of",
+  "options": [
+   "Foreign Investor Confidence Note",
+   "Federal Investigation of Crimes Noticed",
+   "Fake Indian Currency Note",
+   "Federation of Inter Continental Nations"
+  ],
+  "answerIndex": 2,
+  "explanation": "FICN means Fake Indian Currency Notes. Curbing FICN, black money and terror financing were the stated aims of demonetisation on 8 November 2016.\n\nIndia also demonetised high-value notes in 1946 and 1978.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q11 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 11,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Which enactment deals with withdrawal of currency notes from being legal tender?",
+  "options": [
+   "Prevention of Money Laundering Act",
+   "Reserve Bank of India Act",
+   "Banking Regulation Act",
+   "Indian Paper Currency Order"
+  ],
+  "answerIndex": 1,
+  "explanation": "Section 26(2) of the RBI Act, 1934 allows the Central Government, on RBI's recommendation, to declare any series of notes as no longer legal tender; this was used on 8 November 2016.\n\nThe ₹2,000 note was withdrawn from circulation in May 2023 but remains legal tender.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q12 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 12,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Consider the following statements about the Monetary Policy Committee (MPC): I. It has six members, three of whom are external members appointed by the Government. II. The RBI Governor chairs it and has a casting vote. III. It was set up under Section 45ZB of the RBI Act. IV. It must meet at least six times a year. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement IV is wrong. It says the MPC must meet six times. In fact, the law requires at least four meetings a year (in practice it meets six times).\n\nStatements I, II and III are correct. External members serve four years. The inflation target (CPI 4 ± 2 per cent) was renewed on 25 March 2026 for 1 April 2026 – 31 March 2031.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q13 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 13,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Consider the following statements about the MPC decision of 4 December 2026: I. The repo rate was raised by 50 basis points to 6.00 per cent. II. The policy stance is \"calibrated tightening\". III. The decision was unanimous. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It says the vote was unanimous. In fact, the vote was 5–1; external member Nagesh Kumar voted for a smaller 25 bps hike.\n\nStatements I and II are correct. It followed a hike to 5.50 per cent on 7 October 2026 (the first since February 2023), after CPI crossed 6 per cent. The next MPC meeting is on 3–5 February 2027.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q14 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 14,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Arrange the following policy rates as on 4 December 2026 in increasing order: I. Standing Deposit Facility rate II. Repo rate III. Marginal Standing Facility rate Select the correct answer using the codes given below:",
+  "options": [
+   "I – II – III",
+   "II – I – III",
+   "III – II – I",
+   "I – III – II"
+  ],
+  "answerIndex": 0,
+  "explanation": "SDF (5.75 per cent) is the floor, repo (6.00 per cent) is in the middle, and MSF/Bank Rate (6.25 per cent) is the ceiling of the LAF corridor.\n\nThe corridor width is 50 bps: SDF = repo – 25 bps, MSF = repo + 25 bps.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Match the following monetary aggregates with their components: List-I a. M0 b. M1 c. M3 d. M4 List-II i. M1 + time deposits of banks ii. M3 + all post office deposits (excluding NSC) iii. Currency in circulation + bankers' deposits with RBI + other deposits with RBI iv. Currency with public + demand deposits + other deposits with RBI",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iv, b-ii, c-i, d-iii",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "answerIndex": 3,
+  "explanation": "M0 is reserve money. M1 is narrow money and the most liquid. M3 (broad money) is the most used measure. M4 is the least liquid.\n\nM2 = M1 + post office savings deposits.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q16 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 16,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Which of the following are qualitative (selective) instruments of credit control? I. Margin requirements II. Moral suasion III. Open market operations IV. Credit rationing Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and IV only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III should not be included. Open market operations are a quantitative (general) tool, like the Bank Rate, CRR and SLR.\n\nSelective tools direct credit to or away from particular uses: margin requirements, credit rationing, moral suasion, direct action and consumer credit regulation.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q17 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 17,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Consider the following statements: I. Coins and the one-rupee note are issued by the Government of India. II. The one-rupee note carries the signature of the RBI Governor. III. RBI follows the Minimum Reserve System for note issue since 1957. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement II is wrong. It says the ₹1 note carries the Governor's signature. In fact, the ₹1 note is signed by the Finance Secretary; all other notes are issued by RBI and signed by the Governor.\n\nStatements I and III are correct. Under the Minimum Reserve System RBI keeps at least ₹200 crore of gold and foreign assets, of which ₹115 crore in gold.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q18 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 18,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+  "subtopic": "Money, RBI and Monetary Policy, Digital Payments",
+  "unit": null,
+  "question": "Consider the following statements regarding the Reserve Bank of India: I. It was set up on 1 April 1935 on the recommendation of the Hilton Young Commission. II. It was nationalised on 1 January 1949. III. Its current Governor, Sanjay Malhotra, is the 26th Governor. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three are correct. The first Governor was Sir Osborne Smith and the first Indian Governor C.D.\n\nDeshmukh; HQ moved from Calcutta to Mumbai in 1937.\n\nRBI transferred a record surplus of ₹2.68 lakh crore to the Government for FY25.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q19 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.1 Money, RBI and Monetary Policy, Digital Payments",
+   "chapterNo": 1,
+   "part": "Money, RBI and Monetary Policy, Digital Payments",
+   "no": 19,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Non-Performing Asset as per the current banking norms is",
+  "options": [
+   "A loan which is due during the last 90 days",
+   "A loan whose instalment of principal and interest amount has remained overdue for a period of 90 days",
+   "A loan whose instalment of principal amount alone has remained overdue for 180 days",
+   "A loan whose instalment of interest amount alone has remained overdue for 30 days"
+  ],
+  "answerIndex": 1,
+  "explanation": "A loan becomes an NPA when interest or principal remains overdue for more than 90 days. It is classified as substandard (up to 12 months), doubtful or loss.\n\nGross NPAs of scheduled commercial banks fell from 11.2 per cent (March 2018) to 2.2 per cent (September 2025), a multi-decade low.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q20 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 20,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Name of the committee on Indian banking and financial sector reforms constituted by the Government of India in 1991 is",
+  "options": [
+   "Suresh Tendulkar Committee",
+   "Committee on Financial Stability",
+   "Committee on Financial System",
+   "Raja J. Chelliah Committee"
+  ],
+  "answerIndex": 2,
+  "explanation": "The first Narasimham Committee (1991) was officially called the Committee on the Financial System. It recommended cutting CRR and SLR, deregulating interest rates, prudential norms and ARCs.\n\nThe second Narasimham Committee (1998) was the Committee on Banking Sector Reforms.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q21 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 21,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Para Banking Services include the following: I. Credit card business II. Insurance business III. Credit to para military personnel IV. Factoring services Choose the correct answer using the codes given below:",
+  "options": [
+   "I, II and IV",
+   "II, III and IV",
+   "I, II and III",
+   "I, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Para-banking means non-traditional services by banks: credit cards, insurance, mutual funds, leasing, merchant banking and factoring.\n\nCredit to paramilitary personnel is ordinary lending, not para-banking — the word \"para\" is a trap.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q22 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 22,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Which of the following statements is not correct regarding Basel III implementation in India?",
+  "options": [
+   "Minimum common equity Tier 1 ratio is 5.5%",
+   "Capital conservation buffer is 2.5%",
+   "Minimum Tier 1 capital ratio should be 8%",
+   "Minimum total capital (CRAR) is 9%"
+  ],
+  "answerIndex": 2,
+  "explanation": "In India the minimum Tier 1 capital ratio is 7 per cent, not 8 per cent; so this statement is not correct.\n\nRBI norms: CET1 5.5 per cent, Tier 1 7 per cent, total CRAR 9 per cent (above Basel's 8 per cent), plus a capital conservation buffer of 2.5 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q23 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 23,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "'Mudra' scheme is aimed at financing which of the following category of industries?",
+  "options": [
+   "Corporate",
+   "Co-operative",
+   "Medium enterprises",
+   "Micro and small enterprises"
+  ],
+  "answerIndex": 3,
+  "explanation": "PM MUDRA Yojana (8 April 2015) gives collateral-free loans to non-farm micro and small enterprises:\n\nShishu (up to ₹50,000), Kishore (up to ₹5 lakh), Tarun (up to ₹10 lakh) and Tarun Plus (up to ₹20 lakh).\n\nMUDRA is a subsidiary of SIDBI.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q24 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 24,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Insolvency and Bankruptcy Code came into force from:",
+  "options": [
+   "2016",
+   "2017",
+   "2018",
+   "2015"
+  ],
+  "answerIndex": 0,
+  "explanation": "The IBC was enacted in 2016. It gives time-bound resolution (330 days maximum); the NCLT adjudicates and the IBBI regulates.\n\nThe IBC recovery rate improved to 36.6 per cent in FY25 (ES 2025-26).",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q25 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 25,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Which of the following statement/statements qualifies/qualify as valid in connection with the banking mechanism in India? I. Increasing the Cash Reserve Ratio (CRR) will result in increasing credit creation. II. Cash Reserve Ratio (CRR) applies only to the new deposit base while the Incremental Cash Reserve Ratio (ICRR) specifically targets the new borrower lending base. III. 'Tenor Premium' is an important component in the calculation of the Marginal Cost of Funds based Lending Rate (MCLR). IV. Marginal Standing Facility (MSF) is used as a long-term policy rate and is generally lower than the Bank Rate. Select the correct answer using the codes given below:",
+  "options": [
+   "I and IV",
+   "Only III",
+   "Only IV",
+   "I, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only III is valid. MCLR has four components: marginal cost of funds, negative carry on CRR, operating cost and tenor premium.\n\nI is wrong: a higher CRR reduces credit creation. II is wrong: CRR applies to total NDTL, and I-CRR applies to the increase in deposits. IV is wrong: MSF is an overnight emergency window and is equal to the Bank Rate.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q26 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 26,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Which of the following statement/statements is/are valid in connection with Enhanced Access and Service Excellence (EASE) Reforms? I. EASE Reforms are governed by a board of directors, who are heads of premier Financial Institutions in India. II. EASE Next programme has just one (01) priority — the Common Reforms Agenda. III. Delivering excellence in customer service with digital enablement is one of the four themes conceptualized as part of EASE 6.0. IV. EASE Reforms are intended for both Public Sector Banks (PSBs) as well as NBFCs. Select the correct answer using the codes given below:",
+  "options": [
+   "Only III",
+   "I, II and III",
+   "II and IV",
+   "I and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only III is valid. EASE is a reform agenda for public sector banks only (not NBFCs), steered by the Department of Financial Services and the Indian Banks' Association.\n\nEASE began in 2018; EASE 6.0 (2023-24) had themes such as customer service with digital enablement.\n\nEASE Next has more than one priority, so II is wrong.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q27 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 27,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Assertion (A): 'India Stack' has enabled an online, paperless and cashless digital access to various public and private services. This has reduced the cost of conducting e-KYC. Reason (R): India Stack consists of two interconnected layers, and of these, the 'Payment Layer' has reduced the cost of conducting e-KYC.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 2,
+  "explanation": "A is true but R is false. India Stack has four layers — presenceless (Aadhaar biometric), paperless (e-KYC, e-Sign, DigiLocker), cashless (UPI, AePS) and consent (Account Aggregator). e-KYC cost fell because of the paperless (identity) layer, not the payment layer, so R is wrong on both counts.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q28 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 28,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Consider the following statements about bank nationalisation in India: I. Fourteen banks were nationalised on 19 July 1969. II. Six more banks were nationalised on 15 April 1980. III. The State Bank of India was formed on 1 July 1955 on the recommendation of the Narasimham Committee. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It links SBI to the Narasimham Committee. In fact, SBI was formed from the Imperial Bank of India on the recommendation of the All India Rural Credit Survey Committee (A.D.\n\nGorwala).\n\nStatements I and II are correct. After the April 2020 mergers India has 12 public sector banks.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q29 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 29,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Consider the following statements about Regional Rural Banks: I. They were set up on 2 October 1975 on the recommendation of the Narasimham Working Group. II. Their share capital is held by the Centre (50 per cent), the sponsor bank (35 per cent) and the State (15 per cent). III. Under \"One State One RRB\", the number of RRBs has been reduced to 28. Which of the above statements are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three are correct. The RRB Act was passed in 1976. The fourth phase of amalgamation (from May 2025) cut the number of RRBs to 28.\n\nAndhra Pradesh now has one RRB (Andhra Pradesh Grameena Bank).",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q30 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 30,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Match the following committees with their subjects: List-I a. Nachiket Mor Committee b. Urjit Patel Committee c. P.J. Nayak Committee d. Y.H. Malegam Committee List-II i. Monetary policy framework and MPC ii. Governance of bank boards iii. Microfinance sector iv. Financial inclusion and payments banks",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iii, b-i, c-ii, d-iv",
+   "a-ii, b-i, c-iii, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nachiket Mor (2013) recommended payments banks and small finance banks. Urjit Patel (2014) recommended CPI-based inflation targeting and the MPC.\n\nP.J. Nayak (2014) dealt with bank board governance (leading to the Banks Board Bureau). Y.H. Malegam (2010) dealt with microfinance.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q31 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 31,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Consider the following statements about Payments Banks: I. They can accept deposits up to ₹2 lakh per customer. II. They can issue debit cards but not credit cards. III. They can lend to small businesses. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It allows lending. In fact, payments banks cannot lend at all; they must invest deposits mostly in government securities.\n\nStatements I and II are correct. Small finance banks, by contrast, can lend, mainly to small borrowers.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q32 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 32,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Consider the following statements about the Pradhan Mantri Jan Dhan Yojana: I. It was launched on 28 August 2014. II. Accounts have zero minimum balance with a RuPay debit card. III. More than 55 crore accounts had been opened by March 2025. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three are correct (55.02 crore accounts by March 2025, ES 2025-26). Jan Dhan, Aadhaar and Mobile form the JAM trinity, which is the base of DBT.\n\nOverdraft facility up to ₹10,000 is also available.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q33 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 33,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.2 Banking Structure, Reforms and Financial Inclusion",
+  "subtopic": "Banking Structure, Reforms and Financial Inclusion",
+  "unit": null,
+  "question": "Arrange the following in chronological order: I. SARFAESI Act II. Insolvency and Bankruptcy Code III. Debt Recovery Tribunals IV. National Asset Reconstruction Company (bad bank) Select the correct answer using the codes given below:",
+  "options": [
+   "I – III – II – IV",
+   "III – I – II – IV",
+   "III – II – I – IV",
+   "I – II – III – IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Debt Recovery Tribunals came in 1993, the SARFAESI Act in 2002, the IBC in 2016 and NARCL in 2021.\n\nThe 4R strategy of the RBI — recognition, resolution, recapitalisation and reforms — followed the Asset Quality Review of 2015.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q34 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.2 Banking Structure, Reforms and Financial Inclusion",
+   "chapterNo": 2,
+   "part": "Banking Structure, Reforms and Financial Inclusion",
+   "no": 34,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "What is the maturity period of treasury bills issued by the Government of India?",
+  "options": [
+   "14, 91 and 182 days",
+   "91, 182 and 364 days",
+   "30, 60 and 90 days",
+   "91, 182, 364 and 730 days"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Centre issues T-bills of 91, 182 and 364 days at a discount; 14-day intermediate T-bills are only for State governments.\n\nT-bills are money market (up to one year) instruments.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q35 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 35,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Gilt edged market comprises",
+  "options": [
+   "Treasury Bills and Government Bond Market",
+   "Mutual Fund Market",
+   "Derivatives Market",
+   "Capital Market"
+  ],
+  "answerIndex": 0,
+  "explanation": "The gilt-edged market deals in government securities (T-bills and G-secs), which are risk-free because the government does not default.\n\nThe term comes from the gilded edges of old British government bond certificates.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q36 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 36,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "When currency is bought at a lower price at one place in the foreign exchange market and at the same time sold at a higher price at another place, this process is called",
+  "options": [
+   "Hedging",
+   "Speculation",
+   "Arbitrage",
+   "Swap"
+  ],
+  "answerIndex": 2,
+  "explanation": "Arbitrage is simultaneous buying in one market and selling in another to profit from price differences, with almost no risk.\n\nHedging reduces risk, speculation takes risk for profit, and a swap exchanges cash flows or currencies.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q37 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 37,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "What is/are the goal(s) of SEBI's new move to introduce T+0 settlement? I. To enhance liquidity and reduce settlement risk in the stock market. II. To minimize counterparty risk and enhance market efficiency. III. Potentially reduce the impact of market volatility on settlement. IV. To increase operational expenses for market participants.",
+  "options": [
+   "I only",
+   "I and II only",
+   "I, II and III",
+   "All the above"
+  ],
+  "answerIndex": 2,
+  "explanation": "I, II and III are the goals. SEBI introduced optional same-day (T+0) settlement in March 2024; T+1 was fully implemented in January 2023.\n\nRaising costs for participants is obviously not a goal, so IV is wrong.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q38 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 38,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "In connection with SEBI, which of the following statement/statements is/are valid? I. SEBI exempted regulations for Infrastructure Investment Trusts (InvITs) and Municipal Bonds in order to facilitate more efficient infrastructure financing through the capital markets. II. SEBI introduced the framework in which listed large corporates will mandatorily meet 25% of their financing requirements through the issuance of debt securities. III. SEBI increased the minimum ticket size of corporate bond investment in order to encourage investor responsibility. IV. SEBI along with the RBI introduced the Retail Direct Scheme. Select the correct answer using the codes given below:",
+  "options": [
+   "Only II",
+   "II, III and IV",
+   "III and IV",
+   "Only III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only II is valid. Under SEBI's large corporate framework (2018), listed large corporates must raise at least 25 per cent of incremental borrowings through debt securities.\n\nI is wrong (SEBI regulates, not exempts, InvITs and municipal bonds). III is wrong: SEBI cut the ticket size (to ₹10,000) to widen retail participation. IV is wrong: RBI Retail Direct (2021) is an RBI scheme.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q39 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 39,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Inflation would have most adverse effects on which of the following?",
+  "options": [
+   "Creditors",
+   "Debtors",
+   "Real-estate holders",
+   "Business people"
+  ],
+  "answerIndex": 0,
+  "explanation": "During inflation the money repaid to creditors buys less than the money lent, so creditors lose and debtors gain.\n\nFixed-income earners and savers also lose; holders of real assets such as real estate often gain.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q40 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 40,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Pick the correct sequence out of the following sequences with regard to the present prevailing inflation trends (in percentages) in India:",
+  "options": [
+   "Food Inflation > Headline Inflation > Core Inflation",
+   "Headline Inflation > Food Inflation > Core Inflation",
+   "(Food Inflation = Headline Inflation) < Core Inflation",
+   "Core Inflation > Food Inflation > Headline Inflation"
+  ],
+  "answerIndex": 0,
+  "explanation": "In 2023-24 food inflation was the highest, headline CPI was in the middle and core inflation (excluding food and fuel) was the lowest.\n\nThis sequence again holds in late 2026: in October 2026 food inflation was 8.94 per cent against headline CPI of 6.09 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q41 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 41,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Which of the following statement/statements is/are valid in connection with inflation? I. Cost-push inflation cycle of milk is becoming more and more pronounced in India. II. The Bharat Atta initiative of the Government has played a considerable role in containing wheat inflation in India. III. Retail inflation has considerably increased in the beginning of 2024 owing to increasing commodity prices. IV. The Bharat Dal initiative has also been extended to include moong dal. Select the correct answer using the codes given below:",
+  "options": [
+   "II and IV",
+   "I and III",
+   "II, III and IV",
+   "Only II"
+  ],
+  "answerIndex": 2,
+  "explanation": "The official key is II, III and IV. Bharat Atta (₹27.50 per kg) helped contain wheat prices, and Bharat Dal was extended from chana to moong dal.\n\nI is not valid in the key: milk inflation was easing in that period. Bharat Rice was sold at ₹29 per kg (G2 Mains 2025 Q26).",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q42 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 42,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit5-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Consider the following statements about the new Consumer Price Index series released on 12 February 2026: I. Its base year is 2024 = 100. II. The weight of food has been reduced to about 36.75 per cent. III. It is based on the Household Consumption Expenditure Survey 2023-24. IV. It is compiled by the Labour Bureau. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. It names the Labour Bureau. In fact, CPI (Rural, Urban, Combined) is compiled by the NSO under MoSPI; the Labour Bureau compiles CPI-IW and CPI-AL/RL.\n\nStatements I, II and III are correct. The new series covers 358 items in 12 groups (COICOP 2018); the food weight fell from 42.61 per cent in the 2012 series. The first reading was 2.75 per cent (January 2026).",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q43 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 43,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Match the following: List-I a. Stagflation b. Disinflation c. Core inflation d. Skewflation List-II i. Inflation excluding food and fuel ii. High inflation in a few items only iii. Fall in the rate of inflation iv. High inflation with stagnant growth and unemployment",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-iv, b-iii, c-ii, d-i",
+   "a-iv, b-ii, c-i, d-iii",
+   "a-iv, b-ii, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Stagflation combines high inflation with stagnation and unemployment. Disinflation is a slowdown in the rate of price rise, while deflation is a fall in the price level itself.\n\nCore inflation removes volatile food and fuel. Skewflation is a rise in prices of a few items such as vegetables.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q44 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 44,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Consider the following statements: I. The Wholesale Price Index is compiled by the Office of the Economic Adviser, DPIIT. II. WPI includes services. III. Manufactured products have the highest weight in WPI. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement II is wrong. It says WPI includes services. In fact, WPI (base 2011-12) covers only goods; CPI includes services.\n\nStatements I and III are correct. WPI weights: manufactured products about 64 per cent, primary articles about 23 per cent, fuel and power about 13 per cent. A Producer Price Index is being introduced.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q45 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 45,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Consider the following statements about recent inflation in India: I. According to the Economic Survey 2025-26, CPI inflation averaged a record low of about 1.7 per cent in April–December 2025. II. In October 2026, CPI inflation crossed the 6 per cent upper tolerance band. III. The rise in inflation in late 2026 was mainly due to a fall in global oil prices. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It credits falling oil prices. In fact, the late-2026 rise was linked to a West Asia oil price shock and rupee depreciation, which raise prices; food inflation reached 8.94 per cent.\n\nStatements I and II are correct. CPI was 6.09 per cent in October 2026. If inflation stays outside the 2–6 per cent band for three consecutive quarters, RBI must report to the Government.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q46 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 46,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit5-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Match the following regulators with their sectors: List-I a. IRDAI b. PFRDA c. IFSCA d. IBBI List-II i. Insolvency professionals ii. Insurance iii. Pensions (NPS) iv. International financial services centres (GIFT City)",
+  "options": [
+   "a-i, b-ii, c-iv, d-iii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iv, b-iii, c-ii, d-i",
+   "a-iii, b-ii, c-iv, d-i"
+  ],
+  "answerIndex": 1,
+  "explanation": "IRDAI is headquartered in Hyderabad; FDI in insurance was raised to 100 per cent in 2025. PFRDA regulates NPS and the Unified Pension Scheme (from 1 April 2025).\n\nIFSCA regulates GIFT City, Gandhinagar. IBBI regulates insolvency professionals under the IBC.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q47 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 47,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Match the following stock indices with their stock exchanges: List-I a. SENSEX b. Nikkei c. FTSE d. NASDAQ List-II i. USA ii. London iii. Bombay Stock Exchange iv. Tokyo",
+  "options": [
+   "a-iii, b-i, c-ii, d-iv",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-i, b-ii, c-iv, d-iii",
+   "a-iii, b-iv, c-ii, d-i"
+  ],
+  "answerIndex": 3,
+  "explanation": "BSE (1875) is Asia's oldest exchange; SENSEX has 30 stocks with base 1978-79 = 100. NSE (1992) runs NIFTY 50.\n\nBudget 2026-27 raised Securities Transaction Tax on futures to 0.05 per cent and on options to 0.15 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.3 Financial Markets and Inflation",
+  "subtopic": "Financial Markets and Inflation",
+  "unit": null,
+  "question": "Which one of the following is the most inflationary way of financing a budget deficit?",
+  "options": [
+   "Borrowing from the public through bonds",
+   "Raising direct taxes",
+   "Cutting unproductive expenditure",
+   "Creating new money (borrowing from the central bank)"
+  ],
+  "answerIndex": 3,
+  "explanation": "Monetising the deficit adds directly to reserve money and money supply without adding output, so it is the most inflationary.\n\nBorrowing from the public only transfers existing purchasing power, and raising taxes or cutting spending reduces demand.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q49 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.3 Financial Markets and Inflation",
+   "chapterNo": 3,
+   "part": "Financial Markets and Inflation",
+   "no": 49,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit5-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The main difficulty of the barter system is the lack of",
+  "options": [
+   "Credit facilities",
+   "Banks",
+   "Double coincidence of wants",
+   "Government control"
+  ],
+  "answerIndex": 2,
+  "explanation": "Money removes this problem as a medium of exchange.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Money that is legal tender by government order but not backed by gold is",
+  "options": [
+   "Fiduciary money",
+   "Fiat money",
+   "Near money",
+   "Hot money"
+  ],
+  "answerIndex": 1,
+  "explanation": "Fiduciary money (cheques, drafts) is accepted on trust.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Coins in India are minted by",
+  "options": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Government of India (Ministry of Finance)",
+   "SPMCIL only on RBI's order"
+  ],
+  "answerIndex": 2,
+  "explanation": "Coins are made at Mumbai, Hyderabad, Kolkata and Noida.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "RBI's Minimum Reserve System requires a minimum gold holding of",
+  "options": [
+   "₹115 crore",
+   "₹200 crore",
+   "₹85 crore",
+   "₹500 crore"
+  ],
+  "answerIndex": 0,
+  "explanation": "Total gold and foreign assets must be at least ₹200 crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Broad money in India is",
+  "options": [
+   "M1",
+   "M2",
+   "M0",
+   "M3"
+  ],
+  "answerIndex": 3,
+  "explanation": "M3 = M1 + time deposits with banks.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The most liquid measure of money supply is",
+  "options": [
+   "M3",
+   "M1",
+   "M4",
+   "M2"
+  ],
+  "answerIndex": 1,
+  "explanation": "M4 is the least liquid.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Reserve Bank of India was set up on",
+  "options": [
+   "1 January 1949",
+   "1 April 1937",
+   "1 April 1935",
+   "15 August 1947"
+  ],
+  "answerIndex": 2,
+  "explanation": "It was nationalised on 1 January 1949.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first Indian Governor of RBI was",
+  "options": [
+   "C.D. Deshmukh",
+   "Osborne Smith",
+   "B. Rama Rau",
+   "James Taylor"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sanjay Malhotra is the 26th Governor.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "RBI was set up on the recommendation of the",
+  "options": [
+   "Gorwala Committee",
+   "Hilton Young Commission",
+   "Chamberlain Commission",
+   "Narasimham Committee"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Commission reported in 1926.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-059",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Monetary Policy Committee is provided for in section",
+  "options": [
+   "45ZA of the RBI Act",
+   "26(2) of the RBI Act",
+   "35A of the Banking Regulation Act",
+   "45ZB of the RBI Act"
+  ],
+  "answerIndex": 3,
+  "explanation": "Section 45ZA covers the inflation target.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q59 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 59,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-060",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The operating target of RBI's monetary policy is the",
+  "options": [
+   "Bank Rate",
+   "10-year G-sec yield",
+   "CRR",
+   "Weighted Average Call Rate"
+  ],
+  "answerIndex": 3,
+  "explanation": "RBI keeps the WACR close to the repo rate.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q60 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 60,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-061",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Marginal Standing Facility was introduced in",
+  "options": [
+   "2011",
+   "2016",
+   "2022",
+   "2004"
+  ],
+  "answerIndex": 0,
+  "explanation": "The SDF was introduced in April 2022.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q61 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 61,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-062",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Under MSF, banks can borrow overnight by dipping into SLR up to",
+  "options": [
+   "5 per cent of NDTL",
+   "0.25 per cent of NDTL",
+   "2 per cent of NDTL",
+   "10 per cent of NDTL"
+  ],
+  "answerIndex": 2,
+  "explanation": "MSF is the ceiling of the LAF corridor.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q62 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 62,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-063",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "UPI was launched in 2016 by",
+  "options": [
+   "RBI",
+   "NPCI",
+   "SBI",
+   "MeitY"
+  ],
+  "answerIndex": 1,
+  "explanation": "NPCI also runs RuPay, IMPS, NACH, AePS and FASTag.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q63 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 63,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-064",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The retail pilot of the e-Rupee (CBDC) began on",
+  "options": [
+   "1 November 2022",
+   "1 April 2023",
+   "8 November 2016",
+   "1 December 2022"
+  ],
+  "answerIndex": 3,
+  "explanation": "The wholesale pilot began on 1 November 2022.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q64 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 64,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-065",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first purely Indian bank was",
+  "options": [
+   "Oudh Commercial Bank (1881)",
+   "Allahabad Bank (1865)",
+   "Punjab National Bank (1894)",
+   "Bank of Hindustan (1770)"
+  ],
+  "answerIndex": 2,
+  "explanation": "Oudh Commercial Bank was the first limited-liability bank managed by Indians.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q65 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 65,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-066",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Fourteen banks were nationalised in 1969 because their deposits exceeded",
+  "options": [
+   "₹50 crore",
+   "₹200 crore",
+   "₹10 crore",
+   "₹100 crore"
+  ],
+  "answerIndex": 0,
+  "explanation": "Six more banks were nationalised on 15 April 1980.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q66 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 66,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-067",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Regional Rural Banks were set up on the recommendation of the",
+  "options": [
+   "Gorwala Committee",
+   "Narasimham Working Group",
+   "Nachiket Mor Committee",
+   "Sivaraman Committee"
+  ],
+  "answerIndex": 1,
+  "explanation": "RRBs started on 2 October 1975.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q67 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 67,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-068",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "After the April 2020 mergers, the number of public sector banks in India is",
+  "options": [
+   "18",
+   "12",
+   "21",
+   "10"
+  ],
+  "answerIndex": 1,
+  "explanation": "Ten PSBs were merged into four.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q68 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 68,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-069",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Basel Committee on Banking Supervision is located at",
+  "options": [
+   "Geneva",
+   "Washington DC",
+   "Basel (BIS), Switzerland",
+   "Paris"
+  ],
+  "answerIndex": 2,
+  "explanation": "India's CRAR norm is 9 per cent, above Basel's 8 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q69 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 69,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-070",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The SARFAESI Act was enacted in",
+  "options": [
+   "2002",
+   "1993",
+   "2016",
+   "1998"
+  ],
+  "answerIndex": 0,
+  "explanation": "It allows banks to seize secured assets without going to court.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q70 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 70,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-071",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "MCLR was replaced for retail floating loans by the External Benchmark Lending Rate in",
+  "options": [
+   "April 2016",
+   "July 2010",
+   "April 2022",
+   "October 2019"
+  ],
+  "answerIndex": 3,
+  "explanation": "Most external benchmark loans are linked to the repo rate.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q71 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 71,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-072",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Under PM MUDRA Yojana, the \"Tarun Plus\" category covers loans of",
+  "options": [
+   "Up to ₹50,000",
+   "₹50,000–5 lakh",
+   "₹10–20 lakh",
+   "₹5–10 lakh"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tarun Plus was added in Budget 2024-25.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q72 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 72,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-073",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "BSE, Asia's oldest stock exchange, was set up in",
+  "options": [
+   "1992",
+   "1875",
+   "1956",
+   "1908"
+  ],
+  "answerIndex": 1,
+  "explanation": "SENSEX has 30 stocks with base 1978-79 = 100.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q73 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 73,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-074",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "SEBI became a statutory body in",
+  "options": [
+   "1992",
+   "1988",
+   "1996",
+   "2002"
+  ],
+  "answerIndex": 0,
+  "explanation": "It was first set up as a non-statutory body in 1988.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q74 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 74,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-075",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Commercial paper is issued by",
+  "options": [
+   "Banks only",
+   "RBI",
+   "State governments",
+   "Corporates"
+  ],
+  "answerIndex": 3,
+  "explanation": "Certificates of deposit are issued by banks.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q75 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 75,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-076",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Life insurance was nationalised (LIC formed) in",
+  "options": [
+   "1969",
+   "1972",
+   "1999",
+   "1956"
+  ],
+  "answerIndex": 3,
+  "explanation": "General insurance was nationalised in 1972.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q76 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 76,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-077",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The WPI is compiled by the",
+  "options": [
+   "NSO, MoSPI",
+   "Labour Bureau",
+   "Office of the Economic Adviser, DPIIT",
+   "RBI"
+  ],
+  "answerIndex": 2,
+  "explanation": "WPI base year is 2011-12.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q77 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 77,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-078",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "CPI-IW, used for DA of government employees, is compiled by the",
+  "options": [
+   "Labour Bureau",
+   "NSO",
+   "Office of the Economic Adviser",
+   "RBI"
+  ],
+  "answerIndex": 0,
+  "explanation": "CPI-IW has base 2016.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q78 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 78,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-079",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Inflation in which only a few items show very high price rise is called",
+  "options": [
+   "Stagflation",
+   "Skewflation",
+   "Reflation",
+   "Disinflation"
+  ],
+  "answerIndex": 1,
+  "explanation": "Reflation is a deliberate price rise to come out of recession.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q79 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 79,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit5-080",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "5.4 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A \"bull\" in the stock market is one who",
+  "options": [
+   "Expects prices to rise",
+   "Expects prices to fall",
+   "Is an insider trader",
+   "Is a market regulator"
+  ],
+  "answerIndex": 0,
+  "explanation": "A bear expects prices to fall.",
+  "source": "YUDDAM 2027 Economy QB · Unit 5 Money, Banking, Markets and Inflation · Q80 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 5 · Money, Banking, Markets and Inflation",
+   "chapter": "5.4 Single-fact drill (one-liners)",
+   "chapterNo": 4,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 80,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

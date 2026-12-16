@@ -214,5 +214,113 @@
    "group2",
    "group1"
   ]
+ },
+ "economy-unit1": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit2": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit3": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit4": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit5": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit6": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit7": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit8": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit9": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit10": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit11": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
+ },
+ "economy-unit12": {
+  "subjectId": "economy",
+  "subjectName": "Economy",
+  "catalogUnit": null,
+  "exam": [
+   "group2",
+   "group1"
+  ]
  }
 }
