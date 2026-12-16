@@ -1,0 +1,1804 @@
+[
+ {
+  "id": "QB-economy-unit9-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Match the following: List-I a. Iron and Steel Industry b. Jute Industry c. Oil Refinery d. Integral Coach Factory List-II i. Perambur ii. Jamshedpur iii. Kolkata iv. Barauni",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "TISCO at Jamshedpur (1907) was India's first large steel plant. The jute industry is concentrated around Kolkata on the Hooghly. Barauni (Bihar) has an IOC refinery, and the Integral Coach Factory is at Perambur, Chennai.\n\nOther public sector steel plants: Rourkela (Germany), Bhilai (USSR), Durgapur (UK), Bokaro (USSR).",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q1 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Which of the following is currently the biggest thermal power plant (with an installed capacity of 4,760 MW) in India?",
+  "options": [
+   "Mundra Thermal Power Station, Gujarat",
+   "Vindhyachal Thermal Power Station, Madhya Pradesh",
+   "Sasan Ultra Mega Power Plant, Madhya Pradesh",
+   "Talcher Super Thermal Power Station, Odisha"
+  ],
+  "answerIndex": 1,
+  "explanation": "NTPC's Vindhyachal plant in Singrauli district, Madhya Pradesh (4,760 MW) is India's largest thermal power station.\n\nMundra (Adani, about 4,620 MW) is the largest private coal plant. Sasan is a 3,960 MW Ultra Mega Power Project.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q2 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "In the Union Budget 2024-25, the GoI has promised funds to the following industrial nodes in Andhra Pradesh as part of the development of the Visakhapatnam–Chennai and Bengaluru– Hyderabad industrial corridors:",
+  "options": [
+   "Orvakal and Kopparthy",
+   "Chittoor and Donakonda",
+   "Krishnapatnam and Orvakal",
+   "Nakkapalli and Kopparthy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Orvakal (Kurnool) is on the Hyderabad–Bengaluru Industrial Corridor and Kopparthy (YSR Kadapa) on the Visakhapatnam–Chennai Industrial Corridor. Both were approved among the 12 NICDP industrial smart cities (August 2024).\n\nKrishnapatnam (Nellore) is a node of the Chennai–Bengaluru corridor. (Options rebuilt; standard key.)",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q3 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Which of the following statements are correct regarding the PURVODAYA scheme introduced by the Government of India in 2024? I. The PURVODAYA scheme aims to improve infrastructure in the eastern part of India. II. It covers Bihar, Jharkhand, West Bengal, Odisha and Andhra Pradesh. III. The New Delhi–Kolkata Industrial Corridor is being developed as part of PURVODAYA. IV. The primary goal of this scheme is the development of Gujarat State.",
+  "options": [
+   "I and II only",
+   "I, II and III only",
+   "I, II and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "I and II are correct. Purvodaya (Budget 2024-25) is a plan for the all-round development of the eastern region, including Andhra Pradesh.\n\nIII is wrong: the corridor under Purvodaya is the Amritsar–Kolkata Industrial Corridor (with a node at Gaya). IV is wrong: Gujarat is not in the eastern region. (Options rebuilt; standard key.)",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q4 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Which of the following reforms have contributed to the improvement of the Ease of Doing Business in India?",
+  "options": [
+   "The introduction of GST (Goods and Services Tax)",
+   "Removal of all foreign ownership restrictions in Indian companies",
+   "Nationalization of all private banks",
+   "Expansion of public sector enterprises into new sectors"
+  ],
+  "answerIndex": 0,
+  "explanation": "GST created a single national market and simplified indirect taxes. India rose from 142nd (2015) to 63rd (2020) in the World Bank Doing Business ranking, which was discontinued in 2021 and replaced by B-READY (2024).\n\nForeign ownership caps still exist in several sectors, and nationalisation or expanding PSUs would not ease business.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q5 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Which of the following features is/are correct regarding the Stand-Up India Scheme? I. This scheme covers brownfield enterprises along with greenfield enterprises. II. Non-Individual enterprises are also eligible to avail the benefit of this scheme provided certain conditions are complied with. III. For drawal of Working Capital up to ₹10 lakh, the same may be sanctioned by way of Cash Credit Limit. IV. Besides Primary Security, the loan may be secured by a guarantee of Credit Guarantee Fund Scheme for Stand-Up India Loans (CGFSIL) as decided by the banks. Select the correct answer using the codes given below:",
+  "options": [
+   "II and IV",
+   "I and III",
+   "I, II and III",
+   "Only IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "II and IV are correct. Non-individual enterprises qualify if at least 51 per cent of shares and control are with an SC/ST or woman entrepreneur, and loans can be covered by CGFSIL.\n\nI is wrong because the scheme is only for greenfield (first-time) ventures. III is wrong because working capital up to ₹10 lakh is given as an overdraft; above that, as a cash credit limit.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q6 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 6,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Assertion (A): Coal washing results in increased generation efficiency and reduced investment costs. However, the use of washed coal in India is still limited. Reason (R): The limited establishment of coal washeries may be attributed to the perception that coal washing, by increasing the cost of electricity generation, would adversely impact the plants in terms of 'merit order' scheduling.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A (official key). Indian coal has high ash, and washing it raises plant efficiency, but it adds to the fuel cost per unit.\n\nUnder merit-order dispatch, power plants with the lowest variable cost are scheduled first, so plants avoid washed coal that makes them costlier.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q7 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Consider the following statements about the Industrial Policy Resolution, 1956: I. It is called the \"Economic Constitution of India\". II. Schedule A listed 17 industries reserved exclusively for the State. III. It abolished industrial licensing. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It says IPR 1956 abolished licensing. In fact, licensing came under the IDR Act, 1951 and continued until the 1991 policy abolished it for most industries.\n\nStatements I and II are correct. Schedule B had 12 industries in which the State would lead, and Schedule C the rest for the private sector.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q8 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 8,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit9-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "At present compulsory industrial licensing is required for which of the following? I. Electronic aerospace and defence equipment II. Industrial explosives III. Hazardous chemicals IV. Automobiles Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV should not be included. Automobiles were delicensed in 1993.\n\nOnly five industries need a licence now: distillation and brewing of alcoholic drinks, tobacco products, electronic aerospace and defence equipment, industrial explosives and specified hazardous chemicals.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q9 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 9,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit9-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Match the following CPSE categories with examples: List-I a. Maharatna b. Navratna c. Strategic disinvestment d. Department for disinvestment List-II i. BEL, Shipping Corporation ii. NTPC, ONGC, SAIL, Coal India iii. DIPAM iv. Air India to Tata (2022)",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Maharatna category was created in 2009; Navratna and Miniratna in 1997. Strategic disinvestment transfers management control, as with Air India in 2022.\n\nThe Department of Disinvestment (1999) was renamed DIPAM in 2016; it is under the Ministry of Finance.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q10 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 10,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit9-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Consider the following statements about MSMEs: I. The MSME definition uses composite criteria of investment and turnover. II. After the revision in Budget 2025-26, a micro enterprise has investment up to ₹2.5 crore and turnover up to ₹10 crore. III. The definition separates manufacturing and service enterprises with different limits. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It says there are separate limits. In fact, since 1 July 2020 the same limits apply to manufacturing and services; the separation existed only under the original MSMED Act, 2006.\n\nStatements I and II are correct. Small: up to ₹25 crore investment and ₹100 crore turnover; medium: up to ₹125 crore and ₹500 crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit9-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Arrange the following eight core industries in decreasing order of their weight in the Index of Eight Core Industries: I. Electricity II. Refinery products III. Steel IV. Fertilisers Select the correct answer using the codes given below:",
+  "options": [
+   "I – II – III – IV",
+   "II – III – I – IV",
+   "I – III – II – IV",
+   "II – I – III – IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "The weight order is refinery products > electricity > steel > coal > crude oil > natural gas > cement > fertilisers.\n\nThe eight core industries have about 40 per cent weight in the IIP, which NSO compiles (new base 2022-23).",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q12 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 12,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit9-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Consider the following statements about the Production Linked Incentive (PLI) scheme: I. It covers 14 sectors. II. Its total outlay is about ₹1.97 lakh crore. III. Incentives are given on the basis of incremental sales of goods made in India. Which of the above statements are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three are correct. By ES 2025-26, PLI had attracted investment over ₹2 lakh crore and exports over ₹8.2 lakh crore.\n\nMobile phone output rose from ₹18,000 crore (FY15) to ₹5.45 lakh crore (FY25); electronics is now India's third largest export.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q13 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 13,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit9-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Consider the following statements: I. Make in India was launched on 25 September 2014. II. The National Manufacturing Policy (2011) aimed to raise manufacturing to 25 per cent of GDP. III. The MRTP Act was replaced by the Competition Act, 2002. IV. BIFR continues to deal with sick industrial companies. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. It says BIFR still exists. In fact, BIFR (set up under SICA, 1985) was abolished in 2016; sick companies now go through the IBC and NCLT.\n\nStatements I, II and III are correct. NMP 2011 also proposed National Investment and Manufacturing Zones (NIMZs).",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q14 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 14,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit9-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+  "subtopic": "Industrial Policy, PSUs, MSMEs and Make in India",
+  "unit": null,
+  "question": "Match the following industrial corridors with their partner or feature: List-I a. Delhi–Mumbai Industrial Corridor b. Visakhapatnam–Chennai Industrial Corridor c. Chennai–Bengaluru Industrial Corridor d. Amritsar–Kolkata Industrial Corridor List-II i. Krishnapatnam node in Andhra Pradesh ii. Japan-assisted; first corridor iii. Along the Eastern Dedicated Freight Corridor iv. ADB-assisted; part of East Coast Economic Corridor",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "DMIC was the first corridor, developed with Japanese help. VCIC is ADB-assisted and is the first phase of the East Coast Economic Corridor.\n\nCBIC has the Krishnapatnam node in Nellore district. AKIC runs along the Eastern DFC.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q15 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.1 Industrial Policy, PSUs, MSMEs and Make in India",
+   "chapterNo": 1,
+   "part": "Industrial Policy, PSUs, MSMEs and Make in India",
+   "no": 15,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit9-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "In connection with the Urban Infrastructure Development Fund (UIDF), which of the following statement/statements is/are valid? I. The fund will be established through reserved bonds taken from the G-Sec market. II. The fund is to be exclusively availed by private agencies to create urban infrastructure in Tier 2 and Tier 3 cities. III. Eligible activities for UIDF shall be connected to the Missions and Programmes of the Ministry of Housing & Urban Affairs (MoHUA). IV. The fund will be collectively managed by a cluster of Municipal Cooperative Banks. Select the correct answer using the codes given below:",
+  "options": [
+   "Only III",
+   "I, II and IV",
+   "II, III and IV",
+   "II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only III is valid. UIDF (Budget 2023-24, ₹10,000 crore a year) is created from the priority sector lending shortfall of banks, not G-Secs.\n\nIt is used by public agencies such as municipal corporations in Tier 2 and Tier 3 cities, not private agencies, and it is managed by the National Housing Bank.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q16 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 16,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "Which of the following statement/statements is/are valid regarding the National Infrastructure Pipeline (NIP)? I. NIP includes only economic infrastructure projects but not social infrastructure projects. II. NIP is aimed to focus on key greenfield projects alone. Brownfield projects are excluded from the NIP's coverage. III. NIP aims to offer investment opportunities in India's infrastructure sector, and to attract investments into India. IV. India Investment Grid (IIG) as a platform has ceased to facilitate the NIP and instead 'Invest India' is presently facilitating NIP. Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III",
+   "Only III",
+   "III and IV",
+   "I, II and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Only III is valid. NIP (2019-20 to 2024-25, about ₹111 lakh crore) covers both economic and social infrastructure and both greenfield and brownfield projects.\n\nNIP projects continue to be shown on the India Investment Grid, so IV is wrong.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q17 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 17,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "The strategic objective of the Asset Monetization Programme may be explained as:",
+  "options": [
+   "An initiative to unlock the value of investments in private sector assets by utilizing public sector capital",
+   "Involving an indefinite period license/lease of an asset, owned by the government or a public authority, to a private sector entity",
+   "Facilitating an opportunity for public asset owners to use new financial structures by utilizing capital from private sector investors",
+   "Offering an alternative mechanism to the PPP model"
+  ],
+  "answerIndex": 2,
+  "explanation": "Asset monetisation lets public asset owners use structures such as InvITs, REITs and TOT to raise private capital from brownfield (operating) assets, while ownership stays with the government.\n\nIt is for a limited period, not indefinite, and unlocks public assets, not private ones. The National Monetisation Pipeline (2021) targeted ₹6 lakh crore over four years.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q18 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 18,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "With regard to the Startup Ecosystem in India, which of the following statement/statements is/ are valid? I. National Institute of Agricultural Extension Management (MANAGE) Centre will not be presiding over the selection process of the applications that are received under the Startup Agri-Business Incubation Programme. II. Mentorship, Advisory, Assistance, Resilience and Growth (MAARG) Portal is an exclusive one-stop platform intended for guiding startups in the emerging Artificial Intelligence (AI) sector only. III. Startup India Seed Fund Scheme (SISFS) aims to provide financial assistance to startups for conducting 'proof of concept' trials. IV. Fund of Funds Scheme (FFS) for Startups is meant to contribute to various Alternative Investment Funds (AIFs) registered with the SEBI. Select the correct answer using the codes given below:",
+  "options": [
+   "I and II",
+   "II, III and IV",
+   "III and IV",
+   "Only I"
+  ],
+  "answerIndex": 2,
+  "explanation": "III and IV are valid. SISFS (₹945 crore) funds proof of concept, prototypes and market entry. The FFS (₹10,000 crore, managed by SIDBI) invests in SEBI-registered AIFs, which in turn invest in startups.\n\nI is wrong because MANAGE does conduct the selection under its agri-business incubation programme.\n\nII is wrong because MAARG is a mentorship portal for startups in all sectors.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q19 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 19,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "Tourism in India has turned out to be a key service sub-sector. Which of the following statements are valid regarding the Tourism sector in India? I. NIDHI is a technology-driven system meant for providing services to Hospitality and Travel industry. II. The Government has resolved to make India a one trillion USD tourism economy by 2047 with 100 million international investors. III. The Hotel Occupancy Rate has been rapidly increasing alongside a consistent rise in the average daily rate and revenue per available room. IV. India's Services Purchasing Managers' Index (PMI) has been in the expanding zone. Select the correct answer using the codes given below:",
+  "options": [
+   "All",
+   "I, II and IV",
+   "II, III and IV",
+   "I and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "I and IV are valid. NIDHI is the National Integrated Database of Hospitality Industry, and the services PMI stayed above 50 (expansion).\n\nII is wrong because the 2047 goal is a $1 trillion tourism economy with 100 million international tourists, not investors. III is not valid under the official key.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q20 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 20,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit9-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "Consider the following statements about India's services sector according to the Economic Survey 2025-26: I. Services contribute over half of GVA. II. Services attracted about 80 per cent of FDI inflows during FY23–FY25. III. Services employ more than half of India's workers. IV. India is among the top ten services exporters in the world. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It says services employ more than half of workers. In fact, services employ about 30 per cent of workers; agriculture still employs the most (about 46 per cent).\n\nStatements I, II and IV are correct. India is the world's seventh largest services exporter (about 4.3 per cent share; about $387 billion in FY25).",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q21 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 21,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit9-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "Match the following infrastructure programmes with their focus: List-I a. Sagarmala b. Bharatmala c. UDAN d. PM Gati Shakti List-II i. Regional air connectivity ii. National Master Plan for multimodal connectivity iii. National highways iv. Port-led development",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sagarmala began in 2015, Bharatmala in 2017, UDAN in 2016 and PM Gati Shakti in October 2021. The National Logistics Policy came in September 2022.\n\nIndia ranked 38th in the World Bank LPI 2023.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q22 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 22,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit9-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "Which of the following were announced in the Union Budget 2026-27? I. A new Dedicated Freight Corridor from Dankuni to Surat II. Seven high-speed rail corridors as \"growth connectors\" III. 20 new national waterways IV. Abolition of the BharatNet project Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement IV should not be included. BharatNet continues, with ₹20,000 crore in BE 2026-27 for optical fibre to all gram panchayats.\n\nThe seven high-speed corridors include Pune–Hyderabad, Hyderabad–Bengaluru and Hyderabad– Chennai, which are relevant to AP and Telangana.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q23 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 23,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit9-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "Consider the following statements about IT and the digital economy: I. Software Technology Parks of India was set up in 1991. II. India hosts more than half of the world's Global Capability Centres. III. The IndiaAI Mission (2024) has an outlay of about ₹10,372 crore. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three are correct. India has about 1,700 GCCs, and the digital economy was 11.74 per cent of national income in FY23.\n\nThe IT Act, 2000 gives legal recognition to e-commerce and digital signatures; CERT-In handles cyber security.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q24 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 24,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit9-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.2 Infrastructure Finance, Startups and Services",
+  "subtopic": "Infrastructure Finance, Startups and Services",
+  "unit": null,
+  "question": "Which one of the following is the most suitable example of a \"footloose\" industry?",
+  "options": [
+   "Iron and steel",
+   "Software services",
+   "Sugar",
+   "Cement"
+  ],
+  "answerIndex": 1,
+  "explanation": "A footloose industry is not tied to raw-material sources and can locate almost anywhere; software needs mainly skilled people and connectivity.\n\nSteel, sugar and cement are weight-losing industries located near raw materials (Alfred Weber's location theory).",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q25 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.2 Infrastructure Finance, Startups and Services",
+   "chapterNo": 2,
+   "part": "Infrastructure Finance, Startups and Services",
+   "no": 25,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Industrial Policy Resolution 1956 is called the",
+  "options": [
+   "Economic Constitution of India",
+   "Magna Carta of Industry",
+   "Charter of Liberalisation",
+   "Blueprint of Planning"
+  ],
+  "answerIndex": 0,
+  "explanation": "It divided industries into Schedules A, B and C.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q26 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 26,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Industrial licensing in India was based on the",
+  "options": [
+   "MRTP Act, 1969",
+   "Companies Act, 1956",
+   "FERA, 1973",
+   "IDR Act, 1951"
+  ],
+  "answerIndex": 3,
+  "explanation": "Licensing was abolished for most industries in 1991.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q27 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 27,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "District Industries Centres were set up in",
+  "options": [
+   "1969",
+   "1978",
+   "1985",
+   "1991"
+  ],
+  "answerIndex": 1,
+  "explanation": "They followed the Industrial Policy of 1977 (Janata Government).",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q28 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 28,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The MRTP Act was replaced by the",
+  "options": [
+   "FEMA, 1999",
+   "IBC, 2016",
+   "SEBI Act, 1992",
+   "Competition Act, 2002"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Competition Commission of India enforces it.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q29 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 29,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Maharatna category of CPSEs was created in",
+  "options": [
+   "2009",
+   "1997",
+   "2016",
+   "1991"
+  ],
+  "answerIndex": 0,
+  "explanation": "Navratna and Miniratna categories date from 1997.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q30 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 30,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first Disinvestment Commission (1996) was chaired by",
+  "options": [
+   "C. Rangarajan",
+   "Bimal Jalan",
+   "G.V. Ramakrishna",
+   "Vijay Kelkar"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Department of Disinvestment became DIPAM in 2016.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q31 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 31,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Air India was transferred to the Tata Group under strategic disinvestment in",
+  "options": [
+   "2018",
+   "2020",
+   "2022",
+   "2024"
+  ],
+  "answerIndex": 2,
+  "explanation": "Strategic disinvestment transfers management control.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The National Monetisation Pipeline (2021) targets",
+  "options": [
+   "₹1 lakh crore over one year",
+   "₹111 lakh crore over five years",
+   "₹20 lakh crore over ten years",
+   "₹6 lakh crore over four years"
+  ],
+  "answerIndex": 3,
+  "explanation": "₹111 lakh crore was the National Infrastructure Pipeline.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q33 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 33,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Under the revised MSME definition, a medium enterprise has investment up to",
+  "options": [
+   "₹125 crore",
+   "₹50 crore",
+   "₹25 crore",
+   "₹250 crore"
+  ],
+  "answerIndex": 0,
+  "explanation": "Its turnover limit is ₹500 crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q34 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 34,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "TReDS is a platform for",
+  "options": [
+   "Trading derivatives",
+   "Discounting invoices of MSMEs",
+   "Online tax filing",
+   "Export credit insurance"
+  ],
+  "answerIndex": 1,
+  "explanation": "It was launched in 2017.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q35 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 35,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The BIFR was abolished in",
+  "options": [
+   "2016",
+   "2002",
+   "2010",
+   "2020"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sick company cases now go to NCLT under the IBC.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Make in India was launched on",
+  "options": [
+   "15 August 2014",
+   "25 September 2014",
+   "16 January 2016",
+   "1 July 2015"
+  ],
+  "answerIndex": 1,
+  "explanation": "Its logo is a lion made of gears.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The PLI scheme covers how many sectors?",
+  "options": [
+   "10",
+   "25",
+   "27",
+   "14"
+  ],
+  "answerIndex": 3,
+  "explanation": "The outlay is about ₹1.97 lakh crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Startup India was launched on",
+  "options": [
+   "5 April 2016",
+   "25 September 2014",
+   "16 January 2016",
+   "1 July 2015"
+  ],
+  "answerIndex": 2,
+  "explanation": "Stand-Up India was launched on 5 April 2016.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Among the eight core industries, the largest weight is of",
+  "options": [
+   "Electricity",
+   "Steel",
+   "Refinery products",
+   "Coal"
+  ],
+  "answerIndex": 2,
+  "explanation": "Fertilisers have the lowest weight.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's rank in the World Bank Doing Business Report 2020 was",
+  "options": [
+   "63rd",
+   "77th",
+   "100th",
+   "142nd"
+  ],
+  "answerIndex": 0,
+  "explanation": "It was 142nd in 2015; the report was replaced by B-READY.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Jan Vishwas Act, 2023 aims at",
+  "options": [
+   "Insolvency resolution",
+   "Digital payments",
+   "Labour welfare",
+   "Decriminalising minor business offences"
+  ],
+  "answerIndex": 3,
+  "explanation": "It decriminalised 183 provisions.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's first cotton mill was set up at",
+  "options": [
+   "Mumbai (1854)",
+   "Fort Gloster near Kolkata (1818)",
+   "Ahmedabad (1861)",
+   "Kanpur (1869)"
+  ],
+  "answerIndex": 1,
+  "explanation": "The first successful mill was at Mumbai in 1854.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Rourkela steel plant was set up with help from",
+  "options": [
+   "USSR",
+   "West Germany",
+   "UK",
+   "USA"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bhilai and Bokaro: USSR; Durgapur: UK.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first fertiliser plant of India was at",
+  "options": [
+   "Sindri (1951)",
+   "Nangal",
+   "Trombay",
+   "Phulpur"
+  ],
+  "answerIndex": 0,
+  "explanation": "Phulpur (IFFCO) is the largest cooperative plant.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The theory of industrial location based on transport costs was given by",
+  "options": [
+   "August Lösch",
+   "Walter Christaller",
+   "Von Thünen",
+   "Alfred Weber"
+  ],
+  "answerIndex": 3,
+  "explanation": "Christaller gave the central place theory.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Services account for what share of India's employment?",
+  "options": [
+   "About 55 per cent",
+   "About 12 per cent",
+   "About 30 per cent",
+   "About 46 per cent"
+  ],
+  "answerIndex": 2,
+  "explanation": "Agriculture still employs about 46 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's rank among world services exporters is",
+  "options": [
+   "2nd",
+   "7th",
+   "15th",
+   "10th"
+  ],
+  "answerIndex": 1,
+  "explanation": "India has about 4.3 per cent of world services exports.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Software Technology Parks of India was set up in",
+  "options": [
+   "1986",
+   "2000",
+   "1991",
+   "2005"
+  ],
+  "answerIndex": 2,
+  "explanation": "The IT Act was passed in 2000.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "PM Gati Shakti National Master Plan was launched in",
+  "options": [
+   "September 2022",
+   "January 2015",
+   "June 2017",
+   "October 2021"
+  ],
+  "answerIndex": 3,
+  "explanation": "The National Logistics Policy came in September 2022.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Eastern Dedicated Freight Corridor runs from",
+  "options": [
+   "Ludhiana to Dankuni",
+   "Dadri to JNPT",
+   "Delhi to Kolkata",
+   "Mumbai to Kolkata"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Western DFC runs from Dadri to JNPT.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "5G services were launched in India on",
+  "options": [
+   "15 August 2022",
+   "1 October 2022",
+   "1 January 2023",
+   "26 January 2022"
+  ],
+  "answerIndex": 1,
+  "explanation": "TRAI was set up in 1997.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit9-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "9.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which of the following is social infrastructure?",
+  "options": [
+   "Power",
+   "Transport",
+   "Irrigation",
+   "Education"
+  ],
+  "answerIndex": 3,
+  "explanation": "Health and education are social infrastructure.",
+  "source": "YUDDAM 2027 Economy QB · Unit 9 Industry and Services · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 9 · Industry and Services",
+   "chapter": "9.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

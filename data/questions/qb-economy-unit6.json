@@ -1,0 +1,1974 @@
+[
+ {
+  "id": "QB-economy-unit6-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "The Budget of the Government of India used to be presented as per tradition at 5:30 p.m. in the Lok Sabha. In which year was the time of presentation shifted to 11:00 a.m.?",
+  "options": [
+   "1999",
+   "2000",
+   "2010",
+   "2001"
+  ],
+  "answerIndex": 0,
+  "explanation": "Finance Minister Yashwant Sinha presented the Union Budget at 11 a.m. for the first time on 27 February 1999; every Budget since has followed this. Some question banks key 2000 or 2001, but the record shows 1999.\n\nThe date was moved to 1 February from 2017 (Arun Jaitley), when the Railway Budget was also merged.\n\nBudget 2026-27 was the first ever presented on a Sunday (1 February 2026).",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q1 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Fiscal Deficit of the Government of India is closest to",
+  "options": [
+   "Excess of revenue expenditure over revenue receipts",
+   "Borrowings (interest-bearing liabilities) during a financial year",
+   "Excess of revenue and capital expenditure over revenue receipts",
+   "Accumulated public debt at the end of the financial year"
+  ],
+  "answerIndex": 1,
+  "explanation": "Fiscal deficit = total expenditure – (revenue receipts + non-debt capital receipts), which equals the government's total borrowing requirement in the year. So \"borrowings during a financial year\" is closest.\n\nThe excess of revenue expenditure over revenue receipts is the revenue deficit (some question banks wrongly key it). Accumulated debt is a stock, while the fiscal deficit is a yearly flow.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q2 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Development expenditure does not include expenditure on:",
+  "options": [
+   "Railways",
+   "Defence",
+   "Power",
+   "Science and Technology"
+  ],
+  "answerIndex": 1,
+  "explanation": "Defence is non-development expenditure, together with interest payments and general administration.\n\nDevelopment expenditure covers economic and social services such as railways, power, agriculture, education, health and science and technology.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q3 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Which of the following statements about non-plan expenditures of the Central Government is correct?",
+  "options": [
+   "The expenditure is on interest payments",
+   "The expenditure is on new development projects",
+   "The expenditure is on agriculture",
+   "None of the above"
+  ],
+  "answerIndex": 0,
+  "explanation": "Non-plan expenditure included interest payments, defence, subsidies, pensions and salaries. The plan/ non-plan classification was abolished from 2017-18.\n\nInterest payments are the largest single item of Union expenditure: ₹14.04 lakh crore in BE 2026-27.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q4 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Statement A: The GoI fiscal deficit RE for 2024-25 is 4.8% of GDP. Statement B: It is higher than the Fiscal Deficit BE for 2025-2026.",
+  "options": [
+   "Statement A only is correct",
+   "Statement B only is correct",
+   "Both Statements are correct",
+   "Neither A nor B is correct"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both are correct. RE 2024-25 was 4.8 per cent and BE 2025-26 4.4 per cent of GDP.\n\nLatest: RE 2025-26 is 4.4 per cent and BE 2026-27 is 4.3 per cent; the new anchor is a Central debt-to-GDP ratio of 50 ± 1 per cent by 2030-31.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q5 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "A budgeting process which demands each manager to justify his entire budget in detail from the beginning is",
+  "options": [
+   "Performance budgeting",
+   "Outcome budgeting",
+   "Zero-base budgeting",
+   "None of the above"
+  ],
+  "answerIndex": 2,
+  "explanation": "Zero-base budgeting requires every item to be justified afresh from zero each year, with no automatic carry-over. Peter Pyhrr used it first at Texas Instruments (USA); India adopted it in the late 1980s.\n\nPerformance budgeting links spending to activities, and outcome budgeting (from 2005-06) links it to results.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q6 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 6,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Which Article of the Indian Constitution empowers the Central Government to extend loans to State Governments?",
+  "options": [
+   "Article 292",
+   "Article 293",
+   "Article 294",
+   "Article 295"
+  ],
+  "answerIndex": 1,
+  "explanation": "Article 293(2) lets the Union lend to States, and Article 293(3) requires a State that owes money to the Centre to get its consent before borrowing.\n\nArticle 292 covers borrowing by the Union government on the security of the Consolidated Fund of India.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q7 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Assertion (A): Budget deficit financed by printing currency will lead to price rise. Reason (R): More goods will be produced in the economy.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 1,
+  "explanation": "The official key gave option 2: both statements accepted, but R does not explain A. Printing money to finance a deficit raises money supply and demand, which raises prices.\n\nEven if some extra output follows, it cannot explain the price rise; that comes from more money chasing goods.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q8 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 8,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "The interim Union Budget (FY25) has proposed initiatives to boost India's Green Energy Sector. Which of the following proposals are connected with developing India's Green Energy? I. Viability Gap Funding (VGF) for utilizing solar energy projects II. To set up coal gasification and liquefaction capacity of 100 MT by 2030 III. Optional blending of Compressed Bio Gas (CBG) in Compressed Natural Gas (CNG) for transport and Piped Natural Gas (PNG) for domestic purposes IV. Provision of financial assistance for procurement of biomass aggregation machinery V. Setting up of a payment security system for expanding the bio-manufacturing system in the country Select the correct answer using the codes given below:",
+  "options": [
+   "I, II, III and V",
+   "II and IV",
+   "I, III and V",
+   "IV and V"
+  ],
+  "answerIndex": 1,
+  "explanation": "II and IV were in the Interim Budget 2024-25.\n\nI is wrong because VGF was for offshore wind (1 GW), not solar. III is wrong because CBG blending was made mandatory in phases, not optional. V is wrong because bio-manufacturing got a new bio-foundry scheme, not a payment security system.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q9 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Consider the following statements about the Union Budget 2026-27: I. The fiscal deficit is estimated at 4.3 per cent of GDP. II. Capital expenditure is ₹12.2 lakh crore. III. Interest payments are the largest item of expenditure. IV. The revenue deficit is estimated at 0.7 per cent of GDP. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. It gives 0.7 per cent as the revenue deficit. In fact, 0.7 per cent is the primary deficit; the revenue deficit is 1.5 per cent of GDP.\n\nStatements I, II and III are correct. The fiscal deficit is ₹16.96 lakh crore, total expenditure ₹53.5 lakh crore, effective capex about ₹17.1 lakh crore and interest ₹14.04 lakh crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q10 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 10,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "In the \"Rupee comes from\" chart of the Union Budget 2026-27, which source gives the largest share of receipts?",
+  "options": [
+   "Income tax",
+   "Corporation tax",
+   "Borrowings and other liabilities",
+   "GST and other taxes"
+  ],
+  "answerIndex": 2,
+  "explanation": "Borrowings and other liabilities give 24 paise of each rupee, followed by income tax (21), corporation tax (18), GST and other taxes (15) and non-tax revenue (10).\n\nExcise gives 6 paise, customs 4 and non-debt capital receipts 2. Income tax is now larger than corporation tax.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Match the following deficits with their formulas: List-I a. Revenue deficit b. Fiscal deficit c. Primary deficit d. Effective revenue deficit List-II i. Revenue deficit – Grants for creation of capital assets ii. Revenue expenditure – Revenue receipts iii. Total expenditure – (Revenue receipts + Non-debt capital receipts) iv. Fiscal deficit – Interest payments",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "The fiscal deficit equals the borrowing requirement. The primary deficit shows the borrowing needed for current spending other than interest.\n\nThe \"budget deficit\" (total expenditure – total receipts) has not been used officially since 1997-98, when ad hoc treasury bills were phased out.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q12 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 12,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Which of the following are capital receipts of the Government? I. Disinvestment proceeds II. Recovery of loans III. Dividends from public sector enterprises IV. Market borrowings Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III should not be included. Dividends and profits (including the RBI surplus) are non-tax revenue receipts.\n\nCapital receipts either create a liability (borrowings) or reduce an asset (disinvestment, loan recovery).\n\nDisinvestment and loan recovery are non-debt capital receipts.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q13 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 13,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Consider the following statements about the FRBM framework: I. The FRBM Act was enacted in 2003. II. The N.K. Singh Committee (2017) recommended debt-to-GDP as the main fiscal anchor. III. Elimination of the primary deficit was a target under the FRBM Act. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It treats elimination of the primary deficit as an FRBM target. In fact, the Act set targets for the fiscal and revenue deficits, not the primary deficit.\n\nStatements I and II are correct. N.K. Singh suggested 60 per cent general government debt (40 Centre, 20 States). The Centre now targets debt of 50 ± 1 per cent of GDP by 2030-31 (55.6 per cent in BE 2026-27).",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q14 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 14,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Match the following Articles with their subjects: List-I a. Article 112 b. Article 116 c. Article 266 d. Article 267 List-II i. Vote on account ii. Annual Financial Statement iii. Contingency Fund iv. Consolidated Fund and Public Account",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Article 112 is the \"Budget\". Article 116 allows a vote on account for part of the year. Article 266 creates the Consolidated Fund and the Public Account, and Article 267 the Contingency Fund.\n\nThe Appropriation Bill is under Article 114 and Money Bills under Article 110.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q15 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 15,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit6-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Consider the following statements: I. Gender budgeting and outcome budgets were introduced in India in 2005-06. II. The Economic Survey is prepared by the Department of Expenditure. III. Small savings are part of the Public Account. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I and III only",
+   "II and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement II is wrong. It names the Department of Expenditure. In fact, the Economic Survey is prepared by the Department of Economic Affairs under the Chief Economic Adviser.\n\nStatements I and III are correct.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q16 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 16,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit6-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.1 Budget, Deficits and FRBM",
+  "subtopic": "Budget, Deficits and FRBM",
+  "unit": null,
+  "question": "Which one of the following is NOT an instrument of fiscal policy?",
+  "options": [
+   "Open market operations",
+   "Taxation",
+   "Public expenditure",
+   "Public borrowing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Open market operations are a monetary policy tool of RBI.\n\nFiscal policy uses taxation, expenditure, borrowing and deficit financing, and is made by the Finance Ministry.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q17 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.1 Budget, Deficits and FRBM",
+   "chapterNo": 1,
+   "part": "Budget, Deficits and FRBM",
+   "no": 17,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "The percentage of distribution of revenue from taxes between the Centre and the States is recommended by the",
+  "options": [
+   "Finance Commission",
+   "NITI Aayog",
+   "Inter State Council",
+   "National Development Council"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Finance Commission (Article 280) recommends vertical devolution from the divisible pool and horizontal distribution among States.\n\nThe 16th FC (2026–31) kept the States' share at 41 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q18 · PYQ APPSC G2 2017",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 18,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Out of the options below, the most important disadvantage of a multiple tax rate structure is",
+  "options": [
+   "Difficulty in remembering rates for different goods",
+   "Cross subsidization amongst the taxes on different goods",
+   "Misclassification of goods and services",
+   "Difficulty in arriving at a tax rate for an item"
+  ],
+  "answerIndex": 2,
+  "explanation": "With many rates, sellers try to classify goods into lower-rate categories, which causes disputes and evasion.\n\nGST 2.0 (22 September 2025) cut the main slabs to two (5 and 18 per cent) plus a 40 per cent de-merit rate, partly to reduce classification disputes.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q19 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 19,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Which of the following is not a tax?",
+  "options": [
+   "MAT",
+   "GST",
+   "VAT",
+   "SAT"
+  ],
+  "answerIndex": 3,
+  "explanation": "SAT is the Securities Appellate Tribunal, which hears appeals against SEBI orders; it is not a tax.\n\nMAT is Minimum Alternate Tax on companies, GST is Goods and Services Tax, and VAT is Value Added Tax.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q20 · PYQ APPSC G1 2018 (Screening 2019)",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 20,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Assertion (A): Goods and Services Tax (GST) introduced in 2017 is non-inflationary. Reason (R): GST system avoids tax-on-tax.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A (official key). GST allows input tax credit at every stage, removing the cascading (tax-on-tax) effect, so it is considered non-inflationary in the long run.\n\nGST came into force on 1 July 2017 under the 101st Amendment Act, 2016.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q21 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 21,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Assertion (A): Tax reforms directed towards a simple tax system will result in positive productivity gains. Reason (R): They boost GDP growth and employment growth by removing deadweight costs and reduce distortions in resource allocation.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both are true and R explains A. A simple tax system lowers compliance costs and distortions (deadweight loss), so resources move to their most productive uses.\n\nExamples: GST 2.0 slabs, the corporate tax cut to 22 per cent (2019) and the new Income-tax Act, 2025 (from 1 April 2026).",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q22 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 22,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Which of the following statement(s) is/are incorrect regarding the GST Council (GSTC)? I. The GST Council is a constitutional body established under Article 269A of the Indian Constitution. II. The GST Council is responsible for making recommendations on issues related to the Goods and Services Tax. III. Every state does not have an equal vote in the GST Council. IV. Decisions of the GST Council require a three-fourths majority of the weighted votes of the members present and voting.",
+  "options": [
+   "I and IV",
+   "I and III",
+   "II and III",
+   "Only IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "I and III are incorrect. The GST Council is under Article 279A (Article 269A deals with IGST on inter-State supply). All States together have two-thirds weight, shared equally, so every State has an equal vote.\n\nII and IV are correct: the Centre has one-third weight and decisions need three-fourths of weighted votes. The Union Finance Minister chairs the Council.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q23 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 23,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "There is no GST on which of the following? i. Petrol and Diesel ii. Liquor iii. Electricity supply to consumers iv. Services of Charitable entities",
+  "options": [
+   "i, ii only",
+   "i, ii, iii only",
+   "i, ii, iv only",
+   "i, ii, iii and iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "Alcoholic liquor for human consumption is outside GST by the Constitution. Five petroleum products (crude, petrol, diesel, ATF, natural gas) are not yet taxed under GST, and electricity is outside GST.\n\nServices of charitable entities are exempt only for specified activities, not wholly outside GST (standard key).",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q24 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 24,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit6-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Consider the following statements about GST 2.0 effective from 22 September 2025: I. The 12 per cent and 28 per cent slabs were removed. II. The two main slabs are 5 per cent and 18 per cent. III. A special rate of 40 per cent applies to luxury and sin goods. IV. Individual life and health insurance policies now attract 18 per cent GST. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. It says insurance now attracts 18 per cent. In fact, individual life and health insurance policies were exempted from GST under GST 2.0.\n\nStatements I, II and III are correct. Small cars, buses and trucks moved from 28 to 18 per cent; most medicines to 5 per cent or nil.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q25 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 25,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Match the following constitutional provisions with GST features: List-I a. Article 246A b. Article 269A c. Article 279A d. 101st Amendment Act List-II i. GST Council ii. Concurrent power of Parliament and States to levy GST iii. Introduced GST in 2016 iv. IGST on inter-State supply",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Article 246A gives both levels the power to tax supply. Article 269A covers IGST, which the Centre levies and shares. Article 279A creates the GST Council — G2 Mains 2025 Q14 used 269A as a trap.\n\nGST was first proposed by the Kelkar Task Force (2004); Assam was the first State to ratify the Bill.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q26 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 26,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Which of the following taxes were subsumed in GST? I. Central excise duty (on most goods) II. Service tax III. Stamp duty IV. Octroi and entry tax Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and IV only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III should not be included. Stamp duty on property transactions remains a State levy outside GST.\n\nGST subsumed central excise, service tax, VAT, CST, entry tax, octroi, luxury tax and entertainment tax (except by local bodies).",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q27 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 27,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit6-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Consider the following statements: I. The Income-tax Act, 2025 replaced the Income-tax Act, 1961 from 1 April 2026. II. Under the new regime there is no income tax up to an income of ₹12 lakh. III. The base corporate tax rate was cut to 22 per cent in September 2019. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three are correct. The new Act uses simpler language and a \"tax year\" concept. The ₹12 lakh limit (₹12.75 lakh for salaried with standard deduction) came from Budget 2025-26.\n\nNew manufacturing companies got 15 per cent. Share of direct taxes in total taxes rose to 58.8 per cent in FY25.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q28 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 28,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit6-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Match the following tax terms: List-I a. Impact of a tax b. Incidence of a tax c. Laffer curve d. Tax buoyancy List-II i. Higher rates beyond a point reduce revenue ii. Response of tax revenue to GDP including policy changes iii. Person who finally bears the tax iv. Person on whom the tax is legally imposed",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "For an indirect tax, the impact is on the seller but the incidence shifts to the buyer. Tax elasticity measures the response without policy changes.\n\nThe Laffer curve was popularised by Arthur Laffer in supply-side economics.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q29 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 29,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit6-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Which one of the following is a direct tax levied by the State Governments?",
+  "options": [
+   "Corporation tax",
+   "Customs duty",
+   "Professional tax",
+   "Securities Transaction Tax"
+  ],
+  "answerIndex": 2,
+  "explanation": "Professional tax (Article 276) is a direct tax levied by States, capped at ₹2,500 per person per year.\n\nCorporation tax, customs and STT are Union taxes. Agricultural income can be taxed only by States.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q30 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 30,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit6-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.2 Taxation and GST",
+  "subtopic": "Taxation and GST",
+  "unit": null,
+  "question": "Consider the following statements: I. Cesses and surcharges are shared with the States through the divisible pool. II. A fine imposed by a court is a tax. III. Ad valorem means \"according to value\". Which of the above statements are correct?",
+  "options": [
+   "I and III only",
+   "II and III only",
+   "III only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement I is wrong: cesses and surcharges are kept wholly by the Centre. Statement II is wrong: a fine is a penalty and a fee is a charge for a service; neither is a tax, and both are non-tax revenue.\n\nOnly statement III is correct. An ad valorem tax is levied as a percentage of value, unlike a specific tax per unit.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q31 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.2 Taxation and GST",
+   "chapterNo": 2,
+   "part": "Taxation and GST",
+   "no": 31,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit6-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Annual Financial Statement (Budget) is presented under Article",
+  "options": [
+   "110",
+   "112",
+   "114",
+   "266"
+  ],
+  "answerIndex": 1,
+  "explanation": "Article 114 covers the Appropriation Bill.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Vote on account is provided under Article",
+  "options": [
+   "116",
+   "112",
+   "117",
+   "267"
+  ],
+  "answerIndex": 0,
+  "explanation": "It allows spending for part of the year before the Budget is passed.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q33 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 33,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Railway Budget was merged with the Union Budget in",
+  "options": [
+   "2001",
+   "2014",
+   "2020",
+   "2017"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Budget date also moved to 1 February from 2017.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q34 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 34,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Primary deficit is equal to",
+  "options": [
+   "Revenue deficit minus interest payments",
+   "Fiscal deficit minus interest payments",
+   "Fiscal deficit minus revenue deficit",
+   "Revenue receipts minus revenue expenditure"
+  ],
+  "answerIndex": 1,
+  "explanation": "Budget 2026-27 puts the primary deficit at 0.7 per cent of GDP.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q35 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 35,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The FRBM Act was enacted in",
+  "options": [
+   "1997",
+   "2008",
+   "2017",
+   "2003"
+  ],
+  "answerIndex": 3,
+  "explanation": "It came into force in 2004.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Ad hoc treasury bills (automatic monetisation) were phased out in",
+  "options": [
+   "1997",
+   "1991",
+   "2003",
+   "2016"
+  ],
+  "answerIndex": 0,
+  "explanation": "This ended the RBI's automatic financing of the deficit.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Outcome budgeting was introduced in India in",
+  "options": [
+   "1987-88",
+   "1968-69",
+   "2005-06",
+   "2017-18"
+  ],
+  "answerIndex": 2,
+  "explanation": "Gender budgeting also began in 2005-06.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Zero-based budgeting was first used in",
+  "options": [
+   "UK",
+   "India",
+   "USA",
+   "France"
+  ],
+  "answerIndex": 2,
+  "explanation": "Peter Pyhrr used it at Texas Instruments in the 1970s.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Centre's new fiscal anchor is a debt-to-GDP ratio of",
+  "options": [
+   "40 per cent by 2025-26",
+   "60 per cent by 2030-31",
+   "3 per cent by 2026-27",
+   "50 ± 1 per cent by 2030-31"
+  ],
+  "answerIndex": 3,
+  "explanation": "Central debt is 55.6 per cent of GDP in BE 2026-27.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Capital expenditure in the Union Budget 2026-27 is",
+  "options": [
+   "₹12.2 lakh crore",
+   "₹11.1 lakh crore",
+   "₹17.1 lakh crore",
+   "₹14.04 lakh crore"
+  ],
+  "answerIndex": 0,
+  "explanation": "₹17.1 lakh crore is effective capex; ₹14.04 lakh crore is interest.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Gross market borrowing in the Union Budget 2026-27 is",
+  "options": [
+   "₹11.7 lakh crore",
+   "₹17.2 lakh crore",
+   "₹14.8 lakh crore",
+   "₹24.0 lakh crore"
+  ],
+  "answerIndex": 1,
+  "explanation": "Net market borrowing is ₹11.7 lakh crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "SASCI gives States 50-year interest-free loans for",
+  "options": [
+   "Capital investment",
+   "Salaries",
+   "Pensions",
+   "Food subsidy"
+  ],
+  "answerIndex": 0,
+  "explanation": "SASCI = Special Assistance to States for Capital Investment.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A tax whose burden can be shifted to others is",
+  "options": [
+   "A direct tax",
+   "An indirect tax",
+   "A progressive tax",
+   "A wealth tax"
+  ],
+  "answerIndex": 1,
+  "explanation": "GST, customs and excise are indirect taxes.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The response of tax revenue to GDP growth without policy changes is called",
+  "options": [
+   "Tax buoyancy",
+   "Tax incidence",
+   "Tax impact",
+   "Tax elasticity"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tax buoyancy includes the effect of policy changes.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The share of direct taxes in total taxes in FY25 was about",
+  "options": [
+   "35 per cent",
+   "45 per cent",
+   "58.8 per cent",
+   "70 per cent"
+  ],
+  "answerIndex": 2,
+  "explanation": "Income-tax returns rose to 9.2 crore in FY25 (ES 2025-26).",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The base corporate tax rate cut in September 2019 is",
+  "options": [
+   "25 per cent",
+   "30 per cent",
+   "22 per cent",
+   "15 per cent"
+  ],
+  "answerIndex": 2,
+  "explanation": "New manufacturing firms got 15 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Tax Administration Reform Commission (2013) was chaired by",
+  "options": [
+   "Parthasarathi Shome",
+   "Vijay Kelkar",
+   "Raja Chelliah",
+   "Arvind Subramanian"
+  ],
+  "answerIndex": 0,
+  "explanation": "Raja Chelliah chaired the 1991 tax reforms committee.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "GST was introduced by the Constitution Amendment Act number",
+  "options": [
+   "122nd (2014)",
+   "99th (2015)",
+   "103rd (2019)",
+   "101st (2016)"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Bill was the 122nd Amendment Bill; the Act is the 101st.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first country to introduce GST was",
+  "options": [
+   "Canada",
+   "France (1954)",
+   "New Zealand",
+   "Australia"
+  ],
+  "answerIndex": 1,
+  "explanation": "India introduced GST on 1 July 2017.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first State to ratify the GST Constitution Amendment Bill was",
+  "options": [
+   "Bihar",
+   "Assam",
+   "Jharkhand",
+   "Gujarat"
+  ],
+  "answerIndex": 1,
+  "explanation": "Bihar was the second.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "In the GST Council, the weight of the Centre's vote is",
+  "options": [
+   "One-third",
+   "One-half",
+   "Two-thirds",
+   "One-fourth"
+  ],
+  "answerIndex": 0,
+  "explanation": "States together have two-thirds weight.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The quorum of the GST Council is",
+  "options": [
+   "One-third of the members",
+   "Two-thirds of the members",
+   "Three-fourths of the members",
+   "One-half of the members"
+  ],
+  "answerIndex": 3,
+  "explanation": "Decisions need three-fourths of weighted votes.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Under GST 2.0, luxury and sin goods attract a special rate of",
+  "options": [
+   "28 per cent",
+   "18 per cent",
+   "40 per cent",
+   "50 per cent"
+  ],
+  "answerIndex": 2,
+  "explanation": "The main slabs are 5 and 18 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "GST 2.0 came into effect on",
+  "options": [
+   "1 July 2025",
+   "22 September 2025",
+   "1 April 2026",
+   "15 August 2025"
+  ],
+  "answerIndex": 1,
+  "explanation": "It removed the 12 and 28 per cent slabs.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The expenditure tax in India was first suggested by",
+  "options": [
+   "K.N. Raj",
+   "Raja Chelliah",
+   "Nicholas Kaldor",
+   "Vijay Kelkar"
+  ],
+  "answerIndex": 2,
+  "explanation": "K.N. Raj suggested an agricultural holding tax.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "BEPS, a project against tax avoidance by multinationals, is run by",
+  "options": [
+   "IMF",
+   "WTO",
+   "World Bank",
+   "OECD"
+  ],
+  "answerIndex": 3,
+  "explanation": "BEPS = Base Erosion and Profit Shifting.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit6-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "6.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Agricultural income can be taxed only by",
+  "options": [
+   "State Governments",
+   "Union Government",
+   "Local bodies",
+   "GST Council"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is exempt from central income tax.",
+  "source": "YUDDAM 2027 Economy QB · Unit 6 Public Finance and GST · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 6 · Public Finance and GST",
+   "chapter": "6.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

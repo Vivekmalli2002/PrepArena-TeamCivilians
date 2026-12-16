@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "QB-economy-unit7-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "What was the primary reason for the current account surplus in Q4:2023-24?",
+  "options": [
+   "Increase in merchandise exports",
+   "Surge in services exports",
+   "Decrease in imports",
+   "Higher remittances"
+  ],
+  "answerIndex": 1,
+  "explanation": "India had a current account surplus of about $5.7 billion (0.6 per cent of GDP) in January–March 2024, mainly because net services exports (IT, business services) surged, while the goods trade deficit narrowed.\n\nRemittances were high but steady; the swing came from services. Other surplus years: 2001-02 to 2003-04 and 2020-21.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q1 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Which among the following statements is correct?",
+  "options": [
+   "Balance of payments includes current account and capital account",
+   "Balance of payments includes only capital account",
+   "Balance of payments includes only current account",
+   "Balance of payments includes only export and import account"
+  ],
+  "answerIndex": 0,
+  "explanation": "BoP records all transactions with the rest of the world: the current account (goods, services, income, transfers) and the capital account (FDI, FPI, loans, NRI deposits), with reserve changes balancing them.\n\nExports and imports of goods alone make up the balance of trade, which is only a part of the current account.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q2 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Assertion (A): Devaluation will lead to improvement in balance of trade. Reason (R): Devaluation will lead to increase in price of exports.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 2,
+  "explanation": "A is true but R is false. Devaluation makes exports cheaper for foreigners and imports dearer at home, which improves the trade balance if demand is elastic (Marshall–Lerner condition).\n\nThe improvement may come only after a lag — first the trade balance worsens, then it improves (J-curve).",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q3 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Which of the following statements is False?",
+  "options": [
+   "Exchange rate is the rate at which the currency of one country exchanges for the currency of another country",
+   "A direct quote is the price of one unit of domestic currency expressed in foreign currency",
+   "An exchange rate regime is the system by which a country manages its currency with respect to foreign currencies",
+   "There are two major types of exchange rate regime: floating exchange rate and fixed exchange rate"
+  ],
+  "answerIndex": 1,
+  "explanation": "Option 2 is false. A direct quote gives the price of one unit of foreign currency in domestic currency (e.g. ₹88 = $1); the form in option 2 is an indirect quote.\n\nIndia follows a managed float: the rate is market-determined, but RBI intervenes to curb volatility.\n\n(Options rebuilt from the official paper; standard key.)",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q4 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Which of the following mechanisms is NOT primarily followed by the Reserve Bank of India (RBI) to manage exchange rate volatility?",
+  "options": [
+   "Use of foreign exchange reserves",
+   "Fiscal policy adjustments",
+   "Market intervention",
+   "Forward and swap operations"
+  ],
+  "answerIndex": 1,
+  "explanation": "Fiscal policy (taxes and spending) is set by the Finance Ministry, not RBI, so it is not an RBI tool for exchange-rate volatility.\n\nRBI uses its reserves to buy or sell dollars in spot and forward markets, buy-sell swaps and, at times, interest rates or NRI deposit incentives. (Options partly rebuilt; standard key.)",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q5 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Which of the following are included in the Reserve Bank of India's Foreign Exchange Reserves? a. Foreign Currency Assets (FCA) b. Gold c. Special Drawing Rights (SDRs) d. Reserve Tranche Position (RTP) in the IMF",
+  "options": [
+   "a and b only",
+   "a, b and c only",
+   "b, c and d only",
+   "a, b, c and d"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four are components. FCA is the largest, followed by gold, SDRs and the reserve tranche position in the IMF.\n\nIndia's reserves were $701.4 billion on 16 January 2026, enough for about 11 months of imports.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q6 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 6,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Special Drawing Rights is the currency of the International Monetary Fund. This is in the form of",
+  "options": [
+   "Paper currency",
+   "Gold",
+   "Silver and gold both",
+   "Book-keeping entry"
+  ],
+  "answerIndex": 3,
+  "explanation": "SDRs (created in 1969) exist only as book-keeping entries in IMF accounts; they are called \"paper gold\".\n\nThe SDR value is based on a basket of five currencies: US dollar, euro, Chinese yuan, Japanese yen and pound sterling.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q7 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Which of the following statements can best be described as having resulted in the recovery of India's external sector?",
+  "options": [
+   "Moderation in India's merchandise export growth in FY24 accompanied by a sharp decline in India's merchandise import growth",
+   "Increasing commodity prices with escalating global demand",
+   "Increase in merchandise exports and imports followed by a decline in net services receipts",
+   "Growth in world output outpacing the world trade volume"
+  ],
+  "answerIndex": 0,
+  "explanation": "In FY24 imports fell faster than exports (cheaper oil and commodities), so the trade deficit narrowed and the current account deficit fell to about 0.7 per cent of GDP.\n\nRising commodity prices and falling services receipts would worsen, not improve, the external position.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q8 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 8,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "What is the significance of the new payment settlement framework introduced by the RBI in the context of the Foreign Trade Policy 2023?",
+  "options": [
+   "It discourages the use of the Indian currency in cross-border trade",
+   "It aims to encourage the use of the Indian currency in cross-border trade",
+   "It eliminates the need for foreign exchange reserves",
+   "It increases transaction costs for exporters"
+  ],
+  "answerIndex": 1,
+  "explanation": "Under the RBI framework of July 2022, trade can be invoiced and settled in rupees through Special Rupee Vostro Accounts; FTP 2023 adopted it to internationalise the rupee.\n\nIt saves conversion costs and dollar dependence; it does not remove the need for reserves.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q9 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "What challenges does India face in managing its oil consumption?",
+  "options": [
+   "Lack of domestic energy demand",
+   "Consistent global oil prices",
+   "Supply chain disruptions and fluctuating global oil prices",
+   "Abundant oil reserves"
+  ],
+  "answerIndex": 2,
+  "explanation": "India imports about 85–88 per cent of its crude oil, so global supply disruptions and price swings hit its import bill, current account and inflation.\n\nThe West Asia oil shock of 2026 pushed India's CPI above 6 per cent in October 2026.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q10 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Consider the following statements about India's balance of payments: I. India usually has a deficit in merchandise trade but a surplus in services trade. II. India is the world's largest recipient of remittances. III. FDI and FPI are recorded in the current account. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. It puts FDI and FPI in the current account. In fact, they are capital account items, together with ECBs, external assistance and NRI deposits.\n\nStatements I and II are correct. Remittances were $135.4 billion in FY25 (about 3.5 per cent of GDP); the CAD was $15 billion (0.8 per cent of GDP) in H1 FY26.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit7-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Which of the following can be used to correct a deficit in the balance of payments? I. Devaluation of the currency II. Export promotion III. Raising domestic interest rates to attract capital IV. Increasing domestic demand through larger fiscal deficits Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV should not be included. Expanding domestic demand raises imports and worsens the BoP; correction needs reduced demand (expenditure-reducing policies).\n\nDevaluation, export promotion, import restriction, higher interest rates and IMF borrowing are standard corrections.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q12 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 12,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit7-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Consider the following statements: I. Devaluation is a decision of the government under a fixed exchange-rate system, while depreciation is caused by market forces. II. India devalued the rupee in 1949, 1966 and 1991. III. The rupee is fully convertible on the capital account. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It says the rupee is fully convertible on the capital account. In fact, the rupee is fully convertible only on the current account (August 1994); capital account convertibility is partial, as advised by the Tarapore Committees (1997, 2006).\n\nStatements I and II are correct. The rupee depreciated about 5.4 per cent against the dollar between April 2025 and mid-January 2026.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q13 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 13,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit7-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.1 Balance of Payments, Exchange Rate and Forex",
+  "subtopic": "Balance of Payments, Exchange Rate and Forex",
+  "unit": null,
+  "question": "Match the following: List-I a. NEER b. REER c. LERMS d. FEMA List-II i. Law of 1999 replacing FERA ii. Trade-weighted nominal exchange rate index iii. Exchange rate index adjusted for relative inflation iv. Dual exchange rate system of March 1992",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "NEER and REER are calculated by RBI against a 40-currency basket; REER adjusts for price differences and shows competitiveness.\n\nLERMS (1992) was followed by a unified market rate in March 1993. FEMA (1999, in force June 2000) replaced FERA (1973).",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q14 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.1 Balance of Payments, Exchange Rate and Forex",
+   "chapterNo": 1,
+   "part": "Balance of Payments, Exchange Rate and Forex",
+   "no": 14,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit7-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "The situation where a country simultaneously imports and exports the same product is called",
+  "options": [
+   "International reciprocal trade",
+   "Internal reciprocal trade",
+   "Factor reversal trade",
+   "Intra-industry trade"
+  ],
+  "answerIndex": 3,
+  "explanation": "Intra-industry trade is two-way trade in similar products of the same industry, for example India both exporting and importing cars or machinery.\n\nIt is explained by product differentiation and economies of scale rather than comparative advantage.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q15 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 15,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "In India, in which year was the Special Economic Zone policy announced?",
+  "options": [
+   "Both 2000 and 2006",
+   "2005 only",
+   "1965",
+   "1991"
+  ],
+  "answerIndex": 0,
+  "explanation": "The official key is \"both 2000 and 2006\": the SEZ policy was announced in the EXIM Policy of April 2000, and the SEZ Act, 2005 came into force with the SEZ Rules in February 2006.\n\nKandla (1965) was Asia's first Export Processing Zone, not an SEZ.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q16 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 16,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Which of the following statement/statements is/are valid regarding the prevailing scenarios and issues in connection with the World Trade Organisation (WTO)? I. The 'Peace Clause' under the Bali Agreement reiterates that developing nations must not exceed the 10% ceiling limit for Public Stockholding schemes initiatives. II. The 'Green Box' prohibits the use of direct payments to producers which are not linked to production decisions. III. The 'Reduction Commitments' are expressed in terms of a \"Total Aggregate Measurement of Support\" which includes all product-specific support and non-product-specific support in one single figure. IV. Any support that would normally be placed in the 'Amber Box', is not to be placed in the 'Blue Box' even if the support mandates farmers to limit production. Select the correct answer using the codes given below:",
+  "options": [
+   "III and IV",
+   "I, II and IV",
+   "Only III",
+   "I and II"
+  ],
+  "answerIndex": 2,
+  "explanation": "Only III is valid. Total AMS combines all product-specific and non-product-specific amber-box support into one figure for reduction commitments.\n\nI is wrong: the Peace Clause (Bali 2013) protects developing countries from disputes even if they breach the 10 per cent de minimis limit for public stockholding. II is wrong: the Green Box allows decoupled direct payments. IV is wrong: amber support that requires farmers to limit production goes into the Blue Box.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q17 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 17,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit7-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Consider the following statements about FDI in India: I. FDI means an investment of 10 per cent or more in the equity of a listed company. II. The Foreign Investment Promotion Board was abolished in 2017. III. Mauritius and Singapore are major FDI sources partly because of Double Taxation Avoidance Agreements. IV. FDI is prohibited in railway infrastructure. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement IV is wrong. It says FDI in railway infrastructure is prohibited. In fact, 100 per cent FDI is allowed in railway infrastructure under the automatic route; only railway operations are reserved.\n\nStatements I, II and III are correct. Prohibited sectors include lottery, gambling, chit funds, Nidhi companies, real estate business, tobacco manufacturing and atomic energy.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q18 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 18,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit7-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "According to the Economic Survey 2023, which of the following correctly describes the trend of Foreign Direct Investment in India?",
+  "options": [
+   "FDI fell because of less participation of the private sector",
+   "Gross FDI inflows increased compared with pre-pandemic levels, while net FDI declined because of repatriation and outward investment",
+   "FDI rose every year without any decline after the telecom reforms",
+   "FDI fell only because of the weak global economy"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Survey noted that gross inflows stayed strong but net FDI fell as foreign investors repatriated profits and Indian firms invested abroad.\n\nES 2025-26: gross FDI inflows grew 16.1 per cent in April–November 2025.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q19 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 19,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit7-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Consider the following statements about India's foreign trade: I. India's total exports of goods and services reached a record of about $825 billion in FY25. II. Foreign Trade Policy 2023 has no end date. III. FTP 2023 aims at exports of $2 trillion by 2030. Which of the above statements are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three are correct. Merchandise exports were $437.7 billion and the merchandise trade deficit $283.5 billion in FY25.\n\nFTP 2023 came into effect on 1 April 2023 and is to be updated as needed.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q20 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 20,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit7-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Match the following trade agreements of India: List-I a. CEPA (2022) b. ECTA (2022) c. TEPA (2024) d. CETA (2025) List-II i. Australia ii. UAE iii. United Kingdom iv. EFTA",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "India signed the CEPA with the UAE and the ECTA with Australia in 2022, the TEPA with EFTA (Switzerland, Norway, Iceland, Liechtenstein) in 2024 and the CETA with the UK in 2025.\n\nThe India–Oman CEPA gives duty-free access to 99.38 per cent of India's exports.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q21 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 21,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit7-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Consider the following statements about WTO boxes: I. Amber Box subsidies distort trade, and developing countries can give up to 10 per cent of the value of production as de minimis support. II. Green Box subsidies cause no or minimal trade distortion. III. Blue Box subsidies are amber support linked to programmes that limit production. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three are correct. MSP-based procurement and input subsidies are counted in the amber box. The Peace Clause (Bali 2013) protects India's public stockholding for food security.\n\nThe WTO (1 January 1995, Geneva) came out of the Uruguay Round; India is a founder member.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q22 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 22,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit7-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Match the following organisations with their headquarters: List-I a. Asian Development Bank b. AIIB c. New Development Bank d. Bank for International Settlements List-II i. Shanghai ii. Manila iii. Basel iv. Beijing",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "ADB (1966) is in Manila and AIIB (2016) in Beijing, where India is the second-largest shareholder. The BRICS New Development Bank (2015) is in Shanghai and is headed by Dilma Rousseff.\n\nBIS (1930, Basel) is the \"central bank of central banks\". The IMF and World Bank are in Washington DC.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q23 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 23,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit7-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Which of the following belong to the World Bank Group? I. IBRD II. IDA III. IFC IV. IMF Select the correct answer using the codes given below:",
+  "options": [
+   "I, III and IV only",
+   "I, II and III only",
+   "II and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV should not be included. The IMF is a separate Bretton Woods institution that deals with BoP and monetary stability.\n\nThe World Bank Group has five members: IBRD, IDA (soft loans), IFC (private sector), MIGA (investment guarantees) and ICSID (dispute settlement).",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q24 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 24,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit7-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+  "subtopic": "FDI, Foreign Trade, WTO and International Bodies",
+  "unit": null,
+  "question": "Consider the following statements about FDI and FPI: I. FPI is generally more volatile than FDI. II. FPIs register with SEBI. III. Masala bonds are dollar-denominated bonds issued abroad by Indian companies. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It calls masala bonds dollar-denominated. In fact, masala bonds are rupee-denominated bonds issued abroad, so the foreign investor bears the currency risk; IFC issued the first in 2014.\n\nStatements I and II are correct. FPI (\"hot money\") can leave quickly, unlike FDI with long-term management interest.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q25 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.2 FDI, Foreign Trade, WTO and International Bodies",
+   "chapterNo": 2,
+   "part": "FDI, Foreign Trade, WTO and International Bodies",
+   "no": 25,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit7-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The balance of trade covers",
+  "options": [
+   "Exports and imports of goods only",
+   "Goods and services",
+   "Goods, services and transfers",
+   "All current and capital transactions"
+  ],
+  "answerIndex": 0,
+  "explanation": "BoP is the wider record of all transactions.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q26 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 26,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Remittances from Indians abroad are recorded under",
+  "options": [
+   "Capital account",
+   "Primary income",
+   "Reserve changes",
+   "Secondary income in the current account"
+  ],
+  "answerIndex": 3,
+  "explanation": "Interest and dividends are primary income.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q27 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 27,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's remittance receipts in FY25 were about",
+  "options": [
+   "$85 billion",
+   "$135 billion",
+   "$65 billion",
+   "$200 billion"
+  ],
+  "answerIndex": 1,
+  "explanation": "India is the world's largest recipient (about 3.5 per cent of GDP).",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q28 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 28,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Devaluation of a currency makes",
+  "options": [
+   "Exports dearer and imports cheaper",
+   "Both exports and imports cheaper",
+   "Exports cheaper and imports dearer",
+   "Both exports and imports dearer"
+  ],
+  "answerIndex": 2,
+  "explanation": "The trade balance improves if demand is elastic (Marshall–Lerner).",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q29 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 29,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India devalued the rupee in",
+  "options": [
+   "1949, 1966 and 1991",
+   "1947, 1971 and 1991",
+   "1966, 1981 and 1993",
+   "1949, 1975 and 2001"
+  ],
+  "answerIndex": 0,
+  "explanation": "Since 1993 the rate has been market-determined (managed float).",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q30 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 30,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Capital account convertibility in India was studied by the",
+  "options": [
+   "Rangarajan Committee",
+   "Malhotra Committee",
+   "Chelliah Committee",
+   "Tarapore Committee"
+  ],
+  "answerIndex": 3,
+  "explanation": "The committees reported in 1997 and 2006.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q31 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 31,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The largest component of India's forex reserves is",
+  "options": [
+   "Gold",
+   "SDRs",
+   "Reserve tranche position",
+   "Foreign currency assets"
+  ],
+  "answerIndex": 3,
+  "explanation": "FCA was about $580 billion in December 2026.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "An investment of less than 10 per cent in a listed company's equity is treated as",
+  "options": [
+   "FDI",
+   "FPI",
+   "ECB",
+   "ODI"
+  ],
+  "answerIndex": 1,
+  "explanation": "FDI means 10 per cent or more.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q33 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 33,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "FDI in which the foreign firm builds new facilities from scratch is called",
+  "options": [
+   "Brownfield investment",
+   "Portfolio investment",
+   "Greenfield investment",
+   "Round-tripping"
+  ],
+  "answerIndex": 2,
+  "explanation": "Brownfield FDI buys or leases existing facilities.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q34 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 34,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which sector is prohibited for FDI in India?",
+  "options": [
+   "Lottery business",
+   "Railway infrastructure",
+   "Insurance",
+   "Defence manufacturing"
+  ],
+  "answerIndex": 0,
+  "explanation": "Other prohibited sectors include gambling, chit funds, Nidhi companies and atomic energy.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q35 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 35,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first masala bond was issued in 2014 by",
+  "options": [
+   "HDFC",
+   "IFC (World Bank Group)",
+   "NTPC",
+   "RBI"
+  ],
+  "answerIndex": 1,
+  "explanation": "Masala bonds are rupee-denominated bonds issued abroad.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's merchandise exports in FY25 were about",
+  "options": [
+   "$825.3 billion",
+   "$283.5 billion",
+   "$437.7 billion",
+   "$387 billion"
+  ],
+  "answerIndex": 2,
+  "explanation": "$825.3 billion was total goods and services exports.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The export target of Foreign Trade Policy 2023 is",
+  "options": [
+   "$2 trillion by 2030",
+   "$1 trillion by 2025",
+   "$5 trillion by 2047",
+   "$500 billion by 2027"
+  ],
+  "answerIndex": 0,
+  "explanation": "FTP 2023 has no end date.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The WTO came into existence on",
+  "options": [
+   "1 January 1948",
+   "15 April 1994",
+   "1 January 2001",
+   "1 January 1995"
+  ],
+  "answerIndex": 3,
+  "explanation": "It replaced GATT (1947) after the Uruguay Round.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The first Director-General of the WTO was",
+  "options": [
+   "Arthur Dunkel",
+   "Peter Sutherland",
+   "Renato Ruggiero",
+   "Pascal Lamy"
+  ],
+  "answerIndex": 1,
+  "explanation": "Arthur Dunkel was the last GATT DG (Dunkel Draft).",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Trade-distorting farm subsidies under the WTO are placed in the",
+  "options": [
+   "Amber Box",
+   "Green Box",
+   "Blue Box",
+   "Red Box"
+  ],
+  "answerIndex": 0,
+  "explanation": "Developing countries' de minimis limit is 10 per cent of production value.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The IMF and the World Bank were created at the",
+  "options": [
+   "Havana Conference (1948)",
+   "Paris Peace Conference (1919)",
+   "Bretton Woods Conference (1944)",
+   "San Francisco Conference (1945)"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both are headquartered in Washington DC.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The arm of the World Bank Group that gives soft loans to poor countries is",
+  "options": [
+   "IBRD",
+   "IFC",
+   "MIGA",
+   "IDA"
+  ],
+  "answerIndex": 3,
+  "explanation": "IFC lends to the private sector.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The SDR basket consists of the dollar, euro, yuan, yen and",
+  "options": [
+   "Swiss franc",
+   "Indian rupee",
+   "Pound sterling",
+   "Canadian dollar"
+  ],
+  "answerIndex": 2,
+  "explanation": "SDRs were created by the IMF in 1969.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The \"central bank of central banks\" is",
+  "options": [
+   "IMF",
+   "Bank for International Settlements",
+   "World Bank",
+   "Federal Reserve"
+  ],
+  "answerIndex": 1,
+  "explanation": "BIS was set up in 1930 at Basel.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The World Investment Report is published by",
+  "options": [
+   "World Bank",
+   "IMF",
+   "WTO",
+   "UNCTAD"
+  ],
+  "answerIndex": 3,
+  "explanation": "UNCTAD (1964) is headquartered in Geneva.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Asia's first Export Processing Zone was set up at",
+  "options": [
+   "Kandla (1965)",
+   "Santacruz (1973)",
+   "Falta (1984)",
+   "Visakhapatnam (1989)"
+  ],
+  "answerIndex": 0,
+  "explanation": "SEZs first came in the EXIM Policy 2000.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The term \"BRIC\" was coined by",
+  "options": [
+   "Joseph Stiglitz",
+   "Jim O'Neill",
+   "Paul Krugman",
+   "Christine Lagarde"
+  ],
+  "answerIndex": 1,
+  "explanation": "He coined it in 2001 at Goldman Sachs.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The African Union became a permanent member of the G20 at the",
+  "options": [
+   "New Delhi Summit (2023)",
+   "Bali Summit (2022)",
+   "Rio Summit (2024)",
+   "Osaka Summit (2019)"
+  ],
+  "answerIndex": 0,
+  "explanation": "India held the G20 presidency in 2023.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit7-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "7.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The headquarters of SAARC is at",
+  "options": [
+   "Dhaka",
+   "Colombo",
+   "Kathmandu",
+   "New Delhi"
+  ],
+  "answerIndex": 2,
+  "explanation": "BIMSTEC is headquartered at Dhaka.",
+  "source": "YUDDAM 2027 Economy QB · Unit 7 External Sector · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 7 · External Sector",
+   "chapter": "7.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

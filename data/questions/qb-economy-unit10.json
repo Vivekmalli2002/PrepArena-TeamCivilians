@@ -1,0 +1,1872 @@
+[
+ {
+  "id": "QB-economy-unit10-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Which of the following statement/statements is/are valid regarding the socio-economic status of Andhra Pradesh? I. Andhra Pradesh won the Best State Award of ICAR – National Research Centre for Banana (NRCB) for export promotion. II. Andhra Pradesh GSDP growth rate has been registering a decline in recent times owing to repeated lower returns in certain sub-sectors of the Service Sector. III. For the FY 2024-25, the Revenue Deficit is budgeted higher than the Fiscal Deficit in terms of percentage of Andhra Pradesh GSDP. IV. The technology used by the Government of Andhra Pradesh while conducting resurvey of landholdings is referred to as 'Continuously Operating Reference Stations (CORS)' technology. Select the correct answer using the codes given below:",
+  "options": [
+   "I and IV",
+   "II and III",
+   "II, III and IV",
+   "Only II"
+  ],
+  "answerIndex": 0,
+  "explanation": "I and IV are valid. AP, the largest banana exporter (Anantapur, Kadapa), got the NRCB award. The land resurvey uses CORS-based DGPS and drones.\n\nII is wrong: AP's GSDP growth has been high (9.88 per cent real in 2025-26). III is wrong: by definition the fiscal deficit is larger than the revenue deficit unless capital spending is negative.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q1 · PYQ APPSC G1 2024",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Statement A: In AP, capital expenditure constituted less than 15 per cent of the total Government expenditure during 2016–21. Statement B: Capital expenditure reflects the State's commitment towards infrastructure creation.",
+  "options": [
+   "A is true, but B is false",
+   "A is false, but B is true",
+   "Both A and B are true",
+   "Both A and B are false"
+  ],
+  "answerIndex": 2,
+  "explanation": "Both are true. AP's capital expenditure stayed at about 10–12 per cent of total spending in 2016–21, below the all-States average, because revenue spending on salaries, interest and welfare was high.\n\nCapital outlay rose to ₹33,135 crore in 2025-26 RE and about ₹48,698 crore in BE 2026-27 (up about 47 per cent).",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q2 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "As per the second advance estimates of the National Statistical Office (NSO), MoSPI, what is the sector-wise contribution of GVA at current prices for the year 2022-23 for Andhra Pradesh?",
+  "options": [
+   "Agriculture 36.19%, Industry 23.36% and Services 40.45%",
+   "Agriculture 23.36%, Industry 30.19% and Services 46.45%",
+   "Agriculture 40.45%, Industry 23.36% and Services 36.19%",
+   "Agriculture 26.19%, Industry 33.36% and Services 40.45%"
+  ],
+  "answerIndex": 0,
+  "explanation": "AP's agriculture share (about 36 per cent in 2022-23) is about double India's; services were about 40 per cent and industry about 23 per cent.\n\nLatest (SES 2025-26): agriculture about 33 per cent, industry about 24 per cent and services about 43 per cent. (Options partly rebuilt; standard key.)",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q3 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Which international funding agencies committed to fund the Amaravati Capital City Phase-I Development in Andhra Pradesh?",
+  "options": [
+   "World Bank and IMF",
+   "World Bank and Asian Development Bank",
+   "World Bank and JICA",
+   "World Bank and European Commission"
+  ],
+  "answerIndex": 1,
+  "explanation": "The World Bank and ADB jointly fund about ₹15,000 crore (about $1.6 billion) for Amaravati Phase I, as promised in the Union Budget 2024-25.\n\nThe IMF does not fund projects; it supports balance of payments.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q4 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Which external funding agency is supporting the Andhra Pradesh Integrated Irrigation and Agriculture Transformation Project (APIIATP)?",
+  "options": [
+   "World Bank",
+   "Asian Infrastructure Investment Bank",
+   "Asian Development Bank",
+   "European Commission"
+  ],
+  "answerIndex": 0,
+  "explanation": "APIIATP is a World Bank project (about $172 million, approved 2018). It revives minor irrigation tanks and promotes climate-resilient farming in drought-prone districts of Rayalaseema and Prakasam.\n\nADB funds the Visakhapatnam–Chennai Industrial Corridor ($840 million programme), and AIIB funds AP rural roads and urban water supply projects.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q5 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Consider the following statements about Andhra Pradesh according to the Socio-Economic Survey 2025-26: I. GSDP at current prices in 2025-26 is about ₹17.62 lakh crore. II. Real GSDP growth in 2025-26 is about 9.88 per cent, higher than India's. III. Per capita income in 2025-26 is ₹2,94,507. IV. Industry has the largest share in AP's GVA. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement IV is wrong. It gives industry the largest share. In fact, services have the largest share (about 43 per cent), then agriculture and allied (about 33 per cent), and industry (about 24 per cent).\n\nStatements I, II and III are correct. Nominal growth was 10.75 per cent; India's per capita income (old series) was ₹2,19,575.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q6 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 6,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Arrange the following sectors of Andhra Pradesh according to their real GVA growth in 2025-26 in decreasing order: I. Fishing and aquaculture II. Construction III. Manufacturing IV. Livestock Select the correct answer using the codes given below:",
+  "options": [
+   "II – I – III – IV",
+   "I – II – IV – III",
+   "II – I – IV – III",
+   "I – II – III – IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "SES 2025-26: fishing and aquaculture 17.69 per cent, construction 14.18 per cent, manufacturing 7.03 per cent and livestock 5.15 per cent.\n\nFishing and aquaculture is the largest sub-sector of AP's agriculture GVA (₹90,673 crore at constant prices).",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q7 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 7,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Consider the following statements about the profile of Andhra Pradesh: I. AP has 28 districts after the creation of Polavaram and Markapuram districts. II. AP has the 3rd longest coastline in India. III. As per Census 2011, AP's sex ratio is lower than the national average. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It says AP's sex ratio is below the national average. In fact, AP's sex ratio (997) is well above India's (943).\n\nStatements I and II are correct. Districts rose from 13 (2014) to 26 (April 2022) to 28. The coastline is 1,053 km, after Gujarat and Tamil Nadu. AP is the 8th largest State by area (1,62,970 sq km).",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q8 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 8,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Consider the following statements about the Swarna Andhra @2047 Vision: I. It was launched on 13 December 2024. II. It has ten guiding principles, including Zero Poverty and water security. III. Its P4 model stands for Public-Private-People Partnership. IV. It plans for most of the required investment to come from the public sector. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. It says most investment will be public. In fact, of the ₹40.43 lakh crore needed till 2028-29, about 77 per cent is expected from the private sector and 23 per cent from the public sector.\n\nStatements I, II and III are correct. Under P4, Margadarsis (well-off citizens) adopt Bangaru Kutumbam (poor families). The vision targets a GSDP of ₹308 lakh crore (about $2.4 trillion) by 2047-48.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q9 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 9,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Consider the following statements about the AP Budget 2026-27: I. It was presented by Finance Minister Payyavula Keshav on 14 February 2026. II. Its total outlay is about ₹3.32 lakh crore. III. The fiscal deficit is estimated at about 3.84 per cent of GSDP. IV. The revenue deficit is estimated to be higher than the fiscal deficit. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. It puts the revenue deficit above the fiscal deficit. In fact, the revenue deficit is ₹22,002 crore (1.11 per cent of GSDP) and the fiscal deficit ₹75,868 crore (3.84 per cent).\n\nStatements I, II and III are correct. The fiscal deficit fell from 5.11 per cent in 2024-25. ₹6,000 crore was given for Amaravati.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q10 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 10,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Consider the following statements about AP's State finances according to SES 2025-26: I. GST is the largest component of AP's own tax revenue. II. Mines and minerals give the largest share of own non-tax revenue. III. AP's outstanding debt is about 36 per cent of GSDP. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three are correct. GST is about 40 per cent and State excise about 24 per cent of own tax revenue; mines and minerals are about 37 per cent of non-tax revenue.\n\nOutstanding debt is ₹6.35 lakh crore (36.04 per cent of GSDP, 2025-26 RE); interest payments are ₹37,233 crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Match the following externally aided projects in AP with their funding agencies: List-I a. Amaravati Capital Phase I b. Visakhapatnam–Chennai Industrial Corridor c. AP Integrated Irrigation and Agriculture Transformation Project d. Green Energy Corridor List-II i. World Bank ii. KfW (Germany) iii. World Bank and ADB iv. ADB",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iv, b-ii, c-i, d-iii",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "answerIndex": 3,
+  "explanation": "Amaravati Phase I (about ₹15,000 crore) is jointly funded by the World Bank and ADB. ADB supports VCIC with an $840 million programme.\n\nAPIIATP is a World Bank project (G2 Mains 2025 Q6), and KfW funds the Green Energy Corridor for transmitting renewable power.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q12 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 12,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit10-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+  "subtopic": "AP Economic Profile, GSDP, Finances and Vision 2047",
+  "unit": null,
+  "question": "Which of the following are the three economic regions planned under the Swarna Andhra @2047 Vision?",
+  "options": [
+   "Visakhapatnam, Kurnool and Kadapa",
+   "Amaravati, Nellore and Anantapur",
+   "Visakhapatnam, Amaravati and Tirupati",
+   "Kakinada, Amaravati and Kurnool"
+  ],
+  "answerIndex": 2,
+  "explanation": "The three regions are Visakhapatnam, Amaravati and Tirupati. The Visakhapatnam Economic Region plan (13 November 2025) was prepared with NITI Aayog and targets a $750–800 billion economy by 2047.\n\nThe 2019–24 \"three capitals\" plan (Visakhapatnam, Amaravati, Kurnool) was dropped in 2024.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q13 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.1 AP Economic Profile, GSDP, Finances and Vision 2047",
+   "chapterNo": 1,
+   "part": "AP Economic Profile, GSDP, Finances and Vision 2047",
+   "no": 13,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit10-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Part V of the Andhra Pradesh Reorganisation Act deals with",
+  "options": [
+   "Authorisation of Expenditure and Distribution of Revenues",
+   "Apportionment of Assets and Liabilities",
+   "Management and Development of Water Resources",
+   "Infrastructure and Special Economic Measures"
+  ],
+  "answerIndex": 0,
+  "explanation": "Part V (Sections 44–46) covers authorisation of expenditure and distribution of revenues, including the special development package for backward areas.\n\nPart VI is assets and liabilities (mostly population ratio 58.32 : 41.68), Part IX water resources and Part X infrastructure and special economic measures.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q14 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 14,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Polavaram Project is a",
+  "options": [
+   "National Project",
+   "State Project",
+   "Inter-State Project of Telangana",
+   "Private Project"
+  ],
+  "answerIndex": 0,
+  "explanation": "Section 90 of the AP Reorganisation Act declared the Polavaram Irrigation Project a national project. The Centre was to execute it and obtain all clearances.\n\nSeven mandals of Khammam district were transferred to AP by an Ordinance in 2014 for the project.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q15 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 15,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "How many Schedules are there in the Andhra Pradesh Reorganisation Act?",
+  "options": [
+   "13 Schedules",
+   "12 Schedules",
+   "10 Schedules",
+   "15 Schedules"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Act has 12 Parts, 108 sections and 13 Schedules. The Thirteenth Schedule lists the education and infrastructure commitments to AP.\n\nIt is Act No. 6 of 2014; the President gave assent on 1 March 2014 and the appointed day was 2 June 2014.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q16 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 16,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "The Apex Council of Godavari and Krishna river water resources and their management consists of",
+  "options": [
+   "Minister of Water Resources, Government of India as chairperson and Chief Ministers of Andhra Pradesh and Telangana as members",
+   "Chief Justice of India as chairperson and Governors of both States as members",
+   "Prime Minister as chairperson and Water Resources Ministers of both States as members",
+   "Chairman of the Central Water Commission as chairperson and Chief Secretaries of both States as members"
+  ],
+  "answerIndex": 0,
+  "explanation": "Under Section 84, the Apex Council is chaired by the Union Minister of Jal Shakti (Water Resources), with the Chief Ministers of AP and Telangana as members.\n\nSection 85 created the Godavari River Management Board (HQ Hyderabad) and the Krishna River Management Board (HQ in AP).",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q17 · PYQ APPSC G1 2022",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 17,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "According to the 2014 Reorganisation Act, after the bifurcation of the State, how many revenue divisions are there in Andhra Pradesh?",
+  "options": [
+   "44",
+   "50",
+   "42",
+   "38"
+  ],
+  "answerIndex": 1,
+  "explanation": "The official key was 50 revenue divisions for the 13 districts of residuary AP.\n\nAfter the 2022 reorganisation into 26 districts (now 28), the number of revenue divisions rose to over 75.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q18 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 18,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "After bifurcation, according to the suggestions of NITI Aayog, who has to take the construction responsibility of the Polavaram Project?",
+  "options": [
+   "Central Government",
+   "Central Water Commission",
+   "State Government",
+   "NITI Aayog"
+  ],
+  "answerIndex": 2,
+  "explanation": "Although Section 90 gave execution to the Centre, in 2016 the Centre (on NITI Aayog's advice) let the AP Government execute Polavaram, with the Centre bearing the cost of the irrigation component.\n\nThe Polavaram Project Authority monitors the project.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q19 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 19,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "The recently announced South Coast Railway zone comprises",
+  "options": [
+   "Guntur, Vijayawada and Waltair divisions",
+   "Secunderabad, Guntakal and Guntur divisions",
+   "Vijayawada, Nanded and Guntur divisions",
+   "Guntakal, Guntur and Vijayawada divisions"
+  ],
+  "answerIndex": 3,
+  "explanation": "When announced in February 2019, the South Coast Railway (HQ Visakhapatnam) was to have the Guntakal, Guntur and Vijayawada divisions, plus a new Visakhapatnam division carved from Waltair.\n\nThe new zone fulfils a Thirteenth Schedule commitment of the Reorganisation Act.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q20 · PYQ APPSC G1 2018",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 20,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Match the following Central Institutes established under the A.P. State Reorganisation Act, 2014 with their locations: List-I a. Indian Institute of Technology b. Indian Institute of Management c. All India Institute of Medical Sciences d. Indian Institute of Information Technology List-II i. Visakhapatnam ii. Mangalagiri (Vijayawada region) iii. Kurnool iv. Tirupati",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iii, b-i, c-ii, d-iv",
+   "a-ii, b-i, c-iii, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "IIT Tirupati, IIM Visakhapatnam, AIIMS Mangalagiri, IIITDM Kurnool and the Central Tribal University at Vizianagaram (the paper had a fifth pair).\n\nOthers: NIT Tadepalligudem, IISER Tirupati, Central University of AP (Anantapur) and IIPE Visakhapatnam.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q21 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 21,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Which of the following is not correct regarding the railway project under Central Assistance approved by the Union Cabinet for Amaravati in Andhra Pradesh?",
+  "options": [
+   "The proposed railway line is between Errupalem and Nambur",
+   "The cost of the project is ₹2,245 crore for 57 km",
+   "The line passes through NTR and Guntur Districts in Andhra Pradesh and Khammam District in Telangana",
+   "The proposed timeline of the project is 6 years"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Amaravati new line (Errupalem–Amaravati–Nambur, 57 km, ₹2,245 crore) was approved in October 2024 for completion in 4 years, so the 6-year statement is wrong.\n\nIt includes a 3.2 km bridge across the Krishna and links Amaravati to Hyderabad, Chennai and Kolkata routes.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q22 · PYQ APPSC G2 Mains 2025",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 22,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-economy-unit10-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Consider the following statements about the AP Reorganisation Act, 2014: I. Hyderabad was to be the common capital for not more than 10 years. II. The appointed day was 2 June 2014. III. Special Category Status for AP was provided in Section 46 of the Act. IV. The K.C. Sivaramakrishnan Committee was set up under Section 6 to study options for AP's new capital. Which of the above statements are correct?",
+  "options": [
+   "I, II and IV only",
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. It says SCS was in the Act. In fact, Special Category Status was only promised by PM Manmohan Singh in the Rajya Sabha on 20 February 2014; it was not in the Act. In 2016 the Centre gave a Special Assistance Measure instead.\n\nStatements I, II and IV are correct. The common capital period ended on 2 June 2024.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q23 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 23,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Under Section 46(3) of the AP Reorganisation Act, a backward-area package of ₹50 crore per district per year was given to seven districts. Which of the following is NOT one of them?",
+  "options": [
+   "Anantapur",
+   "Nellore",
+   "Srikakulam",
+   "Kurnool"
+  ],
+  "answerIndex": 1,
+  "explanation": "Nellore was not included. The seven districts were the four Rayalaseema districts (Anantapur, Chittoor, Kadapa, Kurnool) and the three North Coastal districts (Srikakulam, Vizianagaram, Visakhapatnam).\n\nThe package was modelled on the KBK (Odisha) and Bundelkhand packages.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q24 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 24,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Match the following sections of the AP Reorganisation Act with their subjects: List-I a. Section 26 b. Section 84 c. Section 90 d. Section 94 List-II i. Polavaram as a national project ii. Tax incentives and support for the new capital iii. Increase in Assembly seats (AP 225) iv. Apex Council for Godavari and Krishna",
+  "options": [
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iii, b-i, c-iv, d-ii",
+   "a-iii, b-iv, c-i, d-ii",
+   "a-iv, b-i, c-iii, d-ii"
+  ],
+  "answerIndex": 2,
+  "explanation": "Section 26 provides for raising Assembly seats from 175 to 225 in AP (subject to Article 170) — still pending. Section 84 creates the Apex Council and Section 90 declares Polavaram a national project.\n\nSection 94 provides tax incentives (15 per cent additional depreciation and investment allowance) and special support for capital buildings. Section 93 refers to the Thirteenth Schedule.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q25 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 25,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-economy-unit10-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Which of the following Thirteenth Schedule infrastructure commitments to AP have NOT been fulfilled so far? I. Major port at Duggirajupatnam II. Integrated steel plant by SAIL in YSR Kadapa district III. New railway zone for AP Select the correct answer using the codes given below:",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III should not be included. The South Coast Railway zone (HQ Visakhapatnam) was announced in 2019.\n\nThe Duggirajupatnam port was not built (AP is building Ramayapatnam instead), and SAIL did not set up the Kadapa steel plant.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q26 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 26,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit10-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Consider the following statements about representation after bifurcation: I. Andhra Pradesh has 25 Lok Sabha seats. II. Andhra Pradesh has 11 Rajya Sabha seats. III. The Legislative Council of AP has 40 members. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. It gives AP 40 Council members. In fact, the AP Legislative Council has 50 members; Telangana's has 40.\n\nStatements I and II are correct. Telangana has 17 Lok Sabha and 7 Rajya Sabha seats.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q27 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 27,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit10-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.2 AP Reorganisation Act, 2014",
+  "subtopic": "AP Reorganisation Act, 2014",
+  "unit": null,
+  "question": "Arrange the following events relating to the reorganisation of Andhra Pradesh in chronological order: I. President's assent to the AP Reorganisation Act II. Foundation stone of Amaravati III. High Court of AP starts at Amaravati IV. Hyderabad ceases to be the common capital Select the correct answer using the codes given below:",
+  "options": [
+   "I – II – III – IV",
+   "II – I – III – IV",
+   "I – III – II – IV",
+   "II – III – I – IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "President's assent was on 1 March 2014, the Amaravati foundation stone on 22 October 2015, the AP High Court at Amaravati from 1 January 2019, and the end of the common capital on 2 June 2024.\n\nTelangana was formed on 2 June 2014 as the 29th State.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q28 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.2 AP Reorganisation Act, 2014",
+   "chapterNo": 2,
+   "part": "AP Reorganisation Act, 2014",
+   "no": 28,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-economy-unit10-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Andhra Pradesh is the largest State by area at which position?",
+  "options": [
+   "7th",
+   "10th",
+   "5th",
+   "8th"
+  ],
+  "answerIndex": 3,
+  "explanation": "AP's area is 1,62,970 sq km.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q29 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 29,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "AP's coastline according to SES 2025-26 is",
+  "options": [
+   "974 km",
+   "1,053 km",
+   "1,215 km",
+   "850 km"
+  ],
+  "answerIndex": 1,
+  "explanation": "AP has the 3rd longest coastline after Gujarat and Tamil Nadu.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q30 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 30,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "AP's population as per Census 2011 is about",
+  "options": [
+   "4.96 crore",
+   "8.46 crore",
+   "3.5 crore",
+   "6.2 crore"
+  ],
+  "answerIndex": 0,
+  "explanation": "8.46 crore was undivided AP.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q31 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 31,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "AP's literacy rate as per Census 2011 is",
+  "options": [
+   "72.98 per cent",
+   "74.04 per cent",
+   "59.96 per cent",
+   "67.35 per cent"
+  ],
+  "answerIndex": 3,
+  "explanation": "Female literacy is 59.96 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which AP district has the highest urban share and density?",
+  "options": [
+   "NTR",
+   "Guntur",
+   "Visakhapatnam",
+   "Tirupati"
+  ],
+  "answerIndex": 2,
+  "explanation": "Visakhapatnam is 89.69 per cent urban (1,870 per sq km).",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q33 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 33,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "AP's GSDP at current prices in 2025-26 is",
+  "options": [
+   "₹15.91 lakh crore",
+   "₹9.52 lakh crore",
+   "₹17.62 lakh crore",
+   "₹13.17 lakh crore"
+  ],
+  "answerIndex": 2,
+  "explanation": "₹15.91 lakh crore was 2024-25; ₹9.52 lakh crore is at constant prices.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q34 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 34,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The largest sub-sector of AP's agriculture GVA is",
+  "options": [
+   "Crops",
+   "Fishing and aquaculture",
+   "Livestock",
+   "Horticulture"
+  ],
+  "answerIndex": 1,
+  "explanation": "It grew 17.69 per cent in 2025-26.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q35 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 35,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "AP's per capita income in 2014-15 was",
+  "options": [
+   "₹93,903",
+   "₹86,647",
+   "₹1,48,659",
+   "₹2,66,699"
+  ],
+  "answerIndex": 0,
+  "explanation": "₹86,647 was India's; AP's is ₹2,94,507 in 2025-26.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Swarna Andhra @2047 targets a GSDP by 2047-48 of about",
+  "options": [
+   "$1 trillion",
+   "$5 trillion",
+   "$750 billion",
+   "$2.4 trillion"
+  ],
+  "answerIndex": 3,
+  "explanation": "This is about ₹308 lakh crore.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The ten guiding principles of Swarna Andhra @2047 are called",
+  "options": [
+   "Padi Sutralu",
+   "Navaratnalu",
+   "Super Six",
+   "P4"
+  ],
+  "answerIndex": 0,
+  "explanation": "They include Zero Poverty and water security.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Under P4, prosperous citizens who adopt poor families are called",
+  "options": [
+   "Bangaru Kutumbam",
+   "Sachivalayam volunteers",
+   "Mana Mitras",
+   "Margadarsis"
+  ],
+  "answerIndex": 3,
+  "explanation": "The adopted families are called Bangaru Kutumbam.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Mana Mitra is AP's",
+  "options": [
+   "Farmer helpline",
+   "Women's safety app",
+   "WhatsApp governance platform",
+   "Land records portal"
+  ],
+  "answerIndex": 2,
+  "explanation": "It offers 865 services.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The largest component of AP's own tax revenue is",
+  "options": [
+   "State excise",
+   "GST",
+   "Stamps and registration",
+   "Motor vehicles tax"
+  ],
+  "answerIndex": 1,
+  "explanation": "GST is about 40 per cent; excise about 24 per cent.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "AP's fiscal deficit in 2024-25 was",
+  "options": [
+   "5.11 per cent of GSDP",
+   "3.84 per cent of GSDP",
+   "3 per cent of GSDP",
+   "1.11 per cent of GSDP"
+  ],
+  "answerIndex": 0,
+  "explanation": "It is budgeted at 3.84 per cent in 2026-27.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The AP Budget 2026-27 was presented by",
+  "options": [
+   "Buggana Rajendranath",
+   "Yanamala Ramakrishnudu",
+   "N. Chandrababu Naidu",
+   "Payyavula Keshav"
+  ],
+  "answerIndex": 3,
+  "explanation": "It was presented on 14 February 2026.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The AP Reorganisation Act is Act number",
+  "options": [
+   "10 of 2014",
+   "6 of 2013",
+   "6 of 2014",
+   "30 of 2014"
+  ],
+  "answerIndex": 2,
+  "explanation": "The President gave assent on 1 March 2014.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The AP Reorganisation Act has how many sections?",
+  "options": [
+   "13",
+   "108",
+   "96",
+   "120"
+  ],
+  "answerIndex": 1,
+  "explanation": "It has 12 Parts and 13 Schedules.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Telangana became which State of India on 2 June 2014?",
+  "options": [
+   "29th",
+   "28th",
+   "30th",
+   "25th"
+  ],
+  "answerIndex": 0,
+  "explanation": "Residuary AP had 13 districts.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The expert committee on AP's new capital was headed by",
+  "options": [
+   "Sri Krishna",
+   "B.N. Srikrishna",
+   "K.C. Sivaramakrishnan",
+   "Shivraj Patil"
+  ],
+  "answerIndex": 2,
+  "explanation": "It was set up under Section 6 and reported in August 2014.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The High Court of AP at Amaravati started functioning from",
+  "options": [
+   "2 June 2014",
+   "22 October 2015",
+   "2 June 2024",
+   "1 January 2019"
+  ],
+  "answerIndex": 3,
+  "explanation": "The common High Court sat at Hyderabad till then.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q48 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 48,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Assets and liabilities between AP and Telangana were mostly divided in the population ratio of",
+  "options": [
+   "50 : 50",
+   "58.32 : 41.68",
+   "60 : 40",
+   "55 : 45"
+  ],
+  "answerIndex": 1,
+  "explanation": "This is in Part VI of the Act.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q49 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Krishna River Management Board is headquartered in",
+  "options": [
+   "Andhra Pradesh",
+   "Hyderabad",
+   "New Delhi",
+   "Karnataka"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Godavari River Management Board is at Hyderabad.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Under the Thirteenth Schedule, the new major port promised to AP was at",
+  "options": [
+   "Ramayapatnam",
+   "Duggirajupatnam",
+   "Machilipatnam",
+   "Kakinada"
+  ],
+  "answerIndex": 1,
+  "explanation": "It was not built; AP is building Ramayapatnam instead.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The South Coast Railway zone is headquartered at",
+  "options": [
+   "Vijayawada",
+   "Guntur",
+   "Visakhapatnam",
+   "Tirupati"
+  ],
+  "answerIndex": 2,
+  "explanation": "It was announced in 2019.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "NIT under the Thirteenth Schedule was set up at",
+  "options": [
+   "Tirupati",
+   "Kurnool",
+   "Visakhapatnam",
+   "Tadepalligudem"
+  ],
+  "answerIndex": 3,
+  "explanation": "IIT and IISER are at Tirupati.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The foundation stone of Amaravati was laid on",
+  "options": [
+   "2 June 2014",
+   "1 January 2019",
+   "22 October 2015",
+   "14 October 2015"
+  ],
+  "answerIndex": 2,
+  "explanation": "About 33,000 acres were pooled from farmers.",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-economy-unit10-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Economy",
+  "topic": "10.3 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Special Assistance Measure (2016) for AP was given in place of",
+  "options": [
+   "Polavaram funding",
+   "Special Category Status",
+   "Backward area package",
+   "Revenue deficit grant"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Centre repays EAP loans (90 per cent central share).",
+  "source": "YUDDAM 2027 Economy QB · Unit 10 AP Economy, Finances and Reorganisation Act · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Economy",
+   "unit": "Unit 10 · AP Economy, Finances and Reorganisation Act",
+   "chapter": "10.3 Single-fact drill (one-liners)",
+   "chapterNo": 3,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

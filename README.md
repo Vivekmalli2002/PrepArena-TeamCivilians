@@ -243,3 +243,17 @@ Filing: the **unit is the chapter group** ("Unit 6 · India Physiography and Dra
 its last part. "Match the following" tables are rebuilt as List-I / List-II. Previous-year questions show the "PYQ" badge and name their paper
 in the source. The old Geography questions (3,627) are retired: `data/retired.json` keeps only the book's units live, and the old ones stay in their files
 (old results still open). Delete the `geography` entry and rebuild to bring them back.
+
+## Economy question bank (YUDDAM 2027 Indian & AP Economy Complete Practice Book)
+
+The Economy Complete Practice Book (11 units + a "Current Economy 2026" annex: 706 questions, 191 of them real APPSC G1/G2/G2 Mains
+previous-year questions) is imported as `data/questions/qb-economy-unit1.json` … `unit12.json` by
+`python3 -I scripts/extract/qb_eco.py <book.txt>` (the text of the PDF; `--report` prints the counts without writing). The reader splits the
+book at each unit's "COMPLETE UNIT" banner and checks every question: four options, the key on the unit's Answer Key page, the
+"Correct answer: (X) <option>" line of the explanation (letter *and* option text), and the cover table's question and PYQ counts. The run that
+imported the book found no problem in any of the 706 questions. (The text of the PDF can carry a control character where a hyphen was lost;
+the reader turns it back into "-".)
+
+Filing: the **unit is the chapter group** ("Unit 5 · Money, Banking, Markets and Inflation") and the **part is the topic** (`5.2 …`), as for
+Geography. The old Economy questions (2,873) are still live next to the book until you decide to retire them (`data/retired.json`, entry
+`economy`, keeps only the YUDDAM units live; delete the entry to bring them back).
