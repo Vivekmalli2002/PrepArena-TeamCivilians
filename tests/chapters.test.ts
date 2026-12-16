@@ -26,7 +26,7 @@ describe("topics are grouped into a short list of book-style chapters", () => {
     for (const s of ["history", "geography", "economy", "scitech", "society", "current", "mental", "env"]) {
       const own = ch.topics.filter((t) => t.subject === s);
       expect(own.length, s).toBeGreaterThanOrEqual(3);
-      expect(own.length, s).toBeLessThanOrEqual(s === "geography" ? 20 : 14); // Geography lists the book's 12 units next to its 8 older chapters until the old questions are retired
+      expect(own.length, s).toBeLessThanOrEqual(14);
       for (const t of own) if (bank.topics.filter((x) => x.subject === s && x.chapter === t.name).length > 1) expect(t.subtopics.reduce((n, x) => n + x.qids.length, 0)).toBe(t.count);
     }
     // Polity's old questions were retired (data/retired.json); only the new question bank (Units 6–10) is live
