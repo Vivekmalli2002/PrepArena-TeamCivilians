@@ -189,7 +189,7 @@ Unit questions are never hidden as duplicates of older questions, so a unit alwa
 
 ## Retiring an old question bank
 
-`data/retired.json` replaces a subject's old questions by a new bank: every question of the subject whose source does not start with one of `keepSources` is withdrawn (it stays in its topic file, so old results still open, but it is never offered). Polity is retired this way (`keepSources: ["YUDDAM"]`, the question-bank units). To bring the old questions back, delete the subject's entry and rebuild. Question-bank questions that are real previous-year questions carry `pyq: true` and show a "PYQ" badge in the player, results, flashcards and mistakes.
+`data/retired.json` replaces a subject's old questions by a new bank: every question of the subject whose source does not start with one of `keepSources` is withdrawn (it stays in its topic file, so old results still open, but it is never offered). Polity and Geography are retired this way (`keepSources: ["YUDDAM"]`, the question-bank units). To bring the old questions back, delete the subject's entry and rebuild. Question-bank questions that are real previous-year questions carry `pyq: true` and show a "PYQ" badge in the player, results, flashcards and mistakes.
 
 ## Polity practice order
 
@@ -241,5 +241,5 @@ that imported the book found no problem in any of the 817 questions.
 Filing: the **unit is the chapter group** ("Unit 6 · India Physiography and Drainage" in Tests, custom tests, Learn and CBRT practice) and the
 **part is the topic** (`6.2 The Himalaya`), numbered `unit.part` so they sort in the book's order; the one-liner drills at the end of a unit follow
 its last part. "Match the following" tables are rebuilt as List-I / List-II. Previous-year questions show the "PYQ" badge and name their paper
-in the source. The old Geography questions are still live: `python3 -I scripts/extract/concept_repeats.py geography` reports how many of
-them repeat a question of the book (they are not hidden until a replacement is agreed, see `data/retired.json`).
+in the source. The old Geography questions (3,627) are retired: `data/retired.json` keeps only the book's units live, and the old ones stay in their files
+(old results still open). Delete the `geography` entry and rebuild to bring them back.

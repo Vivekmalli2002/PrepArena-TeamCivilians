@@ -1,6 +1,14 @@
 {
  "polity": {
-  "keepSources": ["YUDDAM"],
+  "keepSources": [
+   "YUDDAM"
+  ],
   "note": "Retired: replaced by the new APPSC model question bank (YUDDAM 2027 Polity units)."
+ },
+ "geography": {
+  "keepSources": [
+   "YUDDAM"
+  ],
+  "note": "Retired: replaced by the YUDDAM 2027 Geography Complete Practice Book (units 1–12)."
  }
 }
