@@ -1,0 +1,580 @@
+[
+ {
+  "id": "QB-geography-unit12-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "India's 100th Ramsar site, designated in June 2026, is",
+  "options": [
+   "Sukhna Wetland, Chandigarh",
+   "Jai Prakash Narayan Bird Sanctuary (Surha Tal), Ballia, Uttar Pradesh",
+   "Glaw Lake, Arunachal Pradesh",
+   "Chhari-Dhand, Gujarat"
+  ],
+  "answerIndex": 1,
+  "explanation": "Surha Tal (Jai Prakash Narayan Bird Sanctuary) in Ballia district, Uttar Pradesh, became India's 100th Ramsar site in June 2026.\n\nLater additions: Glaw Lake (Arunachal Pradesh's first, August 2026) and Sukhna (Chandigarh) and Sauj Jheel (Uttar Pradesh), which took the total to 103 in October 2026. Chhari-Dhand (Kachchh) was added in January 2026.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q1 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 1,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "Which of the following States/UTs got their first Ramsar site in 2025–26? I. Sikkim II. Jharkhand III. Chhattisgarh IV. Arunachal Pradesh Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four got their first Ramsar sites in this period: Khecheopalri Wetland (Sikkim) and Udhwa Lake (Jharkhand) in February 2025, Kopra Jalashay (Chhattisgarh) in December 2025, and Glaw Lake (Arunachal Pradesh) in August 2026.\n\nTamil Nadu has the most Ramsar sites (20), followed by Uttar Pradesh (14).",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q2 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 2,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "\"Patna Bird Sanctuary\", designated a Ramsar site in January 2026, is located in",
+  "options": [
+   "Patna district, Bihar",
+   "Patna, Odisha",
+   "Etah district, Uttar Pradesh",
+   "Patan district, Gujarat"
+  ],
+  "answerIndex": 2,
+  "explanation": "Patna Bird Sanctuary is a small wetland in Etah district of Uttar Pradesh, not in Patna (Bihar). This name trap is a likely question.\n\nBihar's new Ramsar sites in 2025 were Gokul Jalashay and Udaipur Jheel (September) and Gogabeel (October).",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q3 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 3,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "Consider the following statements: I. Indore and Udaipur were among the first Indian cities to be accredited as Ramsar Wetland Cities in January 2025. II. A Ramsar Wetland City is the same as a Ramsar site. Which of the above statements is/are correct?",
+  "options": [
+   "I only",
+   "II only",
+   "Both I and II",
+   "Neither I nor II"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement I is correct. Indore (Madhya Pradesh) and Udaipur (Rajasthan) received Wetland City Accreditation under the Ramsar Convention in January 2025.\n\nStatement II is wrong. Wetland City Accreditation recognises cities that protect their urban wetlands; it is different from designating a particular wetland as a Ramsar site of international importance.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q4 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 4,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit12-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "India's 58th tiger reserve, notified in March 2025, is",
+  "options": [
+   "Madhav Tiger Reserve, Madhya Pradesh",
+   "Ratapani Tiger Reserve, Madhya Pradesh",
+   "Guru Ghasidas–Tamor Pingla, Chhattisgarh",
+   "Dholpur–Karauli, Rajasthan"
+  ],
+  "answerIndex": 0,
+  "explanation": "Madhav Tiger Reserve (Shivpuri, Madhya Pradesh) became the 58th tiger reserve in March 2025, giving Madhya Pradesh nine tiger reserves, the most of any State.\n\nThe 54th to 57th were Veerangana Durgavati (MP, 2023), Dholpur–Karauli (Rajasthan, 2023), Guru Ghasidas–Tamor Pingla (Chhattisgarh, November 2024) and Ratapani (MP, December 2024).",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q5 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 5,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "Similipal, notified as a national park in 2025, is located in",
+  "options": [
+   "Bastar district, Chhattisgarh",
+   "Koraput district, Odisha",
+   "Simdega district, Jharkhand",
+   "Mayurbhanj district, Odisha"
+  ],
+  "answerIndex": 3,
+  "explanation": "Similipal in Mayurbhanj district, Odisha, was notified as a national park in 2025. It is also a tiger reserve, a UNESCO biosphere reserve and an elephant reserve, and is known for melanistic (black) tigers.\n\nBarehipani and Joranda waterfalls are inside Similipal.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q6 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 6,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit12-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "The second home for cheetahs in India under Project Cheetah (2025) is",
+  "options": [
+   "Kuno National Park, Madhya Pradesh",
+   "Banni grasslands, Gujarat",
+   "Gandhi Sagar Wildlife Sanctuary, Madhya Pradesh",
+   "Mukundra Hills, Rajasthan"
+  ],
+  "answerIndex": 2,
+  "explanation": "Cheetahs were moved to Gandhi Sagar Wildlife Sanctuary (Mandsaur–Neemuch, Madhya Pradesh) in 2025, making it the second cheetah site after Kuno National Park.\n\nBanni grasslands (Kachchh, Gujarat) are being prepared as the next site.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q7 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 7,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit12-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "The Eparchaean Unconformity near Kalinjar Fort, declared a Geo-heritage Site of National Importance in March 2026, is in",
+  "options": [
+   "Tirupati district, Andhra Pradesh",
+   "Banda district, Uttar Pradesh",
+   "Panna district, Madhya Pradesh",
+   "Chittorgarh district, Rajasthan"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Eparchaean Unconformity near Kalinjar Fort is in Banda district, Uttar Pradesh; it marks a long gap in the rock record between the ancient Bundelkhand granites and the younger Vindhyan rocks above them.\n\nAndhra Pradesh has a similar, older-declared Eparchaean Unconformity near Tirumala (Tirupati). Yana Caves (Karnataka) were also declared in 2026.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q8 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 8,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "subtopic": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+  "unit": null,
+  "question": "Which of the following Andhra Pradesh sites were added to UNESCO's Tentative List of World Heritage Sites (natural) in 2025? I. Erra Matti Dibbalu (red sand dunes), Visakhapatnam II. Natural heritage of the Tirumala hills III. Belum Caves Select the correct answer using the codes given below:",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Erra Matti Dibbalu and the natural heritage of the Tirumala hills (with the Silathoranam natural arch) were added to the Tentative List in 2025. Belum Caves were not.\n\nThe other five natural sites added in 2025 were the Deccan Traps at Panchgani, St Mary's Island cluster (Karnataka), the Meghalayan Age caves, the Naga Hill ophiolite (Nagaland) and the Varkala cliffs (Kerala).",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q9 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.1 Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "chapterNo": 1,
+   "part": "Ramsar Sites, Tiger Reserves, Parks and Geo-heritage",
+   "no": 9,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "The Ken–Betwa river link project, the first river-link under the National Perspective Plan to enter implementation, benefits which States?",
+  "options": [
+   "Rajasthan and Madhya Pradesh",
+   "Andhra Pradesh and Telangana",
+   "Madhya Pradesh and Uttar Pradesh",
+   "Gujarat and Rajasthan"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Ken–Betwa link will transfer water from the Ken to the Betwa to serve the Bundelkhand region of Madhya Pradesh and Uttar Pradesh. Its Daudhan dam lies inside Panna Tiger Reserve; completion is targeted for 2030.\n\nThe Modified Parbati–Kalisindh–Chambal link (with the Eastern Rajasthan Canal Project) serves Madhya Pradesh and Rajasthan. The National Perspective Plan (1980) has 30 links: 16 Peninsular and 14 Himalayan.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q10 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 10,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "In April 2025, India placed in abeyance the Indus Waters Treaty of 1960. Under this treaty, which rivers were allotted to India for unrestricted use?",
+  "options": [
+   "Ravi, Beas and Sutlej",
+   "Indus, Jhelum and Chenab",
+   "Jhelum, Chenab and Ravi",
+   "Indus, Beas and Sutlej"
+  ],
+  "answerIndex": 0,
+  "explanation": "The treaty, brokered by the World Bank in 1960, gave India the eastern rivers (Ravi, Beas, Sutlej) and Pakistan the western rivers (Indus, Jhelum, Chenab), with limited Indian rights on the western rivers for hydropower and irrigation.\n\nIndia put the treaty in abeyance after the Pahalgam terror attack (April 2025). Indian projects on the western rivers include Kishanganga, Ratle, Salal, Baglihar and the Tulbul navigation project at Wular Lake.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "The Chenab rail bridge, the world's highest railway arch bridge, opened in 2025, is located in",
+  "options": [
+   "Kinnaur district, Himachal Pradesh",
+   "Reasi district, Jammu and Kashmir",
+   "Leh district, Ladakh",
+   "Kupwara district, Jammu and Kashmir"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Chenab bridge (about 359 m above the river) is in Reasi district on the Udhampur–Srinagar– Baramulla rail link, opened in June 2025. Anji Khad, India's first cable-stayed rail bridge, is on the same line.\n\nThe link connected the Kashmir valley to the national rail network for the first time.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q12 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 12,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit12-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "The Grand Ethiopian Renaissance Dam (GERD), inaugurated in September 2025, is on the",
+  "options": [
+   "White Nile",
+   "Congo",
+   "Blue Nile",
+   "Zambezi"
+  ],
+  "answerIndex": 2,
+  "explanation": "The GERD is on the Blue Nile in Ethiopia near the Sudan border; it is Africa's largest hydropower project.\n\nEgypt and Sudan, downstream on the Nile, fear the dam will reduce their water. The Blue Nile rises in Lake Tana and supplies most of the Nile's water.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q13 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 13,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit12-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "Match the 2025 events with their locations: List-I a. Myanmar earthquake (M 7.7, March 2025) b. Kamchatka earthquake (M 8.8, July 2025) c. Hayli Gubbi volcanic eruption (November 2025) d. Hurricane Melissa (October 2025) List-II i. Afar region, Ethiopia (East African Rift) ii. Jamaica, Caribbean iii. Sagaing–Mandalay region, along the Sagaing fault iv. Russian Far East, Pacific Ring of Fire",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iv, b-ii, c-i, d-iii",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Myanmar earthquake occurred along the Sagaing fault, a strike-slip fault. The Kamchatka earthquake, one of the strongest ever recorded, triggered Pacific-wide tsunami alerts. The ash cloud from Hayli Gubbi in Ethiopia drifted over north India.\n\nHurricane Melissa was one of the strongest Atlantic hurricanes to strike Jamaica. Questions usually ask the static fact behind such events: the fault type, the plate boundary, or the ocean.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q14 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 14,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit12-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "Consider the following statements about the Strait of Hormuz, in news during the Iran–Israel conflict (June 2025): I. It connects the Persian Gulf with the Gulf of Oman. II. It lies between Iran and Oman. III. It connects the Red Sea with the Gulf of Aden. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. The Red Sea is connected to the Gulf of Aden by the Bab-el-Mandeb strait (between Yemen and Djibouti), which was in news because of attacks on shipping.\n\nStatements I and II are correct. About one-fifth of the world's oil trade passes through the Strait of Hormuz, between Iran and the Musandam peninsula of Oman.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "India's coastline, as re-measured and released by the Ministry of Ports, Shipping and Waterways in 2025, is about",
+  "options": [
+   "7,517 km",
+   "11,099 km",
+   "9,200 km",
+   "15,200 km"
+  ],
+  "answerIndex": 1,
+  "explanation": "The new figure is 11,098.81 km, up from the old 7,516.6 km, because the new method follows the coast in greater detail.\n\nBy the new figures Gujarat has the longest coastline (2,340.62 km), followed by Tamil Nadu (1,068.69 km) and Andhra Pradesh (1,053.07 km); among UTs, the Andaman and Nicobar Islands (3,083.50 km) are first overall. Goa has the shortest State coastline and Puducherry the shortest UT coastline.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q16 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 16,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit12-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "12.2 Rivers, Dams, Disasters and World Places in News",
+  "subtopic": "Rivers, Dams, Disasters and World Places in News",
+  "unit": null,
+  "question": "Consider the following statements about COP31 (November 2026): I. It was held at Antalya, Türkiye. II. Australia's minister presided over the negotiations, while Türkiye held the COP presidency. III. Its proposed overall decision, the \"Antalya Pact\", was adopted unanimously. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. The proposed cover decision, the \"Antalya Pact\", was not adopted because several Parties, including the European Union, objected at the closing plenary on 22 November 2026.\n\nStatements I and II are correct. COP31 met at Antalya from 9 to 22 November 2026, with Türkiye's Murat Kurum as COP President and Australia's Chris Bowen as \"president of the negotiations\"; a pre-COP was held in Fiji.",
+  "source": "YUDDAM 2027 Geography QB · Unit 12 Places in the News 2025–26 · Q17 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "chapter": "12.2 Rivers, Dams, Disasters and World Places in News",
+   "chapterNo": 2,
+   "part": "Rivers, Dams, Disasters and World Places in News",
+   "no": 17,
+   "pyq": false,
+   "stars": 2
+  }
+ }
+]

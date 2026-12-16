@@ -1,0 +1,1566 @@
+[
+ {
+  "id": "QB-geography-unit4-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.1 Ocean-Floor Relief and Deposits",
+  "subtopic": "Ocean-Floor Relief and Deposits",
+  "unit": null,
+  "question": "The bottom topography of an ocean can be shown by",
+  "options": [
+   "Isohyets",
+   "Hypsometric curve",
+   "Isobars",
+   "Contour ploughing"
+  ],
+  "answerIndex": 1,
+  "explanation": "A hypsometric (hypsographic) curve shows how much of the Earth's surface lies at each height above and depth below sea level, so it can represent the bottom topography of the ocean.\n\nOcean depths are measured with echo sounders (SONAR); lines joining points of equal depth are isobaths. Isohyets join places of equal rainfall and isobars join places of equal pressure.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q1 · PYQ APPSC G1 2018 · Q93",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.1 Ocean-Floor Relief and Deposits",
+   "chapterNo": 1,
+   "part": "Ocean-Floor Relief and Deposits",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit4-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.1 Ocean-Floor Relief and Deposits",
+  "subtopic": "Ocean-Floor Relief and Deposits",
+  "unit": null,
+  "question": "Match the following: List I (Ocean Bottom Relief): a. Continental Shelf b. Continental Slope c. Deep Sea Plain d. Oceanic Deeps List II (Characteristic feature): I. Presence of canyons and trenches II. Associated with active volcanoes and strong earthquakes III. Presence of massive sedimentary deposits IV. Presence of fine-grained sediments",
+  "options": [
+   "a-I, b-II, c-III, d-IV",
+   "a-III, b-I, c-IV, d-II",
+   "a-III, b-IV, c-I, d-II",
+   "a-IV, b-I, c-III, d-II"
+  ],
+  "answerIndex": 1,
+  "explanation": "The standard key is a-III, b-I, c-IV, d-II. The continental shelf has thick (massive) sediment deposits brought by rivers, which are sources of fossil fuels. The continental slope is cut by submarine canyons.\n\nThe deep-sea (abyssal) plains are covered with fine-grained sediments such as clay and ooze. The oceanic deeps (trenches) lie along convergent plate margins and are linked with active volcanoes and strong earthquakes. (APPSC has not published a key for G2 2024.)",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q2 · PYQ APPSC G2 2024 · Q38",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.1 Ocean-Floor Relief and Deposits",
+   "chapterNo": 1,
+   "part": "Ocean-Floor Relief and Deposits",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit4-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.1 Ocean-Floor Relief and Deposits",
+  "subtopic": "Ocean-Floor Relief and Deposits",
+  "unit": null,
+  "question": "Guyot is:",
+  "options": [
+   "A mountain with pointed summit rising from the seafloor that does not reach the surface of the ocean.",
+   "A deep valley, sometimes found cutting across the continental shelves and slopes.",
+   "A flat topped seamount showing the evidence of gradual subsidence through stages.",
+   "A low island found in the tropical oceans consisting of coral reefs surrounding a central depression."
+  ],
+  "answerIndex": 2,
+  "explanation": "A guyot is a flat-topped seamount. Its top was cut flat by waves when it stood near the surface, and it then subsided slowly in stages.\n\nThe first option describes a seamount, the second a submarine canyon and the fourth an atoll. More than 10,000 seamounts and guyots are found in the Pacific Ocean.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q3 · PYQ APPSC G1 2024 · Q99",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.1 Ocean-Floor Relief and Deposits",
+   "chapterNo": 1,
+   "part": "Ocean-Floor Relief and Deposits",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit4-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.1 Ocean-Floor Relief and Deposits",
+  "subtopic": "Ocean-Floor Relief and Deposits",
+  "unit": null,
+  "question": "Consider the following statements: I. In general, the terrigenous deposits are derived from the land and are mainly deposited on the continental shelves. II. From the shore onwards, there is a gradual increase in the coarseness of the terrigenous deposits. III. The muds, the finest materials, are the terrigenous deposits. IV. The colouring of the muds depends upon their chemical content. Which of the above statements are correct?",
+  "options": [
+   "I, II and III",
+   "II, III and IV",
+   "I, III and IV",
+   "I, II and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statements I, III and IV are correct. Terrigenous deposits come from the land, are dropped mostly on the continental shelves and slopes, and include muds whose colours (blue, red, green) depend on their chemical content.\n\nStatement II is wrong because it reverses the order: moving away from the shore, the deposits become finer, not coarser. Gravels and sands lie near the coast, and muds and clays farther out. In the deep ocean are pelagic deposits: oozes (from tiny organisms) and red clay.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q4 · PYQ APPSC G1 2024 · Q100",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.1 Ocean-Floor Relief and Deposits",
+   "chapterNo": 1,
+   "part": "Ocean-Floor Relief and Deposits",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit4-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.1 Ocean-Floor Relief and Deposits",
+  "subtopic": "Ocean-Floor Relief and Deposits",
+  "unit": null,
+  "question": "Arrange the following ocean-floor features from the coast towards the open ocean: I. Continental slope II. Deep-sea plain III. Continental shelf IV. Continental rise Select the correct answer using the codes given below:",
+  "options": [
+   "III, IV, I, II",
+   "I, III, IV, II",
+   "III, I, II, IV",
+   "III, I, IV, II"
+  ],
+  "answerIndex": 3,
+  "explanation": "Going out from the coast the order is continental shelf, continental slope, continental rise and deep-sea (abyssal) plain, with oceanic deeps (trenches) in places.\n\nThe shelf is the gently sloping, shallow extension of the continent (average depth about 150–200 m); it is the richest fishing and oil area. The slope descends steeply to about 3,000 m. The deep-sea plains lie at 3,000–6,000 m.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q5 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.1 Ocean-Floor Relief and Deposits",
+   "chapterNo": 1,
+   "part": "Ocean-Floor Relief and Deposits",
+   "no": 5,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.1 Ocean-Floor Relief and Deposits",
+  "subtopic": "Ocean-Floor Relief and Deposits",
+  "unit": null,
+  "question": "Consider the following statements: I. The Mariana Trench in the Pacific Ocean is the deepest part of the oceans. II. Most oceanic trenches are found in the Atlantic Ocean. III. The Pacific is the largest and deepest ocean. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement II is wrong. Most oceanic trenches are in the Pacific Ocean, along the subduction zones of the \"Ring of Fire\"; the Atlantic has very few.\n\nStatements I and III are correct. The Challenger Deep in the Mariana Trench (near Guam) is about 11,000 m deep. The Pacific covers about one-third of the Earth's surface. India's Samudrayaan mission (Matsya-6000 submersible) is being prepared to take three people to a depth of 6,000 m.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q6 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.1 Ocean-Floor Relief and Deposits",
+   "chapterNo": 1,
+   "part": "Ocean-Floor Relief and Deposits",
+   "no": 6,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.2 Temperature and Salinity",
+  "subtopic": "Temperature and Salinity",
+  "unit": null,
+  "question": "Identify the correct arrangement of the following water bodies as per their salinity in decreasing order:",
+  "options": [
+   "Lake Van > Dead Sea > Great Salt Lake",
+   "Dead Sea > Great Salt Lake > Lake Van",
+   "Great Salt Lake > Dead Sea > Lake Van",
+   "Dead Sea > Lake Van > Great Salt Lake"
+  ],
+  "answerIndex": 0,
+  "explanation": "According to the NCERT, the order is Lake Van in Turkey (330 parts per thousand) > Dead Sea (238 ‰) > Great Salt Lake, Utah, USA (220 ‰). (Standard key; APPSC has not published a key for G2 2024.)\n\nAverage ocean salinity is about 35 ‰. Among seas, the Red Sea (about 41 ‰) and the Persian Gulf are very salty because of high evaporation, while the Baltic Sea is the least saline (low evaporation and much river water).",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q7 · PYQ APPSC G2 2024 · Q39",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.2 Temperature and Salinity",
+   "chapterNo": 2,
+   "part": "Temperature and Salinity",
+   "no": 7,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit4-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.2 Temperature and Salinity",
+  "subtopic": "Temperature and Salinity",
+  "unit": null,
+  "question": "Consider the following statements about ocean salinity: I. Salinity is highest at the Equator because of heavy evaporation. II. Salinity is generally highest around the tropics (about 20°–40°) because of high evaporation and low rainfall. III. Inflow of river water and melting ice lower salinity. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement I is wrong. At the Equator evaporation is high, but heavy daily rainfall and large river inflow lower salinity, so salinity there is lower than in the sub-tropics.\n\nStatements II and III are correct. The highest surface salinity is in the sub-tropical high-pressure belts, where skies are clear and rain is low. Rivers such as the Ganga and the melting of polar ice add fresh water and lower salinity. Lines joining equal salinity are isohalines.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q8 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.2 Temperature and Salinity",
+   "chapterNo": 2,
+   "part": "Temperature and Salinity",
+   "no": 8,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit4-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.2 Temperature and Salinity",
+  "subtopic": "Temperature and Salinity",
+  "unit": null,
+  "question": "Consider the following statements about the temperature of ocean water: I. Surface water temperature generally decreases from the Equator towards the poles. II. The thermocline is a layer in which temperature falls rapidly with depth. III. The highest surface temperatures are found exactly at the Equator. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. The highest surface temperatures are found slightly north of the Equator, not exactly at it, because the Northern Hemisphere has more land and the heat equator lies to the north.\n\nStatements I and II are correct. Oceans have three layers by temperature: a warm surface layer (about 500 m), the thermocline (about 500–1,000 m) where temperature falls rapidly, and a very cold deep layer.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q9 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.2 Temperature and Salinity",
+   "chapterNo": 2,
+   "part": "Temperature and Salinity",
+   "no": 9,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.3 Ocean Currents",
+  "subtopic": "Ocean Currents",
+  "unit": null,
+  "question": "Which of the following is not a warm ocean current?",
+  "options": [
+   "Gulf Stream",
+   "Kuroshio Current",
+   "Brazil Current",
+   "Humboldt Current"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Humboldt (Peru) Current is a cold current flowing north along the west coast of South America. The Gulf Stream, Kuroshio and Brazil currents are warm.\n\nThe cold Humboldt Current brings up nutrient-rich water (upwelling), which makes the Peru coast one of the world's richest fishing grounds (anchovy), and it keeps the Atacama desert dry. When it weakens, El Niño occurs.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q10 · PYQ APPSC G1 2018 · Q103",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.3 Ocean Currents",
+   "chapterNo": 3,
+   "part": "Ocean Currents",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit4-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.3 Ocean Currents",
+  "subtopic": "Ocean Currents",
+  "unit": null,
+  "question": "Which of the following are cold ocean currents? I. Labrador Current II. Benguela Current III. Kuroshio Current IV. Canaries Current V. Agulhas Current Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "II, IV and V only",
+   "I, II and IV only",
+   "I, III and V only"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Labrador, Benguela and Canaries currents are cold. The Kuroshio (off Japan) and Agulhas (off south\u0002east Africa) currents are warm.\n\nRule of thumb: warm currents flow from the Equator towards the poles along the eastern coasts of continents (Gulf Stream, Kuroshio, Brazil, Agulhas, East Australian); cold currents flow towards the Equator along the western coasts (California, Humboldt, Canaries, Benguela, West Australian).\n\nExceptions in high latitudes include the Labrador and Oyashio, which are cold.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.3 Ocean Currents",
+   "chapterNo": 3,
+   "part": "Ocean Currents",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit4-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.3 Ocean Currents",
+  "subtopic": "Ocean Currents",
+  "unit": null,
+  "question": "Match the ocean currents with their oceans or regions: List-I a. Gulf Stream b. Kuroshio c. Benguela d. West Wind Drift List-II i. South Atlantic, off south-west Africa ii. Southern Ocean around Antarctica iii. North Atlantic iv. North Pacific, off Japan",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iv, b-ii, c-i, d-iii",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Gulf Stream starts in the Gulf of Mexico and flows north-east across the North Atlantic; its extension, the North Atlantic Drift, keeps the ports of north-west Europe and Norway ice-free in winter.\n\nThe Kuroshio is the warm current off Japan. The Benguela is a cold current off Namibia, linked with the Namib desert. The West Wind Drift (Antarctic Circumpolar Current) is the largest ocean current, flowing eastward round Antarctica, driven by the westerlies.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q12 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.3 Ocean Currents",
+   "chapterNo": 3,
+   "part": "Ocean Currents",
+   "no": 12,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit4-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.3 Ocean Currents",
+  "subtopic": "Ocean Currents",
+  "unit": null,
+  "question": "The meeting of the warm Gulf Stream and the cold Labrador Current off Newfoundland produces",
+  "options": [
+   "Coral reefs",
+   "Dense fog and one of the richest fishing grounds (Grand Banks)",
+   "Tropical cyclones",
+   "A desert climate on the coast"
+  ],
+  "answerIndex": 1,
+  "explanation": "Where the warm Gulf Stream meets the cold Labrador Current near Newfoundland, fogs are common and plankton thrives, creating the Grand Banks fishing ground.\n\nSimilarly, the warm Kuroshio meets the cold Oyashio off Japan, giving the rich fishing grounds of the north-west Pacific. Shallow continental shelves and the mixing of warm and cold water are the main reasons for rich fisheries.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q13 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.3 Ocean Currents",
+   "chapterNo": 3,
+   "part": "Ocean Currents",
+   "no": 13,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.3 Ocean Currents",
+  "subtopic": "Ocean Currents",
+  "unit": null,
+  "question": "Consider the following statements about the currents of the north Indian Ocean: I. The currents of the north Indian Ocean reverse their direction with the monsoon winds. II. In winter the north-east monsoon drift flows from east to west. III. The Indian Ocean has a well-developed North Equatorial Current flowing west throughout the year, as in the Atlantic. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. Because the north Indian Ocean is closed by Asia, its currents change with the monsoons; there is no permanent North Equatorial Current there like in the Atlantic and Pacific.\n\nStatements I and II are correct. In summer the south-west monsoon drift flows from west to east; in winter the north-east monsoon drift flows from east to west. The Somali Current off Africa is a strong seasonal current.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q14 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.3 Ocean Currents",
+   "chapterNo": 3,
+   "part": "Ocean Currents",
+   "no": 14,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.4 Tides, Coral Reefs and Marine Resources",
+  "subtopic": "Tides, Coral Reefs and Marine Resources",
+  "unit": null,
+  "question": "Consider the following statements about tides: I. Tides are caused mainly by the gravitational pull of the Moon and, to a lesser extent, the Sun. II. Spring tides occur when the Sun, Moon and Earth are in a straight line, at new moon and full moon. III. Neap tides occur when the Sun and Moon are at right angles to the Earth. IV. Most places get one high tide and one low tide a day. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. Most places get two high tides and two low tides a day (semi-diurnal tides), at intervals of about 12 hours 25 minutes, because the Earth rotates through two tidal bulges.\n\nStatements I, II and III are correct. The Moon's pull is about twice that of the Sun on the tides, because the Moon is so much closer. At spring tides the pulls add up; at neap tides (first and last quarter) they partly cancel. The centrifugal force of the Earth–Moon system creates the second bulge on the opposite side.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q15 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.4 Tides, Coral Reefs and Marine Resources",
+   "chapterNo": 4,
+   "part": "Tides, Coral Reefs and Marine Resources",
+   "no": 15,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit4-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.4 Tides, Coral Reefs and Marine Resources",
+  "subtopic": "Tides, Coral Reefs and Marine Resources",
+  "unit": null,
+  "question": "The highest tidal range in the world is found in the",
+  "options": [
+   "Bay of Fundy (Canada)",
+   "Gulf of Khambhat (India)",
+   "Bay of Bengal",
+   "Mediterranean Sea"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Bay of Fundy, between Nova Scotia and New Brunswick in Canada, has the world's highest tides, with a range of about 15–16 m.\n\nIn India the Gulf of Khambhat and the Gulf of Kachchh have high tidal ranges and are considered for tidal energy. The Mediterranean has very small tides because it is almost enclosed.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q16 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.4 Tides, Coral Reefs and Marine Resources",
+   "chapterNo": 4,
+   "part": "Tides, Coral Reefs and Marine Resources",
+   "no": 16,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.4 Tides, Coral Reefs and Marine Resources",
+  "subtopic": "Tides, Coral Reefs and Marine Resources",
+  "unit": null,
+  "question": "Consider the following statements about coral reefs: I. Corals grow best in clear, shallow, warm water above about 20 °C. II. A fringing reef grows close to the shore, while an atoll is a ring-shaped reef around a lagoon. III. The Great Barrier Reef lies off the west coast of Australia. IV. Coral bleaching happens when corals expel their algae because of high water temperature. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I, II and IV only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. The Great Barrier Reef, the largest coral reef system in the world, lies off the north-east coast of Australia (Queensland).\n\nStatements I, II and IV are correct. Coral polyps live with algae (zooxanthellae) and need warm, clear, shallow, salty water. Types of reef: fringing, barrier and atolls (Darwin explained atolls by subsidence). In India, reefs are found in the Gulf of Mannar, Gulf of Kachchh, Lakshadweep (atolls) and the Andaman and Nicobar Islands.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q17 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.4 Tides, Coral Reefs and Marine Resources",
+   "chapterNo": 4,
+   "part": "Tides, Coral Reefs and Marine Resources",
+   "no": 17,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit4-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.4 Tides, Coral Reefs and Marine Resources",
+  "subtopic": "Tides, Coral Reefs and Marine Resources",
+  "unit": null,
+  "question": "Consider the following statements about marine resources: I. Under UNCLOS, a coastal country has an Exclusive Economic Zone (EEZ) up to 200 nautical miles from its baseline. II. Territorial waters extend up to 12 nautical miles. III. India has been allotted an area in the Central Indian Ocean Basin to explore polymetallic nodules. Which of the above statements are correct?",
+  "options": [
+   "I, II and III",
+   "I and II only",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three statements are correct. Under the UN Convention on the Law of the Sea (UNCLOS, 1982), territorial waters extend to 12 nautical miles, the contiguous zone to 24 nautical miles and the EEZ to 200 nautical miles.\n\nIndia was the first country to receive \"pioneer investor\" status (1987) for polymetallic nodules (manganese nodules with nickel, copper and cobalt) in the Central Indian Ocean Basin. The Deep Ocean Mission (2021) supports deep-sea mining research and the Samudrayaan manned submersible.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q18 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.4 Tides, Coral Reefs and Marine Resources",
+   "chapterNo": 4,
+   "part": "Tides, Coral Reefs and Marine Resources",
+   "no": 18,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Match the straits with the water bodies they connect: List-I a. Strait of Gibraltar b. Strait of Malacca c. Bab-el-Mandeb d. Strait of Hormuz List-II i. Andaman Sea (Indian Ocean) and South China Sea ii. Red Sea and Gulf of Aden iii. Persian Gulf and Gulf of Oman iv. Mediterranean Sea and Atlantic Ocean",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iii, b-i, c-ii, d-iv",
+   "a-ii, b-i, c-iii, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Strait of Gibraltar separates Spain from Morocco; the Strait of Malacca separates the Malay Peninsula from Sumatra and is one of the busiest shipping routes. Bab-el-Mandeb lies between Yemen and Djibouti/Eritrea, and Hormuz between Iran and Oman.\n\nHormuz and Bab-el-Mandeb were in the news in 2024–26 because of attacks on shipping and the Iran– Israel conflict. Other straits: Palk Strait (India–Sri Lanka), Bering Strait (Asia–North America), Bosphorus and Dardanelles (Turkey), Dover (UK–France).",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q19 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 19,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit4-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Consider the following statements about the Indian Ocean: I. It is bounded on three sides by land. II. The Arabian Sea is more saline than the Bay of Bengal. III. The Bay of Bengal receives more cyclones than the Arabian Sea. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three statements are correct. The Indian Ocean is enclosed by Asia, Africa and Australia. The Arabian Sea is saltier (about 36 ‰) than the Bay of Bengal (about 32–33 ‰), because the Bay receives huge amounts of fresh water from the Ganga, Brahmaputra and other rivers.\n\nThe Bay of Bengal gets more and stronger cyclones because its waters are warmer and it receives remnants of Pacific typhoons, although Arabian Sea cyclones have increased in recent years.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q20 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 20,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Which one of the following is the correct sequence of oceans in decreasing order of area?",
+  "options": [
+   "Pacific, Indian, Atlantic, Arctic, Southern",
+   "Atlantic, Pacific, Indian, Southern, Arctic",
+   "Pacific, Atlantic, Indian, Arctic, Southern",
+   "Pacific, Atlantic, Indian, Southern, Arctic"
+  ],
+  "answerIndex": 3,
+  "explanation": "The order by area is Pacific, Atlantic, Indian, Southern and Arctic. The Southern Ocean around Antarctica was formally recognised as the fifth ocean by the International Hydrographic Organisation and adopted by National Geographic in 2021.\n\nThe Atlantic is S-shaped and has the longest coastline and the busiest shipping lanes. The Arctic is the smallest and shallowest ocean.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q21 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 21,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Consider the following statements about the \"thermohaline circulation\": I. It is driven by differences in temperature and salinity, which change the density of sea water. II. Cold, salty water sinks in the North Atlantic and flows along the ocean floor. III. It is driven entirely by the planetary winds. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. Surface currents are driven mainly by winds, but the thermohaline (\"global conveyor belt\") circulation of deep water is driven by density differences caused by temperature (\"thermo\") and salinity (\"haline\").\n\nStatements I and II are correct. Cold, salty, dense water sinks near Greenland and Antarctica and moves slowly through the deep oceans. Scientists worry that melting ice may weaken this circulation (the AMOC) in the Atlantic.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q22 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 22,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.5 More G1-Pattern Questions",
+  "subtopic": "More G1-Pattern Questions",
+  "unit": null,
+  "question": "Polymetallic (manganese) nodules on the deep sea floor are an important source of",
+  "options": [
+   "Petroleum and natural gas",
+   "Nickel, copper, cobalt and manganese",
+   "Uranium and thorium",
+   "Gold and diamonds"
+  ],
+  "answerIndex": 1,
+  "explanation": "Polymetallic nodules, lying on the abyssal plains, contain manganese, nickel, copper and cobalt, which are important for batteries and steel.\n\nIndia explores them in the Central Indian Ocean Basin under a contract with the International Seabed Authority (Jamaica). Petroleum and gas are found mainly in sediments on continental shelves, such as Mumbai High and the Krishna–Godavari basin.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q23 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.5 More G1-Pattern Questions",
+   "chapterNo": 5,
+   "part": "More G1-Pattern Questions",
+   "no": 23,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The largest ocean in the world is the",
+  "options": [
+   "Pacific Ocean",
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Southern Ocean"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Pacific Ocean is the largest and deepest ocean, covering about one-third of the Earth's surface; it is larger than all the land areas combined.\n\nThe order by size is Pacific, Atlantic, Indian, Southern and Arctic (the smallest). The Indian Ocean is the only ocean named after a country.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q24 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 24,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which sea is the least saline among the following?",
+  "options": [
+   "Red Sea",
+   "Dead Sea",
+   "Mediterranean Sea",
+   "Baltic Sea"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Baltic Sea is one of the least saline seas (about 7–8 ‰ or lower), because many rivers drain into it, evaporation is low in its cool climate, and it is almost enclosed.\n\nThe Red Sea (about 41 ‰) and the Mediterranean are more saline than the open ocean because of high evaporation. The Dead Sea is a very salty lake (about 238 ‰).",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q25 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 25,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Sargasso Sea, known for floating seaweed, lies in the",
+  "options": [
+   "South Pacific Ocean",
+   "Indian Ocean",
+   "North Atlantic Ocean",
+   "Arctic Ocean"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Sargasso Sea is a calm region of the North Atlantic enclosed by currents (the Gulf Stream, North Atlantic Drift, Canaries Current and North Equatorial Current). It is the only \"sea\" with no land boundary.\n\nIt is named after Sargassum seaweed, which floats on its surface.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q26 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 26,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Mid-Atlantic Ridge rises above sea level to form which island?",
+  "options": [
+   "Greenland",
+   "Iceland",
+   "Ireland",
+   "Madagascar"
+  ],
+  "answerIndex": 1,
+  "explanation": "Iceland is part of the Mid-Atlantic Ridge that rises above the sea, which is why it has many volcanoes, geysers and hot springs.\n\nThe Mid-Atlantic Ridge is a divergent plate boundary running down the middle of the Atlantic Ocean in an S shape. The Azores and Ascension Island are also on the ridge.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q27 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 27,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Atolls are commonly found in which of the following Indian territories?",
+  "options": [
+   "Andaman Islands",
+   "Sundarbans",
+   "Lakshadweep",
+   "Rann of Kachchh"
+  ],
+  "answerIndex": 2,
+  "explanation": "Lakshadweep is made up of coral atolls and reefs in the Arabian Sea. Its islands are low and formed of coral.\n\nThe Andaman and Nicobar Islands are mostly the tops of submarine mountains (an extension of the Arakan Yoma), with fringing reefs around them.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q28 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 28,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's first manned deep-ocean submersible being developed under the Samudrayaan mission is named",
+  "options": [
+   "Matsya-6000",
+   "Varuna-6000",
+   "Sagar Nidhi",
+   "Gaganyaan"
+  ],
+  "answerIndex": 0,
+  "explanation": "Matsya-6000 is the manned submersible being built by the National Institute of Ocean Technology (NIOT), Chennai, to carry three people to a depth of 6,000 m under the Samudrayaan mission, part of the Deep Ocean Mission.\n\nSagar Nidhi is a research vessel; Gaganyaan is India's human spaceflight programme.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q29 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 29,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit4-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Upwelling of cold, nutrient-rich water along a coast generally results in",
+  "options": [
+   "Coral reef growth",
+   "Heavy rainfall on the coast",
+   "Formation of tropical cyclones",
+   "Rich fishing grounds"
+  ],
+  "answerIndex": 3,
+  "explanation": "Upwelling brings up cold, nutrient-rich water from the deep, which supports plankton and so large populations of fish, as off Peru, Namibia and California.\n\nUpwelling cools the air above and makes coasts drier (it does not cause heavy rain). Corals need warm water, so they do not grow in upwelling zones.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q30 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 30,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.6 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A \"tsunami\" is a series of sea waves caused mainly by",
+  "options": [
+   "Strong winds over the ocean",
+   "Undersea earthquakes",
+   "The Moon's gravitational pull",
+   "Ocean currents"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tsunamis are long sea waves caused mainly by undersea earthquakes that move the sea floor; landslides and volcanic eruptions can also cause them. In the deep ocean they are low and fast (up to about 800 km per hour), but they rise to great heights near the coast.\n\nWind-driven waves are ordinary waves and storm surges; the Moon's gravity causes tides.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q31 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.6 Single-fact drill (one-liners)",
+   "chapterNo": 6,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 31,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The deepest point in the oceans, the Challenger Deep, is in the",
+  "options": [
+   "Mariana Trench",
+   "Java Trench",
+   "Puerto Rico Trench",
+   "Tonga Trench"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Challenger Deep in the Mariana Trench (western Pacific) is about 11,000 m deep.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q32 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 32,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The deepest point of the Indian Ocean is in the",
+  "options": [
+   "Mariana Trench",
+   "Puerto Rico Trench",
+   "Java (Sunda) Trench",
+   "Chagos Trench"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Java (Sunda) Trench south of Indonesia is the deepest part of the Indian Ocean (about 7,200 m).",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q33 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 33,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The deepest point of the Atlantic Ocean is in the",
+  "options": [
+   "Mariana Trench",
+   "Java Trench",
+   "Peru–Chile Trench",
+   "Puerto Rico Trench"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Puerto Rico Trench (about 8,400 m) is the deepest part of the Atlantic.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q34 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 34,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The average salinity of ocean water is about",
+  "options": [
+   "25 parts per thousand",
+   "45 parts per thousand",
+   "15 parts per thousand",
+   "35 parts per thousand"
+  ],
+  "answerIndex": 3,
+  "explanation": "Average ocean salinity is about 35 ‰, meaning 35 g of salt in 1 kg of sea water; sodium chloride is the main salt.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q35 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 35,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Lines joining places of equal salinity are called",
+  "options": [
+   "Isohyets",
+   "Isohalines",
+   "Isobaths",
+   "Isotherms"
+  ],
+  "answerIndex": 1,
+  "explanation": "Isohalines join places of equal salinity; isobaths join places of equal depth.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Kuroshio current is also called the",
+  "options": [
+   "Peru Current",
+   "Benguela Current",
+   "Japan Current",
+   "Labrador Current"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Kuroshio is a warm current flowing north-east off Japan, like the Gulf Stream in the Atlantic.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The warm current flowing along the south-east coast of Africa is the",
+  "options": [
+   "Agulhas Current",
+   "Benguela Current",
+   "Canaries Current",
+   "Guinea Current"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Agulhas Current flows south along the east coast of South Africa; the cold Benguela flows north along the west coast.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The cold current that flows along the coast of California is the",
+  "options": [
+   "Gulf Stream",
+   "California Current",
+   "Kuroshio",
+   "Alaska Current"
+  ],
+  "answerIndex": 1,
+  "explanation": "The cold California Current flows south along the west coast of the USA and helps cause fog in San Francisco.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q39 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 39,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Oyashio is a cold current in the",
+  "options": [
+   "South Atlantic",
+   "Indian Ocean",
+   "North-west Pacific",
+   "North-east Atlantic"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Oyashio flows south from the Bering Sea and meets the warm Kuroshio off Japan, creating rich fishing grounds.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q40 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 40,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The time interval between two successive high tides at a place is about",
+  "options": [
+   "12 hours 25 minutes",
+   "24 hours",
+   "6 hours",
+   "18 hours"
+  ],
+  "answerIndex": 0,
+  "explanation": "Most places get two high tides a day about 12 hours 25 minutes apart, because the Moon rises about 50 minutes later each day.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q41 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 41,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "A ring-shaped coral reef enclosing a lagoon is called",
+  "options": [
+   "Fringing reef",
+   "Barrier reef",
+   "Guyot",
+   "Atoll"
+  ],
+  "answerIndex": 3,
+  "explanation": "Atolls are common in the Pacific, the Maldives and Lakshadweep.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The continental shelf is generally widest off which coast of India?",
+  "options": [
+   "Kerala",
+   "Gujarat and the west coast north of Mumbai",
+   "Tamil Nadu",
+   "Andaman Islands"
+  ],
+  "answerIndex": 1,
+  "explanation": "The continental shelf off Gujarat and Mumbai is broad and shallow, which is why Mumbai High and the Cambay offshore oil fields are there.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q43 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 43,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Gulf Stream and North Atlantic Drift keep which country's ports ice-free in winter?",
+  "options": [
+   "Norway",
+   "Russia (Arctic coast)",
+   "Canada (Hudson Bay)",
+   "Greenland"
+  ],
+  "answerIndex": 0,
+  "explanation": "The warm North Atlantic Drift keeps Norwegian ports such as Narvik and Hammerfest ice-free even north of the Arctic Circle.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q44 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 44,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Red Sea is one of the most saline seas mainly because of",
+  "options": [
+   "Melting ice",
+   "Heavy rainfall",
+   "High evaporation and very little fresh water inflow",
+   "Many large rivers"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Red Sea lies in a hot, dry region with no large rivers flowing into it, so its salinity is about 41 ‰.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q45 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 45,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit4-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "4.7 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Great Barrier Reef is a",
+  "options": [
+   "Fringing reef",
+   "Atoll",
+   "Guyot",
+   "Barrier reef separated from the coast by a lagoon"
+  ],
+  "answerIndex": 3,
+  "explanation": "A barrier reef runs parallel to the coast with a wide, deep lagoon between them.",
+  "source": "YUDDAM 2027 Geography QB · Unit 4 Oceans · Q46 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 4 · Oceans",
+   "chapter": "4.7 Extra single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 46,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

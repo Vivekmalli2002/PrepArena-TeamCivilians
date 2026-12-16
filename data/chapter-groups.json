@@ -43,6 +43,54 @@
  ],
  "geography": [
   {
+   "chapter": "Unit 1 · Earth, Solar System and Time",
+   "match": "^1\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 2 · Interior, Rocks and Landforms",
+   "match": "^2\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 3 · Atmosphere and Climate",
+   "match": "^3\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 4 · Oceans",
+   "match": "^4\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 5 · World Geography",
+   "match": "^5\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 6 · India Physiography and Drainage",
+   "match": "^6\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 7 · India Climate, Soils, Forests and Wildlife",
+   "match": "^7\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 8 · Economic Geography of India",
+   "match": "^8\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 9 · Population and Human Geography",
+   "match": "^9\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 10 · Andhra Pradesh Geography",
+   "match": "^10\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 11 · Disaster Management",
+   "match": "^11\\.\\d+ "
+  },
+  {
+   "chapter": "Unit 12 · Places in the News 2025–26 (Annex)",
+   "match": "^12\\.\\d+ "
+  },
+  {
    "chapter": "Universe, Earth & maps",
    "match": "^(Universe|Latitude|Earth:|Geomorphology|Plate tectonics|General & physical)"
   },

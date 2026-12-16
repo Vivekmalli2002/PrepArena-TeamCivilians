@@ -13,7 +13,7 @@ describe("structured question banks (data/questions)", () => {
       for (const q of items) {
         expect(seen.has(q.id), `duplicate id ${q.id}`).toBe(false);
         seen.add(q.id);
-        expect(q.question.length).toBeGreaterThan(10);
+        expect(q.question.length).toBeGreaterThan(5); // 'Guyot is:' is a real one-line stem
         expect(q.options.length).toBeGreaterThanOrEqual(2);
         expect(new Set(q.options).size).toBe(q.options.length);
         expect(q.answerIndex).toBeGreaterThanOrEqual(0);

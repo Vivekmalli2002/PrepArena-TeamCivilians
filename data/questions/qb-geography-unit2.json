@@ -1,0 +1,2858 @@
+[
+ {
+  "id": "QB-geography-unit2-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.1 Interior of the Earth",
+  "subtopic": "Interior of the Earth",
+  "unit": null,
+  "question": "Which of the following is a direct source of information about the interior of the Earth?",
+  "options": [
+   "Study of seismic activity",
+   "Gravity anomaly",
+   "Surface rock from mining areas",
+   "Magnetic surveys"
+  ],
+  "answerIndex": 2,
+  "explanation": "Surface rock from mining areas is a direct source. Rocks and minerals taken out from mines and deep drill holes, and the magma brought up in volcanic eruptions, can be examined directly.\n\nSeismic waves, gravity anomalies, magnetic surveys and meteors are indirect sources: they let scientists infer the interior without seeing it. Seismic waves are the most important indirect source. The deepest drill so far, the Kola Superdeep Borehole in Russia, reached only about 12 km.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q1 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.1 Interior of the Earth",
+   "chapterNo": 1,
+   "part": "Interior of the Earth",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.1 Interior of the Earth",
+  "subtopic": "Interior of the Earth",
+  "unit": null,
+  "question": "The boundary between the crust and the mantle is ________ discontinuity.",
+  "options": [
+   "Gutenberg",
+   "Moho",
+   "Conrad",
+   "Lehmann"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Mohorovičić (Moho) discontinuity separates the crust from the mantle. It was identified in 1909 by the Croatian seismologist Andrija Mohorovičić.\n\nThe Conrad discontinuity lies within the crust (between the upper granitic and lower basaltic layers).\n\nThe Gutenberg discontinuity (about 2,900 km) separates the mantle from the outer core. The Lehmann discontinuity (about 5,150 km) separates the liquid outer core from the solid inner core.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q2 · PYQ APPSC G1 2018 · Q92",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.1 Interior of the Earth",
+   "chapterNo": 1,
+   "part": "Interior of the Earth",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.1 Interior of the Earth",
+  "subtopic": "Interior of the Earth",
+  "unit": null,
+  "question": "Match the discontinuities with the boundaries they mark: List-I a. Conrad b. Mohorovičić c. Repetti d. Gutenberg List-II i. Mantle and outer core ii. Upper crust (SIAL) and lower crust (SIMA) iii. Crust and mantle iv. Upper mantle and lower mantle",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "From the surface downwards the order is Conrad, Mohorovičić (Moho), Repetti, Gutenberg and Lehmann. Ramana Raju lists Repetti as the boundary between the upper and lower mantle (about 700 km).\n\nOrder questions are common: remember \"C–M–R–G–L\" from top to bottom. Gutenberg is at about 2,900 km, where S-waves stop.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q3 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.1 Interior of the Earth",
+   "chapterNo": 1,
+   "part": "Interior of the Earth",
+   "no": 3,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.1 Interior of the Earth",
+  "subtopic": "Interior of the Earth",
+  "unit": null,
+  "question": "Consider the following statements about the layers of the Earth: I. The oceanic crust is thinner than the continental crust. II. The mantle forms the largest part of the Earth by volume. III. The asthenosphere is the weak, partly molten upper part of the mantle and is a main source of magma. IV. The outer core is solid and the inner core is liquid. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. It reverses the cores. In fact, the outer core is liquid (S-waves cannot pass through it), and the inner core is solid because of the enormous pressure, even though it is very hot.\n\nStatements I, II and III are correct. The oceanic crust is about 5 km thick, the continental crust about 30 km (up to 70 km under the Himalaya). The mantle makes up about 83 per cent of the Earth's volume. The crust and the uppermost mantle together form the lithosphere; below it the asthenosphere (up to about 400 km) is weak and partly molten.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q4 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.1 Interior of the Earth",
+   "chapterNo": 1,
+   "part": "Interior of the Earth",
+   "no": 4,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.1 Interior of the Earth",
+  "subtopic": "Interior of the Earth",
+  "unit": null,
+  "question": "Match the layers with their other names: List-I a. Upper continental crust b. Oceanic crust / lower crust c. Core d. Crust and uppermost mantle together List-II i. SIMA (silica + magnesium) ii. NIFE (nickel + iron) iii. Lithosphere iv. SIAL (silica + aluminium)",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-iv, b-iii, c-i, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Eduard Suess named the layers by their chief elements: SIAL (silicon and aluminium) for the granitic continental crust, SIMA (silicon and magnesium) for the basaltic oceanic crust, and NIFE (nickel and iron) for the core. The core is also called the barysphere.\n\nThe lithosphere includes the crust and the rigid top of the mantle, about 100 km thick; the plates are pieces of the lithosphere.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q5 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.1 Interior of the Earth",
+   "chapterNo": 1,
+   "part": "Interior of the Earth",
+   "no": 5,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.1 Interior of the Earth",
+  "subtopic": "Interior of the Earth",
+  "unit": null,
+  "question": "Consider the following statements about the composition of the Earth: I. Oxygen is the most abundant element in the Earth's crust. II. Aluminium is the most abundant metal in the Earth's crust. III. Iron is the most abundant element in the Earth as a whole. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three are correct. In the crust the order by weight is oxygen (about 46.6 per cent) > silicon (27.7) > aluminium (8.1) > iron (5.0) > calcium > sodium > potassium > magnesium. Aluminium is the most abundant metal in the crust.\n\nFor the Earth as a whole iron is the most abundant element (about 32 per cent), because the core is mostly iron and nickel. Do not confuse \"crust\" with \"whole Earth\" in these questions.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q6 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.1 Interior of the Earth",
+   "chapterNo": 1,
+   "part": "Interior of the Earth",
+   "no": 6,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.1 Interior of the Earth",
+  "subtopic": "Interior of the Earth",
+  "unit": null,
+  "question": "Arrange the following layers of the Earth from the centre towards the surface: I. Mantle II. Outer core III. Crust IV. Inner core Select the correct answer using the codes given below:",
+  "options": [
+   "IV, II, I, III",
+   "II, IV, I, III",
+   "IV, I, II, III",
+   "III, I, II, IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "From the centre outwards the order is inner core, outer core, mantle and crust.\n\nThe Earth's average radius is about 6,371 km. Temperature rises with depth at about 1 °C for every 32 metres near the surface, and the centre is thought to be about 5,000–6,000 °C.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q7 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.1 Interior of the Earth",
+   "chapterNo": 1,
+   "part": "Interior of the Earth",
+   "no": 7,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+  "subtopic": "Earthquakes, Seismic Waves and Tsunamis",
+  "unit": null,
+  "question": "Identify the incorrect statement:",
+  "options": [
+   "At the focus of an earthquake, the energy is released.",
+   "The point on the surface nearest to the focus is called epicentre.",
+   "Epicentre is the first one to experience the waves.",
+   "Epicentre is a point directly below the focus."
+  ],
+  "answerIndex": 3,
+  "explanation": "The fourth statement is incorrect. The epicentre is the point on the surface directly above the focus, not below it.\n\nThe focus (hypocentre) is the point inside the Earth where the rocks break and energy is released. The epicentre, being the nearest surface point, is the first place on the surface to receive the waves and usually suffers the most damage.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q8 · PYQ APPSC G2 2024 · Q32",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+   "chapterNo": 2,
+   "part": "Earthquakes, Seismic Waves and Tsunamis",
+   "no": 8,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+  "subtopic": "Earthquakes, Seismic Waves and Tsunamis",
+  "unit": null,
+  "question": "What is the cause of earthquakes in the region from the Himalayas to the Arakan Yoma?",
+  "options": [
+   "Collision of Pacific Plate and Indian Plate",
+   "Collision of Indian Plate and Tibetan Plate",
+   "Collision of Eurasian Plate and Indian Plate",
+   "Construction of dams on the Ganga and Brahmaputra"
+  ],
+  "answerIndex": 2,
+  "explanation": "Earthquakes along the Himalayan arc are caused by the collision of the Indian Plate with the Eurasian Plate, which began about 40–50 million years ago and still continues at a few centimetres a year. Along the eastern margin (Arakan Yoma in Myanmar) the Indian Plate is being pushed (subducted) under the Burma microplate.\n\nThere is no separate \"Tibetan Plate\" among the major plates, and the Pacific Plate does not touch the Indian Plate. Reservoirs can trigger small earthquakes (as at Koyna in 1967), but they are not the cause of Himalayan seismicity.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q9 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+   "chapterNo": 2,
+   "part": "Earthquakes, Seismic Waves and Tsunamis",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+  "subtopic": "Earthquakes, Seismic Waves and Tsunamis",
+  "unit": null,
+  "question": "Out of the events given below, which is the most important cause of tsunami?",
+  "options": [
+   "Fault movement on the sea floor",
+   "Underwater landslide",
+   "Underwater volcanic explosions",
+   "Underwater mining explosions"
+  ],
+  "answerIndex": 0,
+  "explanation": "Most tsunamis are caused by sudden fault movement on the sea floor during large undersea earthquakes, which lifts or drops a huge mass of water.\n\nUnderwater landslides and volcanic eruptions can also cause tsunamis, but less often. The 26 December 2004 Indian Ocean tsunami came from a magnitude-9.1 earthquake off Sumatra. \"Tsunami\" is a Japanese word meaning \"harbour wave\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q10 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+   "chapterNo": 2,
+   "part": "Earthquakes, Seismic Waves and Tsunamis",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+  "subtopic": "Earthquakes, Seismic Waves and Tsunamis",
+  "unit": null,
+  "question": "Consider the following statements about seismic waves: I. P-waves are the fastest and reach the surface first. II. S-waves can travel through solids, liquids and gases. III. Surface waves are the last to reach the seismograph and cause the most destruction. IV. The S-wave shadow zone shows that the outer core is liquid. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, III and IV only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement II is wrong. S-waves (secondary or shear waves) travel only through solids. P-waves (primary waves) can pass through solids, liquids and gases.\n\nStatements I, III and IV are correct. P-waves are longitudinal and fastest. Surface (L) waves arrive last but do the most damage. Because S-waves do not come through the core, there is a large S-wave shadow zone beyond 105° from the epicentre, which proves the outer core is liquid. The P-wave shadow zone lies between 105° and 145°.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q11 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+   "chapterNo": 2,
+   "part": "Earthquakes, Seismic Waves and Tsunamis",
+   "no": 11,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+  "subtopic": "Earthquakes, Seismic Waves and Tsunamis",
+  "unit": null,
+  "question": "Consider the following statements about the measurement of earthquakes: I. The Richter scale measures the magnitude, that is, the energy released by an earthquake. II. The Mercalli scale measures the intensity, that is, the damage caused. III. Each whole number increase on the Richter scale means about ten times more ground movement. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three statements are correct. The Richter scale (Charles Richter, 1935) measures magnitude and is logarithmic: one step higher means about ten times the amplitude and about 32 times the energy. The modified Mercalli scale (I to XII) rates intensity from observed effects and damage.\n\nAn instrument that records earthquake waves is a seismograph; lines joining places of equal intensity are isoseismal lines. Scientists today mostly use the moment magnitude scale, but exam questions still refer to Richter.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q12 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+   "chapterNo": 2,
+   "part": "Earthquakes, Seismic Waves and Tsunamis",
+   "no": 12,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+  "subtopic": "Earthquakes, Seismic Waves and Tsunamis",
+  "unit": null,
+  "question": "The earthquake at Koyna (Maharashtra) in 1967 is an example of",
+  "options": [
+   "Volcanic earthquake",
+   "Reservoir-induced earthquake",
+   "Collapse earthquake",
+   "Explosion earthquake"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Koyna earthquake of 1967 (magnitude about 6.3) is the best-known example of a reservoir-induced earthquake, thought to be triggered by the load and seepage of water of the Koyna dam reservoir in a stable part of the Peninsula.\n\nMost earthquakes are tectonic (caused by movement along faults). Volcanic earthquakes occur near active volcanoes; collapse earthquakes occur when underground mines or caves fall in; explosion earthquakes are caused by nuclear or chemical explosions.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q13 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+   "chapterNo": 2,
+   "part": "Earthquakes, Seismic Waves and Tsunamis",
+   "no": 13,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+  "subtopic": "Earthquakes, Seismic Waves and Tsunamis",
+  "unit": null,
+  "question": "About 80 per cent of the world's large earthquakes occur in the",
+  "options": [
+   "Circum-Pacific belt",
+   "Mid-Atlantic belt",
+   "Alpine–Himalayan belt",
+   "East African Rift belt"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Circum-Pacific belt, also called the \"Ring of Fire\", has about 80 per cent of the world's largest earthquakes and most of its active volcanoes, because the Pacific Plate is surrounded by subduction zones.\n\nThe Alpine–Himalayan (Mediterranean–Asian) belt comes second, with about 17 per cent. The mid\u0002oceanic ridges have many but mostly shallow and weaker earthquakes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q14 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.2 Earthquakes, Seismic Waves and Tsunamis",
+   "chapterNo": 2,
+   "part": "Earthquakes, Seismic Waves and Tsunamis",
+   "no": 14,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Consider the following statements: I. According to Continental Drift Theory, about 150 million years ago, Pangaea, the super continent, had split into Laurasia and Gondwanaland. II. About 65 million years ago, Gondwanaland further broke up to give rise to other continents. Which of the above statements is/are correct?",
+  "options": [
+   "Statement I only",
+   "Statement II only",
+   "Both of them",
+   "None of them"
+  ],
+  "answerIndex": 1,
+  "explanation": "The standard answer is Statement II only (APPSC has not published a key for G2 2024). Statement I is wrong because of its date. According to the NCERT, Pangaea began to split about 200 million years ago into Laurasia in the north and Gondwanaland in the south.\n\nLaurasia and Gondwanaland then broke into smaller continents; the break-up of Gondwanaland was well advanced by the end of the Cretaceous, about 65 million years ago. Alfred Wegener put forward the Continental Drift theory in 1912; the super-continent Pangaea was surrounded by the ocean Panthalassa, and the Tethys Sea lay between Laurasia and Gondwanaland.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q15 · PYQ APPSC G2 2024 · Q31",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 15,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Which of the following mountains are young fold mountains?",
+  "options": [
+   "The Appalachians",
+   "The Aravalis",
+   "The Alps",
+   "The Urals"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Alps are young fold mountains formed during the Alpine (Tertiary) orogeny, like the Himalaya, Andes, Rockies and Atlas.\n\nThe Appalachians (USA), the Urals (Russia) and the Aravallis (India) are old fold mountains that have been worn down by long erosion. The Aravallis are among the oldest fold mountains in the world.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q16 · PYQ APPSC G2 2024 · Q40",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 16,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Which of the following were offered as evidence for the Continental Drift theory? I. The jig-saw fit of the coasts of South America and Africa II. Rocks of the same age on the coasts of Brazil and West Africa III. Tillite deposits found in India and other southern continents IV. Fossils of Mesosaurus found in South Africa and Brazil Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four were used as evidence. The coasts of South America and Africa fit together; rock belts of the same age (about 2,000 million years) occur on the Brazil and West African coasts; tillite (glacial deposit) of the Gondwana system in India matches deposits in the other southern continents; and the small reptile Mesosaurus, which lived in shallow fresh water, is found only in South Africa and Brazil.\n\nPlacer gold deposits on the Ghana coast without any source rock nearby also suggest that Ghana was once joined to Brazil. Wegener could not explain the forces that moved continents: he suggested pole\u0002fleeing and tidal forces, which were found too weak.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q17 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 17,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Match the theory with the scientist: List-I a. Continental drift (1912) b. Convection currents in the mantle (1930s) c. Sea-floor spreading (1961) d. Plate tectonics (1967) List-II i. Harry Hess ii. Alfred Wegener iii. McKenzie, Parker and Morgan iv. Arthur Holmes",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Wegener proposed continental drift in 1912. Arthur Holmes suggested in the 1930s that convection currents in the mantle could move continents. Harry Hess proposed sea-floor spreading in 1961.\n\nMcKenzie and Parker, and separately Morgan, outlined plate tectonics in 1967.\n\nThe order of the ideas (drift → convection → sea-floor spreading → plate tectonics) is often asked as a chronology question.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q18 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 18,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Consider the following statements about sea-floor spreading: I. Rocks near the mid-oceanic ridges are the youngest, and they get older away from the ridges. II. The oceanic crust is nowhere older than about 200 million years. III. Sediments on the ocean floor are thickest near the mid-oceanic ridges. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. Sediments are thinnest near the mid-oceanic ridges, where the crust is new, and become thicker away from them, where the crust is older.\n\nStatements I and II are correct. New crust forms at the ridges and spreads outward, so rock age increases away from the ridge and the magnetic stripes on both sides are mirror images. The oldest oceanic crust is under 200 million years, while continental rocks are up to about 3,200–4,000 million years old.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q19 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 19,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Match the plate boundaries with their examples: List-I a. Divergent (constructive) b. Convergent (destructive) c. Transform (conservative) d. Continental rift List-II i. San Andreas Fault, California ii. East African Rift Valley iii. Andes and the Peru–Chile Trench iv. Mid-Atlantic Ridge",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "At divergent boundaries plates move apart and new crust is made, as along the Mid-Atlantic Ridge. At convergent boundaries one plate sinks under another (subduction), forming trenches and fold mountains such as the Andes. At transform boundaries plates slide past each other, as along the San Andreas Fault.\n\nThe East African Rift Valley is a divergent boundary on a continent, where Africa is slowly splitting. The East Pacific Rise has the fastest spreading rate (over 15 cm per year).",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q20 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 20,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Which of the following are major lithospheric plates? I. Pacific Plate II. Nazca Plate III. Indo-Australian Plate IV. Antarctic Plate V. Cocos Plate Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and III only",
+   "I, III and IV only",
+   "II, IV and V only",
+   "I, III, IV and V only"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Nazca and Cocos plates are minor plates. The seven major plates are the Pacific (the largest), North American, South American, Eurasian, African, Indo-Australian and Antarctic plates.\n\nMinor plates include Nazca (off South America), Cocos (west of Central America), Arabian, Philippine, Caribbean, Caroline, Fuji and Juan de Fuca. The Indian Plate is often shown together with the Australian Plate as the Indo-Australian Plate.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q21 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 21,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Match the mountains with their type: List-I a. Alps b. Vosges c. Mount Fuji d. Aravalli List-II i. Block mountain ii. Volcanic mountain iii. Old fold (residual) mountain iv. Young fold mountain",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-i, b-iii, c-ii, d-iv",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Alps are young fold mountains. The Vosges (France) and the Black Forest (Germany), on either side of the Rhine rift valley, are block mountains (horsts). Mount Fuji (Japan) is a volcanic mountain (a composite volcano).\n\nThe Aravallis are old fold mountains reduced to a residual range. Other block mountains: the Sierra Nevada (USA) and, in India, the Satpura range is often given as an example. A rift valley (graben) is formed when a block sinks between two faults, for example the Narmada and Tapi valleys.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q22 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 22,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Which one of the following is not a young fold mountain?",
+  "options": [
+   "Rockies",
+   "Himalaya",
+   "Sierra Nevada",
+   "Alps"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Sierra Nevada in California is a block mountain, raised along a fault. G1 2018 asked \"Sierra Nevada is the name of …\" with the answer \"a mountain in America\".\n\nThe Rockies, Himalaya and Alps are young fold mountains of the Tertiary period. The Andes are the longest mountain range in the world, and the Himalaya contain the highest peaks.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q23 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 23,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.3 Continental Drift, Plate Tectonics and Mountains",
+  "subtopic": "Continental Drift, Plate Tectonics and Mountains",
+  "unit": null,
+  "question": "Consider the following statements: I. Orogeny is the process of mountain building through severe folding. II. Epeirogeny is the process of uplift or warping of large parts of the crust and is called continent building. III. Both orogeny and epeirogeny are exogenic processes. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I, II and III",
+   "I and II only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. Orogeny and epeirogeny are both endogenic processes; they are parts of diastrophism, caused by forces inside the Earth.\n\nStatements I and II are correct. G1 2024 (Q93) set the trap the other way round: \"Orogeny is the continent building process\" was the incorrect statement. Remember: orogeny = mountain building; epeirogeny = continent building.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q24 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.3 Continental Drift, Plate Tectonics and Mountains",
+   "chapterNo": 3,
+   "part": "Continental Drift, Plate Tectonics and Mountains",
+   "no": 24,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.4 Volcanoes and Intrusive Landforms",
+  "subtopic": "Volcanoes and Intrusive Landforms",
+  "unit": null,
+  "question": "Following are the intrusive landforms of volcanic activity and their characteristic features: I. Batholiths : Huge mass of igneous rocks, usually granite at the deeper layers of the crust. II. Phacoliths : Large igneous mounds with a dome-shaped upper surface. III. Dykes : Wall-like structures developed by solidifying almost perpendicular to the ground. IV. Sills : The near horizontal bodies of intrusive igneous rocks. Which of the above are correctly matched?",
+  "options": [
+   "I, II and III",
+   "I, II and IV",
+   "I, III and IV",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Pair II is wrong. A large igneous mound with a dome-shaped upper surface and a level base is a laccolith, not a phacolith. A phacolith is a wavy mass of intrusive rock found at the base of synclines or the top of anticlines in folded rocks.\n\nPairs I, III and IV are correct. A batholith is a huge dome of granite formed deep in the crust. A dyke is a vertical, wall-like intrusion that cuts across layers; many dykes fed the Deccan Traps. A sill (thin form: sheet) lies horizontally between layers. A lopolith is a saucer-shaped intrusion.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q25 · PYQ APPSC G1 2024 · Q91",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.4 Volcanoes and Intrusive Landforms",
+   "chapterNo": 4,
+   "part": "Volcanoes and Intrusive Landforms",
+   "no": 25,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.4 Volcanoes and Intrusive Landforms",
+  "subtopic": "Volcanoes and Intrusive Landforms",
+  "unit": null,
+  "question": "Which one among the following is a volcanic mountain?",
+  "options": [
+   "Mt. Everest",
+   "Mt. Etna",
+   "Mont Blanc",
+   "K2"
+  ],
+  "answerIndex": 1,
+  "explanation": "Mount Etna on the island of Sicily (Italy) is a volcanic mountain and the most active volcano in Europe. It is a composite (strato) volcano.\n\nMount Everest and K2 are peaks of the young fold mountains of the Himalaya and Karakoram, and Mont Blanc is the highest peak of the Alps, also a fold mountain.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q26 · PYQ APPSC G1 2018 · Q95",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.4 Volcanoes and Intrusive Landforms",
+   "chapterNo": 4,
+   "part": "Volcanoes and Intrusive Landforms",
+   "no": 26,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.4 Volcanoes and Intrusive Landforms",
+  "subtopic": "Volcanoes and Intrusive Landforms",
+  "unit": null,
+  "question": "Yellowstone National Park, which is famous for geysers and hot springs, is located in",
+  "options": [
+   "USA",
+   "Canada",
+   "New Zealand",
+   "Iceland"
+  ],
+  "answerIndex": 0,
+  "explanation": "Yellowstone National Park lies mainly in Wyoming, USA. Founded in 1872, it is the world's first national park and sits over a volcanic hotspot; Old Faithful is its best-known geyser.\n\nIceland and New Zealand also have many geysers (the word \"geyser\" comes from Geysir in Iceland), which is why they are used as distractors.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q27 · PYQ APPSC G1 2018 · Q94",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.4 Volcanoes and Intrusive Landforms",
+   "chapterNo": 4,
+   "part": "Volcanoes and Intrusive Landforms",
+   "no": 27,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.4 Volcanoes and Intrusive Landforms",
+  "subtopic": "Volcanoes and Intrusive Landforms",
+  "unit": null,
+  "question": "Match the volcanoes with their countries: List-I a. Etna b. Fuji c. Kilauea d. Merapi List-II i. USA (Hawaii) ii. Italy iii. Indonesia iv. Japan",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-iv, c-ii, d-i",
+   "a-i, b-ii, c-iv, d-iii"
+  ],
+  "answerIndex": 1,
+  "explanation": "Etna is in Sicily, Italy; Fuji is in Japan; Kilauea, one of the world's most active volcanoes, is on the island of Hawaii; and Merapi is in Java, Indonesia.\n\nOther volcanoes asked: Stromboli (Italy), called the \"Lighthouse of the Mediterranean\" because it erupts almost continuously; Vesuvius (Italy), which buried Pompeii in 79 AD; Cotopaxi (Ecuador); Kilimanjaro (Tanzania), a dormant volcano and the highest peak of Africa; Mauna Loa (Hawaii), a shield volcano.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q28 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.4 Volcanoes and Intrusive Landforms",
+   "chapterNo": 4,
+   "part": "Volcanoes and Intrusive Landforms",
+   "no": 28,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.4 Volcanoes and Intrusive Landforms",
+  "subtopic": "Volcanoes and Intrusive Landforms",
+  "unit": null,
+  "question": "Consider the following statements about volcanoes: I. Shield volcanoes are built of fluid basaltic lava and have gentle slopes. II. Composite volcanoes are built of alternating layers of lava and ash and are explosive. III. The Deccan Traps are an example of flood basalt (fissure eruption). IV. Barren Island in the Andaman Sea is India's only active volcano. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I and IV only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All four statements are correct. Shield volcanoes (such as Mauna Loa) are broad with gentle slopes; composite or strato volcanoes (such as Fuji, Vesuvius, Etna) are steep and explosive; huge outpourings of lava from fissures formed the Deccan Traps about 60–65 million years ago.\n\nBarren Island (Andaman and Nicobar Islands) is India's only active volcano; Narcondam is dormant.\n\nBaratang Island has mud volcanoes. A caldera is a large depression formed when the top of a volcano collapses, for example Lake Toba in Sumatra.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q29 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.4 Volcanoes and Intrusive Landforms",
+   "chapterNo": 4,
+   "part": "Volcanoes and Intrusive Landforms",
+   "no": 29,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.4 Volcanoes and Intrusive Landforms",
+  "subtopic": "Volcanoes and Intrusive Landforms",
+  "unit": null,
+  "question": "The most abundant gas released during volcanic eruptions is",
+  "options": [
+   "Carbon dioxide",
+   "Sulphur dioxide",
+   "Hydrogen sulphide",
+   "Water vapour"
+  ],
+  "answerIndex": 3,
+  "explanation": "Water vapour makes up most of the gases released by volcanoes, followed by carbon dioxide and sulphur dioxide.\n\nSulphur dioxide forms tiny sulphate particles in the stratosphere that reflect sunlight, so very large eruptions (for example Mount Pinatubo, 1991) can cool the Earth for a year or two.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q30 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.4 Volcanoes and Intrusive Landforms",
+   "chapterNo": 4,
+   "part": "Volcanoes and Intrusive Landforms",
+   "no": 30,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Granite is a/an",
+  "options": [
+   "Extrusive Igneous rock",
+   "Intrusive Igneous rock",
+   "Mechanically formed Sedimentary rock",
+   "Mechanically formed Metamorphic rock"
+  ],
+  "answerIndex": 1,
+  "explanation": "Granite is an intrusive (plutonic) igneous rock. It forms when magma cools slowly deep inside the crust, so it has large, visible crystals of quartz, feldspar and mica.\n\nExtrusive (volcanic) igneous rocks such as basalt form when lava cools quickly at the surface and have fine crystals. Granite metamorphoses into gneiss.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q31 · PYQ APPSC G2 2024 · Q33",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 31,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Consider the following statements: I. Silicon and oxygen are common elements in all types of feldspar and sodium, potassium, calcium, aluminium etc. are found in specific feldspar variety. II. Almost one-fourth of the Earth's crust is composed of feldspar and quartz. Which of the above statements is/are correct?",
+  "options": [
+   "Statement I only",
+   "Statement II only",
+   "Both of them",
+   "None of them"
+  ],
+  "answerIndex": 0,
+  "explanation": "Only Statement I is correct. Silicon and oxygen are present in all feldspars, while sodium, potassium, calcium and aluminium occur in particular varieties.\n\nStatement II is wrong because feldspar alone makes up about half of the Earth's crust; it is the most abundant mineral group. Quartz (silica) is a major part of sand and granite. Other common minerals are pyroxene (about 10 per cent of the crust), amphibole, mica and olivine.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q32 · PYQ APPSC G1 2024 · Q92",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 32,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Phlogopite and Pegmatite minerals are related to",
+  "options": [
+   "Petroleum",
+   "Mica",
+   "Iron ore",
+   "Gold"
+  ],
+  "answerIndex": 1,
+  "explanation": "Phlogopite is a member of the mica group (magnesium mica), and mica occurs mainly in pegmatite veins of granite.\n\nIndia is a leading producer of sheet mica. Andhra Pradesh (Nellore district, the Gudur–Sydapuram belt) is the largest mica-producing State, followed by Rajasthan and Jharkhand. Mica is used in electrical and electronic industries because it is a good insulator.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q33 · PYQ APPSC G1 2022 · Q114",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 33,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Match the original rock with the metamorphic rock it changes into: List-I a. Limestone b. Sandstone c. Shale d. Granite List-II i. Gneiss ii. Slate iii. Quartzite iv. Marble",
+  "options": [
+   "a-iii, b-i, c-ii, d-iv",
+   "a-i, b-ii, c-iii, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "answerIndex": 3,
+  "explanation": "Heat and pressure change limestone into marble, sandstone into quartzite, shale into slate (and then schist), and granite into gneiss. Coal changes into graphite.\n\nThe Taj Mahal is built of marble from Makrana in Rajasthan. Metamorphic rocks can form from both igneous and sedimentary rocks.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q34 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 34,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Consider the following statements about rocks: I. Fossils are generally found in sedimentary rocks. II. Coal and petroleum occur in sedimentary rocks. III. Sedimentary rocks cover about three-quarters of the land surface but form only about 5 per cent of the crust by volume. IV. Marble is an igneous rock. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement IV is wrong. Marble is a metamorphic rock formed from limestone.\n\nStatements I, II and III are correct. Sedimentary rocks form in layers (strata) from deposited material, so plants and animals buried in them become fossils; coal and petroleum are found in them. Sedimentary rocks cover about 75 per cent of the land surface but make up only about 5 per cent of the crust, which is mostly igneous and metamorphic rock.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q35 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 35,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Match the sedimentary rocks with how they are formed: List-I a. Sandstone b. Rock salt c. Coal d. Conglomerate List-II i. Chemically formed by evaporation ii. Mechanically formed from rounded pebbles iii. Mechanically formed from sand grains iv. Organically formed from plant remains",
+  "options": [
+   "a-iii, b-ii, c-iv, d-i",
+   "a-iii, b-i, c-iv, d-ii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-i, c-iii, d-ii"
+  ],
+  "answerIndex": 1,
+  "explanation": "Sandstone, shale and conglomerate are mechanically (clastic) formed sedimentary rocks made of broken pieces of older rock. Rock salt and gypsum are chemically formed when water evaporates.\n\nCoal, chalk and some limestones are organically formed from the remains of plants and animals.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q36 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 36,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Which one of the following rocks is different from the other three in its mode of origin?",
+  "options": [
+   "Marble",
+   "Limestone",
+   "Sandstone",
+   "Shale"
+  ],
+  "answerIndex": 0,
+  "explanation": "Marble is a metamorphic rock, while limestone, sandstone and shale are sedimentary rocks.\n\nIn odd-one-out questions, first sort each item into igneous, sedimentary or metamorphic. Igneous examples: granite, basalt, gabbro, pumice, obsidian. Metamorphic: marble, quartzite, slate, schist, gneiss, graphite.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q37 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 37,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Arrange the following minerals in increasing order of hardness on the Mohs scale: I. Quartz II. Talc III. Diamond IV. Calcite Select the correct answer using the codes given below:",
+  "options": [
+   "IV, II, I, III",
+   "II, IV, I, III",
+   "II, I, IV, III",
+   "IV, I, II, III"
+  ],
+  "answerIndex": 1,
+  "explanation": "On the Mohs scale talc is 1 (softest), calcite 3, quartz 7 and diamond 10 (hardest). So the increasing order is talc, calcite, quartz, diamond.\n\nThe full scale is talc, gypsum, calcite, fluorite, apatite, orthoclase feldspar, quartz, topaz, corundum and diamond. Talc (soapstone) is a magnesium silicate.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q38 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 38,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.5 Rocks and Minerals",
+  "subtopic": "Rocks and Minerals",
+  "unit": null,
+  "question": "Consider the following statements about the rock cycle: I. Igneous rocks are called primary rocks because all other rocks form from them in the beginning. II. Metamorphic rocks can be formed only from sedimentary rocks. III. Any rock can be melted and re-form as igneous rock. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement II is wrong. Metamorphic rocks can form from igneous rocks (granite to gneiss) as well as sedimentary rocks (limestone to marble), and even from older metamorphic rocks.\n\nStatements I and III are correct. Igneous rocks are the primary or parent rocks. In the rock cycle, rocks are weathered into sediments, changed by heat and pressure, melted and re-formed, so any type can become any other type.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q39 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.5 Rocks and Minerals",
+   "chapterNo": 5,
+   "part": "Rocks and Minerals",
+   "no": 39,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+  "subtopic": "Geomorphic Processes, Soil Formation and Geo-heritage",
+  "unit": null,
+  "question": "Identify the incorrect statement:",
+  "options": [
+   "Geomorphic processes bring about changes in the configuration of the surface of the Earth.",
+   "Diastrophism and volcanism are endogenic geomorphic processes.",
+   "The endogenic and exogenic forces cause physical stresses and chemical actions on earth materials.",
+   "Orogeny is the continental building process."
+  ],
+  "answerIndex": 3,
+  "explanation": "The fourth statement is incorrect. Orogeny is the process of mountain building, which involves severe folding of the crust. Continent building, by uplift or warping of large areas, is epeirogeny.\n\nThe other statements are correct. Endogenic processes (diastrophism and volcanism) come from inside the Earth and build relief; exogenic processes (weathering, mass movement, erosion and deposition) come from the atmosphere and wear relief down. Diastrophism includes orogeny, epeirogeny, earthquakes and plate tectonics.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q40 · PYQ APPSC G1 2024 · Q93",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+   "chapterNo": 6,
+   "part": "Geomorphic Processes, Soil Formation and Geo-heritage",
+   "no": 40,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+  "subtopic": "Geomorphic Processes, Soil Formation and Geo-heritage",
+  "unit": null,
+  "question": "Soil formation is controlled by the following factors: I. Parent material II. Topography III. Climate IV. Biological activity V. Time Which of the above are active factors?",
+  "options": [
+   "I, II and III",
+   "I and III only",
+   "III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Climate and biological activity are the active factors of soil formation. Climate (temperature and moisture) drives weathering and leaching, and living organisms add humus and mix the soil.\n\nParent material, topography and time are passive (controlling) factors. NCERT lists all five as the factors of soil formation.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q41 · PYQ APPSC G1 2024 · Q94",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+   "chapterNo": 6,
+   "part": "Geomorphic Processes, Soil Formation and Geo-heritage",
+   "no": 41,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+  "subtopic": "Geomorphic Processes, Soil Formation and Geo-heritage",
+  "unit": null,
+  "question": "Match the following Geographical Heritage Sites with the States (location): List I: a. Lonar Lake b. Siwalik Fossil Park c. Akal Wood Fossil Park d. Pillow Lava at Nomira List II: I. Odisha II. Rajasthan III. Maharashtra IV. Himachal Pradesh",
+  "options": [
+   "a-I, b-II, c-III, d-IV",
+   "a-III, b-IV, c-II, d-I",
+   "a-II, b-IV, c-III, d-I",
+   "a-III, b-IV, c-I, d-II"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct matching is a-III, b-IV, c-II, d-I. Lonar Lake (Buldhana, Maharashtra) is a crater lake formed by a meteorite impact in basalt; it is also a Ramsar site. The Siwalik Fossil Park is at Saketi (Sirmaur, Himachal Pradesh), and the Akal Wood Fossil Park is near Jaisalmer (Rajasthan). The pillow lavas at Nomira are in Keonjhar district, Odisha.\n\nGeo-heritage sites are declared by the Geological Survey of India. Andhra Pradesh sites include the Erra Matti Dibbalu (red sand dunes, Visakhapatnam), the natural arch near Tirumala, the Eparchaean Unconformity near Tirupati, and the volcanogenic bedded barytes at Mangampeta (Kadapa). The Eparchaean Unconformity near Kalinjar (Banda, UP) was declared in 2026.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q42 · PYQ APPSC G1 2022 · Q106",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+   "chapterNo": 6,
+   "part": "Geomorphic Processes, Soil Formation and Geo-heritage",
+   "no": 42,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+  "subtopic": "Geomorphic Processes, Soil Formation and Geo-heritage",
+  "unit": null,
+  "question": "Consider the following statements about weathering: I. Weathering is the breaking down of rocks in place, without large-scale movement of material. II. Exfoliation (onion-peeling) is common in hot deserts where day and night temperatures differ greatly. III. Carbonation and oxidation are examples of physical weathering. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. Carbonation (for example, rainwater with carbon dioxide dissolving limestone), oxidation (rusting of iron in rocks), hydration and solution are chemical weathering processes.\n\nStatements I and II are correct. Weathering happens in situ, which is how it differs from erosion.\n\nExfoliation (unloading and repeated heating and cooling), frost wedging and granular disintegration are physical (mechanical) weathering. Weathering, mass movement, erosion and transport together are called denudation.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q43 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+   "chapterNo": 6,
+   "part": "Geomorphic Processes, Soil Formation and Geo-heritage",
+   "no": 43,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+  "subtopic": "Geomorphic Processes, Soil Formation and Geo-heritage",
+  "unit": null,
+  "question": "Match the soil-forming processes with the conditions in which they mainly take place: List-I a. Laterisation b. Podzolisation c. Calcification d. Gleisation List-II i. Cool and humid areas under coniferous forests ii. Hot and humid areas with heavy rainfall iii. Waterlogged, poorly drained areas iv. Dry areas with low rainfall",
+  "options": [
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-ii, c-iv, d-iii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-i, c-iv, d-iii"
+  ],
+  "answerIndex": 3,
+  "explanation": "Laterisation happens in hot, wet areas, where heavy rain washes out silica and leaves iron and aluminium oxides; this forms laterite soils. Podzolisation happens in cool, humid regions under conifer forests, giving acidic, leached podzol soils.\n\nCalcification occurs in dry regions, where evaporation brings up calcium carbonate. Gleisation occurs where soil is waterlogged and short of oxygen. The layers of a soil profile are the O (organic), A (topsoil), B (subsoil) and C (weathered parent material) horizons.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q44 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+   "chapterNo": 6,
+   "part": "Geomorphic Processes, Soil Formation and Geo-heritage",
+   "no": 44,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+  "subtopic": "Geomorphic Processes, Soil Formation and Geo-heritage",
+  "unit": null,
+  "question": "Who among the following put forward the concept of the \"geographical cycle of erosion\" (youth, maturity and old age)?",
+  "options": [
+   "W. M. Davis",
+   "Walther Penck",
+   "L. C. King",
+   "James Hutton"
+  ],
+  "answerIndex": 0,
+  "explanation": "William Morris Davis put forward the geographical (normal) cycle of erosion, in which a landscape passes through youth, maturity and old age and is finally reduced to a peneplain. Ramana Raju calls him the father of geomorphology.\n\nWalther Penck stressed the rate of uplift compared with the rate of erosion. L. C. King described the formation of pediplains in dry regions. James Hutton gave the principle of uniformitarianism: \"the present is the key to the past\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q45 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.6 Geomorphic Processes, Soil Formation and Geo-heritage",
+   "chapterNo": 6,
+   "part": "Geomorphic Processes, Soil Formation and Geo-heritage",
+   "no": 45,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Match the following: List I (Landform): a. Delta b. Cirque c. Cliffs d. Sand Dunes List II (Geomorphic agent): I. Waves and Currents II. Winds III. Running water IV. Glaciers",
+  "options": [
+   "a-I, b-II, c-III, d-IV",
+   "a-III, b-IV, c-II, d-I",
+   "a-III, b-IV, c-I, d-II",
+   "a-IV, b-III, c-I, d-II"
+  ],
+  "answerIndex": 2,
+  "explanation": "The correct matching is a-III, b-IV, c-I, d-II. A delta is deposited by running water at a river mouth; a cirque (corrie) is a bowl-shaped hollow cut by a glacier; cliffs are cut by sea waves; sand dunes are piled up by wind.\n\nTip for match questions: first fix the pairs you are sure of (dunes–wind, delta–river) and eliminate options. (Standard key; APPSC has not published a G2 2024 key.)",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q46 · PYQ APPSC G2 2024 · Q34",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 46,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Consider the following two statements and choose the appropriate answer: A. Gorges and Canyons represent V-shaped valleys. B. Gorges are the extended forms of Canyons.",
+  "options": [
+   "Statement B is correct",
+   "Both A and B are correct",
+   "Neither A nor B is correct",
+   "Statement A is correct"
+  ],
+  "answerIndex": 3,
+  "explanation": "Only Statement A is correct. Both gorges and canyons are deep, narrow, V-shaped valleys cut by rivers.\n\nStatement B is wrong because it reverses the relation: a canyon is a variant (an extended form) of a gorge. A gorge has almost equal width at the top and bottom and forms in hard rocks, while a canyon has step-like sides and is wider at the top, typically formed in horizontal sedimentary rocks. The Grand Canyon on the Colorado River (USA) is the classic example.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q47 · PYQ APPSC G1 2018 · Q97",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 47,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Till, moraine and boulder clay are depositional landforms due to",
+  "options": [
+   "Surface water activity",
+   "Underground water activity",
+   "Aerial activity",
+   "Glacial activity"
+  ],
+  "answerIndex": 3,
+  "explanation": "Till, moraine and boulder clay are deposited by glaciers. When a glacier melts, it drops an unsorted mixture of boulders, gravel, sand and clay, called till or boulder clay; ridges of this material are moraines.\n\nOther glacial depositional landforms: drumlins (oval hills that give a \"basket of eggs\" landscape), eskers (long winding ridges of sand and gravel left by streams under the ice) and outwash plains. Erosional glacial landforms: cirques, arêtes, horns (such as the Matterhorn), U-shaped valleys, hanging valleys and fjords.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q48 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 48,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit2-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Match the landforms with the agents that form them: List-I a. Stalactites and stalagmites b. Arête and horn c. Sea stacks and arches d. Yardangs and zeugens List-II i. Glaciers ii. Sea waves iii. Wind iv. Groundwater in limestone (karst)",
+  "options": [
+   "a-i, b-iii, c-ii, d-iv",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iv, b-ii, c-i, d-iii"
+  ],
+  "answerIndex": 2,
+  "explanation": "Stalactites (hanging from cave roofs) and stalagmites (rising from cave floors) are depositional features of groundwater in limestone (karst) areas. Arêtes and horns are sharp ridges and peaks carved by glaciers.\n\nSea stacks and arches are carved by waves.\n\nYardangs and zeugens are ridges of rock shaped by wind erosion in deserts. Other karst features: sinkholes, dolines, uvalas, poljes and lapies. Borra Caves in Andhra Pradesh (Ananthagiri hills) are limestone caves with stalactites and stalagmites.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q49 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 49,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Which of the following are depositional landforms made by rivers? I. Alluvial fan II. Natural levee III. Point bar IV. Pothole V. Delta Select the correct answer using the codes given below:",
+  "options": [
+   "I, II and V only",
+   "I, II, III and V only",
+   "II, III, IV and V only",
+   "I, II, III, IV and V"
+  ],
+  "answerIndex": 1,
+  "explanation": "A pothole is an erosional feature: a round hole drilled into a rocky river bed by pebbles swirling in eddies.\n\nAlluvial fans, natural levees, point bars and deltas are depositional landforms.\n\nAn alluvial fan forms where a stream leaves the hills and drops its load (as along the Himalayan foothills); levees are raised banks built during floods; point bars form on the inner, slow-flowing side of a meander.\n\nOther erosional river features: V-shaped valleys, gorges, canyons, waterfalls, plunge pools and incised meanders. An ox-bow lake forms when a meander loop is cut off.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q50 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 50,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit2-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Which one of the following pairs is not correctly matched?",
+  "options": [
+   "Inselberg – Glacier",
+   "Canyon – River",
+   "Zeugen – Wind",
+   "Moraine – Glacier"
+  ],
+  "answerIndex": 0,
+  "explanation": "The first pair is wrong. An inselberg (\"island mountain\") is an isolated rocky hill left standing in a desert or savanna plain after the surrounding land has been worn down; it is a landform of arid (wind and sheet-flood) erosion, not of glaciers. Uluru (Ayers Rock) in Australia is a famous example.\n\nThe other pairs are correct: canyons are cut by rivers, zeugens are tabular ridges shaped by wind, and moraines are glacial deposits.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q51 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 51,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Consider the following statements about desert landforms: I. Barchans are crescent-shaped dunes whose horns point downwind. II. Seif dunes are long, narrow dunes parallel to the main wind direction. III. Loess is fine wind-blown dust deposited far from its source, as in northern China. IV. A playa is a sand-covered rocky plateau. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and III only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement IV is wrong. A playa is a shallow, often salty lake or dry lake bed in a desert basin (in India, the \"dhands\" and salt lakes of Rajasthan are similar). A sand-covered plain is called an erg, and a bare rocky plateau is a hammada.\n\nStatements I, II and III are correct. Barchans are crescent-shaped with horns pointing in the direction the wind blows. Seif dunes are linear. Loess plains of northern China were built by dust blown from the Gobi desert. Mushroom (pedestal) rocks are erosional features of wind.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q52 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 52,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Match the coastal landforms with their descriptions: List-I a. Spit b. Tombolo d. Wave-cut platform List-II i. Bar joining an island to the mainland ii. Shallow water body cut off from the sea by a bar c. Lagoon iii. Flat rock surface at the foot of a retreating cliff iv. Ridge of sand attached to the land at one end",
+  "options": [
+   "a-ii, b-i, c-iii, d-iv",
+   "a-iv, b-i, c-ii, d-iii",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-iii, b-ii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "A spit is a sand ridge attached to the coast at one end and free at the other. A tombolo is a bar that joins an island to the mainland. A lagoon is a shallow body of water separated from the sea by a bar; Chilika (Odisha) and Pulicat (Andhra Pradesh–Tamil Nadu) are lagoons.\n\nA wave-cut platform is left at the base of a cliff as waves cut back the coast. Other erosional coastal landforms: sea caves, arches and stacks. Beaches, spits, bars and barrier islands are depositional landforms.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q53 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 53,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "subtopic": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+  "unit": null,
+  "question": "Ravines and badlands, as seen in the Chambal valley, are formed mainly by",
+  "options": [
+   "Wind",
+   "Glaciers",
+   "Running water",
+   "Sea waves"
+  ],
+  "answerIndex": 2,
+  "explanation": "Ravines and badlands are formed by running water through gully erosion of soft, loose soils with little vegetation. The Chambal valley (Madhya Pradesh, Rajasthan and Uttar Pradesh) is the best-known example in India.\n\nThis kind of erosion is made worse by deforestation and overgrazing, and it makes land useless for farming.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.7 Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "chapterNo": 7,
+   "part": "Landforms Made by Rivers, Glaciers, Wind, Groundwater and Waves",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "An upfold in folded rock layers is called a/an",
+  "options": [
+   "Syncline",
+   "Graben",
+   "Anticline",
+   "Horst"
+  ],
+  "answerIndex": 2,
+  "explanation": "An anticline is an upward (arch-shaped) fold; a syncline is a downward (trough-shaped) fold. Both are formed by compression.\n\nA horst is a block raised between two faults (block mountain) and a graben is a block that has sunk between two faults (rift valley); these are formed by faulting, not folding.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The longest mountain range in the world is the",
+  "options": [
+   "Himalaya",
+   "Andes",
+   "Rockies",
+   "Alps"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Andes, running about 7,000 km along the western side of South America, are the longest continental mountain range. Their highest peak is Aconcagua (Argentina).\n\nThe Himalaya contain the highest peaks in the world, including Mount Everest (8,849 m, as re-measured by Nepal and China in 2020). The mid-oceanic ridge system under the sea is longer than any range on land.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q56 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The largest rift valley in the world is the",
+  "options": [
+   "Great Rift Valley of East Africa",
+   "Rhine Rift Valley",
+   "Narmada Rift Valley",
+   "Death Valley"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Great (East African) Rift Valley runs from the Red Sea through Ethiopia and Kenya to Mozambique.\n\nIts lakes include Turkana, Tanganyika and Malawi; Lake Victoria lies between its two arms.\n\nThe Rhine valley lies between the Vosges and the Black Forest. In India the Narmada and Tapi flow westward through rift valleys. Death Valley (USA) is the lowest point in North America.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Mount Kilimanjaro, the highest peak of Africa, is a",
+  "options": [
+   "Fold mountain",
+   "Block mountain",
+   "Residual mountain",
+   "Dormant volcano"
+  ],
+  "answerIndex": 3,
+  "explanation": "Kilimanjaro, in Tanzania, is a dormant stratovolcano with three cones; its peak Uhuru is about 5,895 m high and is snow-capped although it lies close to the Equator.\n\nVolcanoes are classed as active (erupting now or recently), dormant (sleeping but may erupt again) and extinct (not expected to erupt again).",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-059",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "India's only dormant volcano, Narcondam, is located in",
+  "options": [
+   "Lakshadweep",
+   "Andaman and Nicobar Islands",
+   "Gujarat",
+   "Maharashtra"
+  ],
+  "answerIndex": 1,
+  "explanation": "Narcondam is a dormant volcanic island in the Andaman Sea; it is home to the Narcondam hornbill.\n\nBarren Island, also in the Andaman and Nicobar Islands, is India's only active volcano.\n\nBaratang Island in the Andamans has mud volcanoes, which throw out mud and gas rather than lava.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q59 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 59,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-060",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Deccan Traps were formed by the outpouring of basaltic lava mainly during the",
+  "options": [
+   "Pleistocene period",
+   "Carboniferous period",
+   "Cretaceous period",
+   "Miocene period"
+  ],
+  "answerIndex": 2,
+  "explanation": "The Deccan Traps formed through fissure eruptions at the end of the Cretaceous period and the start of the Tertiary, about 66–60 million years ago, when the Indian Plate passed over the Réunion hotspot.\n\nWeathering of this basalt produced the black (regur) soils of Maharashtra and adjoining areas. \"Trap\" comes from the Swedish word for \"stairs\", after the step-like hills.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q60 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 60,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-061",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which igneous rock is so light and full of gas holes that it can float on water?",
+  "options": [
+   "Pumice",
+   "Granite",
+   "Basalt",
+   "Gabbro"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pumice is a volcanic (extrusive) rock full of gas bubbles, so it is light enough to float on water.\n\nGranite and gabbro are intrusive rocks with coarse crystals; basalt is a dense, fine-grained extrusive rock. Obsidian is volcanic glass, formed when lava cools very quickly.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q61 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 61,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-062",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Coal under great heat and pressure changes into",
+  "options": [
+   "Marble",
+   "Slate",
+   "Diamond",
+   "Graphite"
+  ],
+  "answerIndex": 3,
+  "explanation": "When coal is metamorphosed, it changes into graphite, a soft form of carbon used in pencils and as a lubricant.\n\nMarble comes from limestone and slate from shale. Diamond is also carbon, but it forms at very great depths in the mantle and is brought up in kimberlite pipes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q62 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 62,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-063",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Match the minerals (ores) with the metals obtained from them: List-I a. Bauxite b. Haematite c. Galena d. Cassiterite List-II i. Iron ii. Lead iii. Tin iv. Aluminium",
+  "options": [
+   "a-iv, b-ii, c-i, d-iii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iv, b-iii, c-i, d-ii",
+   "a-iv, b-i, c-ii, d-iii"
+  ],
+  "answerIndex": 3,
+  "explanation": "Bauxite is the ore of aluminium, haematite (and magnetite) of iron, galena of lead, and cassiterite of tin.\n\nOthers to remember: sphalerite (zinc blende) for zinc, cinnabar for mercury, chalcopyrite for copper, and ilmenite for titanium. Ilmenite and monazite occur in the beach sands of Kerala, Tamil Nadu, Odisha and Andhra Pradesh.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q63 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 63,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-064",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The study of soils is known as",
+  "options": [
+   "Pedology",
+   "Petrology",
+   "Seismology",
+   "Geodesy"
+  ],
+  "answerIndex": 0,
+  "explanation": "Pedology is the scientific study of soils: how they form, their properties and how they are classified.\n\nPetrology is the study of rocks, seismology the study of earthquakes and seismic waves, and geodesy the science of measuring the shape and size of the Earth and positions on it.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q64 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 64,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-065",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The term \"laterite\" comes from the Latin word \"later\", which means",
+  "options": [
+   "Red",
+   "Leached",
+   "Iron",
+   "Brick"
+  ],
+  "answerIndex": 3,
+  "explanation": "\"Later\" means brick in Latin. Laterite hardens when exposed to air, so it has long been cut into blocks and used as building bricks, for example in Kerala.\n\nLaterites form under high temperature and heavy rainfall with alternating wet and dry seasons. They are rich in iron and aluminium oxides and poor in nitrogen, potash and lime.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q65 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 65,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-066",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The landform called \"karst\" takes its name from a limestone region in",
+  "options": [
+   "France",
+   "Greece",
+   "Slovenia (Dinaric Alps, former Yugoslavia)",
+   "Turkey"
+  ],
+  "answerIndex": 2,
+  "explanation": "Karst landscapes are named after the Kras (Karst) region of Slovenia, on the north-west of the Dinaric Alps along the Adriatic coast, where limestone is dissolved by groundwater.\n\nKarst features include sinkholes, swallow holes, lapies, uvalas, poljes, caves, stalactites and stalagmites.\n\nIn India, karst areas include parts of Meghalaya (Mawsmai and Mawmluh caves) and Borra Caves in Andhra Pradesh.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q66 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 66,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-067",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Fjords, which are long, narrow, steep-sided sea inlets, are typical of the coast of",
+  "options": [
+   "India",
+   "Norway",
+   "Egypt",
+   "Bangladesh"
+  ],
+  "answerIndex": 1,
+  "explanation": "Fjords are drowned glacial (U-shaped) valleys. They are typical of Norway, and are also found in Chile, New Zealand, Greenland and Canada.\n\nThey were carved by glaciers during the Ice Age and later flooded by the sea when the ice melted.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q67 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 67,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-068",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A \"basket of eggs\" topography is formed by",
+  "options": [
+   "Eskers",
+   "Barchans",
+   "Inselbergs",
+   "Drumlins"
+  ],
+  "answerIndex": 3,
+  "explanation": "Drumlins are smooth, oval hills of glacial till. Groups of them look like eggs in a basket, so the landscape is called \"basket of eggs\" topography; their blunt end faces the direction the ice came from.\n\nEskers are winding ridges of sand and gravel; barchans are crescent-shaped sand dunes; inselbergs are isolated hills in deserts.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q68 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 68,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-069",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Mushroom (pedestal) rocks are formed by",
+  "options": [
+   "River deposition",
+   "Glacial deposition",
+   "Wind erosion in deserts",
+   "Wave action"
+  ],
+  "answerIndex": 2,
+  "explanation": "In deserts, wind carries sand close to the ground and wears away the lower part of a rock faster than the top, leaving a mushroom- or pedestal-shaped rock.\n\nOther features of wind erosion include deflation hollows, yardangs and zeugens. Features of wind deposition are dunes and loess.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q69 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 69,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-070",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "An ox-bow lake is formed due to",
+  "options": [
+   "Intense meandering of a river",
+   "Glacial erosion",
+   "Headward erosion",
+   "Wave erosion"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ox-bow lakes are formed when a river meanders strongly on a flat plain. During a flood the river cuts across the narrow neck of a meander, and the old loop is left as a crescent-shaped lake.\n\nOx-bow lakes are common in the middle and lower courses of the Ganga and Brahmaputra plains.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q70 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 70,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-071",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The world's largest delta is formed by the",
+  "options": [
+   "Nile",
+   "Ganga and Brahmaputra",
+   "Mississippi",
+   "Amazon"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Ganga–Brahmaputra delta, shared by India and Bangladesh, is the largest delta in the world. Its seaward part has the Sundarbans, the largest mangrove forest in the world.\n\nThe Amazon carries the most water but forms no large delta, because strong tides and ocean currents carry its sediment away. Deltas form where the sea is shallow and tides and currents are weak.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q71 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 71,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-072",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A \"peneplain\" is the end product of erosion mainly by",
+  "options": [
+   "Wind",
+   "Glaciers",
+   "Rivers",
+   "Groundwater"
+  ],
+  "answerIndex": 2,
+  "explanation": "In Davis's cycle of erosion, rivers wear a region down in old age to an almost flat surface called a peneplain (\"almost a plain\"). Hard rocks may remain as isolated hills called monadnocks.\n\nIn dry regions, wind and sheet floods produce a pediplain, a term used by L. C. King.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q72 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 72,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-073",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A hanging valley is a landform formed by",
+  "options": [
+   "Rivers",
+   "Wind",
+   "Sea waves",
+   "Glaciers"
+  ],
+  "answerIndex": 3,
+  "explanation": "A hanging valley is a smaller (tributary) glacial valley that ends high above the floor of the main, more deeply cut U-shaped valley. Waterfalls often drop from them after the ice melts.\n\nGlaciers also cut cirques, arêtes, horns and U-shaped valleys.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q73 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 73,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-074",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Loess deposits, formed of fine wind-blown dust, are most extensive in",
+  "options": [
+   "The Sahara",
+   "Northern China",
+   "Western Rajasthan",
+   "Patagonia"
+  ],
+  "answerIndex": 1,
+  "explanation": "The largest loess plateau is in northern China, built from dust blown from the Gobi desert; the Huang He (Yellow River) gets its colour from it.\n\nLoess also occurs in the Mississippi valley and in parts of Europe. It forms fertile soil but erodes easily.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q74 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 74,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-075",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "A \"blind valley\" is a feature of",
+  "options": [
+   "Karst (limestone) regions",
+   "Hot deserts",
+   "Glaciated regions",
+   "Tundra regions"
+  ],
+  "answerIndex": 0,
+  "explanation": "In karst regions a surface stream may suddenly disappear underground through a swallow hole, leaving the valley beyond it dry. The valley that ends in this way is called a blind valley.\n\nGroundwater in limestone dissolves rock and creates underground drainage, caves and sinkholes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q75 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 75,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-076",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "\"The present is the key to the past\", the principle of uniformitarianism, was given by",
+  "options": [
+   "James Hutton",
+   "Charles Lyell",
+   "W. M. Davis",
+   "Alfred Wegener"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Scottish geologist James Hutton (18th century) proposed uniformitarianism: the slow processes acting today, such as erosion and deposition, have worked in the same way throughout geological time.\n\nCharles Lyell later popularised the idea. Hutton is called the father of modern geology.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q76 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 76,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-077",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which of the following is the fastest form of mass movement?",
+  "options": [
+   "Soil creep",
+   "Solifluction",
+   "Rockfall",
+   "Earthflow"
+  ],
+  "answerIndex": 2,
+  "explanation": "A rockfall is the free fall of rock blocks from a steep slope and is the fastest form of mass movement.\n\nSoil creep is extremely slow, and solifluction (slow flow of water-soaked soil over frozen ground) is also slow. Earthflows and mudflows are faster; landslides (slumps, debris slides, rockslides) are rapid.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q77 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 77,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-078",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The topmost layer of soil, rich in humus and organic matter, is the",
+  "options": [
+   "B horizon",
+   "A horizon",
+   "C horizon",
+   "Bedrock"
+  ],
+  "answerIndex": 1,
+  "explanation": "The A horizon (topsoil) is the uppermost mineral layer, mixed with humus; it is where most plant roots and soil organisms live. An organic O layer of leaf litter often lies above it.\n\nThe B horizon (subsoil) collects material washed down from above, and the C horizon is weathered parent rock. Below it lies the unweathered bedrock.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q78 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 78,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-079",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Niagara Falls lies on the Niagara River between",
+  "options": [
+   "Lake Superior and Lake Huron",
+   "Lake Michigan and Lake Huron",
+   "Lake Huron and Lake Erie",
+   "Lake Erie and Lake Ontario"
+  ],
+  "answerIndex": 3,
+  "explanation": "The Niagara River flows from Lake Erie to Lake Ontario, and Niagara Falls is on this river on the USA– Canada border.\n\nThe five Great Lakes are Superior (the largest freshwater lake by area), Michigan, Huron, Erie and Ontario. G1 2018 asked which lake is not among them; the answer was Lake Victoria, which is in Africa.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q79 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 79,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-080",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Angel Falls, the highest waterfall in the world, is located in",
+  "options": [
+   "Brazil",
+   "Venezuela",
+   "Canada",
+   "Zimbabwe"
+  ],
+  "answerIndex": 1,
+  "explanation": "Angel Falls (about 979 m) on a tributary of the Caroní River in Venezuela is the highest uninterrupted waterfall in the world.\n\nVictoria Falls on the Zambezi lies on the Zambia–Zimbabwe border. In India, Kunchikal Falls (Karnataka) is often given as the highest; Jog Falls on the Sharavathi is well known.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q80 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 80,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-081",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The International Tsunami Information Centre is located at",
+  "options": [
+   "Honolulu",
+   "Puducherry",
+   "Jakarta",
+   "Fiji"
+  ],
+  "answerIndex": 0,
+  "explanation": "The International Tsunami Information Centre is in Honolulu, Hawaii (USA). It was set up in November 1965 by UNESCO's Intergovernmental Oceanographic Commission. This was asked in APPSC G2 Screening 2019.\n\nIndia's Tsunami Early Warning Centre, set up in 2007, is at INCOIS (Indian National Centre for Ocean Information Services), Hyderabad. It also serves as a regional tsunami service provider for the Indian Ocean.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q81 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 81,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-082",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which elements are most abundant in the core of the Earth?",
+  "options": [
+   "Silica and aluminium",
+   "Silica and magnesium",
+   "Oxygen and silicon",
+   "Nickel and iron"
+  ],
+  "answerIndex": 3,
+  "explanation": "The core is made mainly of nickel and iron, which is why it is called NIFE.\n\nSilica and aluminium (SIAL) dominate the continental crust, and silica and magnesium (SIMA) the oceanic crust and upper mantle. Oxygen and silicon are the two most abundant elements in the crust.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q82 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 82,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit2-083",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Earth's magnetic field is mainly produced by",
+  "options": [
+   "A huge permanent magnet at the centre of the Earth",
+   "Charged particles in the upper atmosphere",
+   "Electric currents set up by the movement of molten iron in the outer core",
+   "The Moon's gravitational pull"
+  ],
+  "answerIndex": 2,
+  "explanation": "The movement of liquid iron and nickel in the outer core sets up electric currents, which produce the Earth's magnetic field (the geodynamo).\n\nA permanent magnet is not possible at such high temperatures, because iron loses its magnetism above about 770 °C (the Curie point). The magnetic field protects the Earth from the solar wind, and its past reversals are recorded in the rocks of the ocean floor.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q83 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 83,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit2-084",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "2.8 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which of the following is a non-metallic mineral?",
+  "options": [
+   "Mica",
+   "Manganese",
+   "Bauxite",
+   "Copper"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mica is a non-metallic mineral. Other non-metallic minerals include limestone, gypsum, dolomite, asbestos and barytes.\n\nManganese, bauxite (aluminium ore) and copper are metallic minerals. Andhra Pradesh is the leading producer of mica and barytes (Mangampeta, Kadapa district) in India.",
+  "source": "YUDDAM 2027 Geography QB · Unit 2 Interior, Rocks and Landforms · Q84 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 2 · Interior, Rocks and Landforms",
+   "chapter": "2.8 Single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 84,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

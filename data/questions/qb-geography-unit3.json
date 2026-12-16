@@ -1,0 +1,2450 @@
+[
+ {
+  "id": "QB-geography-unit3-001",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "Arrange the following constituents (in terms of their quantity) in the atmosphere in descending order: Nitrogen, Oxygen, Argon, CO2",
+  "options": [
+   "Oxygen, Nitrogen, Argon, CO2",
+   "Nitrogen, Oxygen, Argon, CO2",
+   "Nitrogen, Oxygen, CO2, Argon",
+   "Nitrogen, Argon, Oxygen, CO2"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct order is nitrogen (about 78 per cent by volume) > oxygen (about 21 per cent) > argon (about 0.93 per cent) > carbon dioxide (about 0.04 per cent).\n\nThis exact question came in G1 2018 (Q98) and again in G1 2022 (Q120). Argon is the third most abundant gas, and the most abundant inert gas. Carbon dioxide is small in amount but traps heat (a greenhouse gas). Water vapour varies from almost nil in deserts to about 4 per cent in humid tropics.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q1 · PYQ APPSC G1 2018 · Q98 = G1 2022 · Q120",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 1,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-002",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "Which of the following statement/s rightly explain/s about tropopause? (i) Seasonal variation occurs in the height of tropopause. (ii) It is the transition zone between troposphere and stratosphere. (iii) It lies below the stratosphere.",
+  "options": [
+   "Statement (i) only is correct",
+   "Statements (i) and (ii) are correct",
+   "All the statements are correct",
+   "Statements (ii) and (iii) are correct"
+  ],
+  "answerIndex": 3,
+  "explanation": "The official key is \"Statements (ii) and (iii) are correct\". The tropopause is the boundary zone between the troposphere and the stratosphere, so it lies just below the stratosphere; the temperature stops falling with height there (about −80 °C over the Equator).\n\nThe key did not accept statement (i). Its height changes mainly with latitude: about 18 km over the Equator and about 8 km over the poles. Remember this key: questions often say \"height varies from equator to poles\", not \"seasonally\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q2 · PYQ APPSC G1 2018 · Q99",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 2,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-003",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "In which of the following layers of the atmosphere do meteorites burn up when they enter from the space?",
+  "options": [
+   "Mesosphere",
+   "Thermosphere",
+   "Ionosphere",
+   "Exosphere"
+  ],
+  "answerIndex": 0,
+  "explanation": "Most meteors burn up in the mesosphere, about 50–80 km above the surface. The mesosphere is also the coldest layer: temperature falls to about −100 °C near its top, the mesopause, at about 80 km.\n\nThe ionosphere (about 80–400 km) lies in the thermosphere; its electrically charged layers reflect radio waves back to the Earth. The exosphere is the outermost, very thin layer.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q3 · PYQ APPSC G2 2024 · Q35",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 3,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-004",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "Which among the following has the highest albedo?",
+  "options": [
+   "Snow",
+   "Forest",
+   "Desert sand",
+   "Ocean water"
+  ],
+  "answerIndex": 0,
+  "explanation": "Fresh snow has the highest albedo; it reflects about 80–90 per cent of the sunlight falling on it.\n\nDesert sand reflects about 20–40 per cent, forests about 10–20 per cent and ocean water only about 5– 10 per cent. The Earth as a whole has an albedo of about 30 per cent: of 100 units of incoming solar radiation, about 35 units are reflected back without heating it (NCERT heat budget). Melting Arctic ice lowers albedo and speeds up warming.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q4 · PYQ APPSC G1 2018 · Q104",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 4,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-005",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "Match the following on heating and cooling of Atmosphere: List I (Process): a. Advection b. Convection c. Insolation d. Conduction List II (Mechanism): I. Horizontal heating II. Vertical heating III. Direct heating IV. Heating the lower layers",
+  "options": [
+   "a-I, b-II, c-III, d-IV",
+   "a-II, b-I, c-III, d-IV",
+   "a-I, b-II, c-IV, d-III",
+   "a-II, b-I, c-IV, d-III"
+  ],
+  "answerIndex": 0,
+  "explanation": "The standard key is a-I, b-II, c-III, d-IV. Advection is the horizontal transfer of heat by winds; convection is the vertical transfer of heat by rising warm air; insolation (incoming solar radiation) heats directly; conduction heats the air in contact with the warm ground, that is, the lowest layers.\n\nLocal winds such as the \"loo\" of north India are an example of advection. The atmosphere is heated mainly from below, by terrestrial (long-wave) radiation from the Earth, not directly by sunlight.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q5 · PYQ APPSC G2 2024 · Q36",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 5,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-006",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "Match the atmospheric layers with their features: List-I a. Troposphere b. Stratosphere c. Mesosphere d. Thermosphere (ionosphere) List-II i. Reflects radio waves; auroras occur ii. All weather phenomena; temperature falls with height iii. Ozone layer; ideal for jet aircraft iv. Coldest layer; meteors burn up",
+  "options": [
+   "a-iii, b-i, c-iv, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 1,
+  "explanation": "The troposphere contains almost all water vapour and dust, so clouds, rain and storms occur there; temperature falls at about 6.5 °C per km (normal lapse rate). The stratosphere has the ozone layer (about 15–35 km), which absorbs ultraviolet rays; it is calm, so jet aircraft fly in its lower part.\n\nThe mesosphere is the coldest layer, where meteors burn. The thermosphere (with the ionosphere) has charged particles that reflect radio waves, and auroras occur there.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q6 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 6,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-007",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "Consider the following statements about the ozone layer: I. Ozone is concentrated mainly in the stratosphere. II. Chlorofluorocarbons (CFCs) are the main cause of ozone depletion. III. The Montreal Protocol (1987) aims to protect the ozone layer. IV. The Kigali Amendment (2016) phases down hydrofluorocarbons (HFCs), which are also strong ozone-depleting substances. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II, III and IV only",
+   "I, II and III only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement IV is wrong in its reason. The Kigali Amendment (2016) to the Montreal Protocol does phase down HFCs, but HFCs do not deplete ozone; they were controlled because they are powerful greenhouse gases.\n\nStatements I, II and III are correct. Chlorine released from CFCs breaks ozone molecules, and the ozone \"hole\" is largest over Antarctica in spring (September–October). The Montreal Protocol was signed in 1987; 16 September is World Ozone Day.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q7 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 7,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-008",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.1 Composition, Layers and Heating of the Atmosphere",
+  "subtopic": "Composition, Layers and Heating of the Atmosphere",
+  "unit": null,
+  "question": "Consider the following statements about temperature inversion: I. In a temperature inversion, temperature increases with height instead of decreasing. II. It is common on long, clear, calm winter nights. III. It helps rising air to form thick cumulonimbus clouds. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. An inversion makes the air stable: the cold, heavy air near the ground cannot rise, so it stops convection and cloud formation; instead it traps smoke and dust and causes fog and smog.\n\nStatements I and II are correct. Long winter nights with clear skies and still air let the ground lose heat fast, so the lowest air becomes colder than the air above. In hilly areas cold air drains into valleys at night (air drainage), which protects plants on the slopes from frost.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q8 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.1 Composition, Layers and Heating of the Atmosphere",
+   "chapterNo": 1,
+   "part": "Composition, Layers and Heating of the Atmosphere",
+   "no": 8,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-009",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Wind in the northern hemisphere is deflected towards right due to",
+  "options": [
+   "Revolution of the Earth",
+   "Rotation of the Earth",
+   "Inclination of the Earth's axis",
+   "Differences in air pressure"
+  ],
+  "answerIndex": 1,
+  "explanation": "Winds are deflected by the rotation of the Earth. This deflection is the Coriolis force: winds turn to the right in the Northern Hemisphere and to the left in the Southern Hemisphere (Ferrel's law).\n\nThe Coriolis force is greatest at the poles and zero at the Equator, which is why tropical cyclones do not form within about 5° of the Equator. Differences in pressure start the wind (pressure gradient force) but do not cause the deflection.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q9 · PYQ APPSC G1 2018 · Q100",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 9,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-010",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Doldrums extend on both sides of",
+  "options": [
+   "Equator",
+   "Tropic of Cancer",
+   "Tropic of Capricorn",
+   "Arctic Circle"
+  ],
+  "answerIndex": 0,
+  "explanation": "The doldrums are the belt of calm, light winds and low pressure on both sides of the Equator (roughly 5° N to 5° S), where the trade winds of the two hemispheres meet (the Inter-Tropical Convergence Zone).\n\nSailing ships were often stuck there for days. The calm belt of the sub-tropical high pressure zone (about 30° N and S) is called the horse latitudes.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q10 · PYQ APPSC G1 2018 · Q101",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 10,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-011",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Consider the following statements: I. Doldrums are the strong winds that have rapid surface movement. II. The prevailing trade wind direction in northern hemisphere is northwest. Which of the above statements is/are correct?",
+  "options": [
+   "Statement I only",
+   "Statement II only",
+   "Both of them",
+   "None of them"
+  ],
+  "answerIndex": 3,
+  "explanation": "Neither statement is correct. The doldrums are a belt of calm, not strong winds; air rises there rather than moving quickly along the surface.\n\nThe trade winds blow from the sub-tropical highs towards the Equator. Because of the Coriolis force they come from the north-east in the Northern Hemisphere (north-east trades) and from the south-east in the Southern Hemisphere. A north-west wind is the opposite of the trades.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q11 · PYQ APPSC G1 2024 · Q96",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 11,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-012",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Arrange the following pressure belts from the Equator towards the North Pole: I. Sub-polar low pressure belt II. Equatorial low pressure belt III. Polar high pressure belt IV. Sub-tropical high pressure belt Select the correct answer using the codes given below:",
+  "options": [
+   "II, I, IV, III",
+   "IV, II, I, III",
+   "II, IV, III, I",
+   "II, IV, I, III"
+  ],
+  "answerIndex": 3,
+  "explanation": "From the Equator to the pole the order is: equatorial low (0–5°), sub-tropical high (about 30°), sub-polar low (about 60°) and polar high (90°).\n\nThe equatorial low and the polar high are thermally formed (by heating and cooling), while the sub\u0002tropical high and sub-polar low are dynamically formed (by the rotation of the Earth and descending or rising air). The belts shift north and south with the apparent movement of the Sun.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q12 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 12,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-013",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Match the planetary winds with the belts between which they blow: List-I a. Trade winds b. Westerlies c. Polar easterlies d. Roaring Forties List-II i. Sub-tropical high to sub-polar low ii. Sub-tropical high to equatorial low iii. Strong westerlies of about 40°–50° S over open ocean iv. Polar high to sub-polar low",
+  "options": [
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iv, c-i, d-iii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Trade winds blow from the sub-tropical highs to the equatorial low. Westerlies blow from the sub\u0002tropical highs to the sub-polar lows; they are stronger in the Southern Hemisphere because there is little land to slow them.\n\nSailors named the Southern Hemisphere westerlies the \"Roaring Forties\" (40°–50° S), \"Furious Fifties\" and \"Shrieking Sixties\". Polar easterlies blow from the polar highs to the sub-polar lows.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q13 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 13,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-014",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Match the local winds with their regions: List-I a. Chinook b. Foehn d. Sirocco List-II i. West Africa (from the Sahara) ii. Eastern slopes of the Rockies (North America) c. Harmattan iii. Mediterranean, blowing from the Sahara towards Italy iv. Northern slopes of the Alps (Europe)",
+  "options": [
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-ii, b-iv, c-iii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Chinook (\"snow eater\") is a warm, dry wind on the eastern slopes of the Rockies that melts snow and helps grazing. The Foehn is a similar warm, dry wind on the leeward side of the Alps; it helps ripen grapes.\n\nThe Harmattan is a dry, dusty wind from the Sahara to West Africa; it is called \"the doctor\" because it brings relief from humid heat. The Sirocco is a hot, dusty wind from the Sahara to southern Europe, where it brings \"blood rain\". Cold local winds: Mistral (Rhône valley, France) and Bora (Adriatic coast). In India, the Loo is a hot, dry summer wind of the north-western plains.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q14 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 14,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-015",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Consider the following statements about land and sea breezes: I. During the day the land heats faster than the sea, so the wind blows from the sea to the land. II. At night the wind blows from the land to the sea. III. Land and sea breezes are examples of planetary winds. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and II only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 1,
+  "explanation": "Statement III is wrong. Land and sea breezes are local (daily, diurnal) winds, not planetary winds.\n\nPlanetary (permanent) winds are the trades, westerlies and polar easterlies; monsoons are seasonal (periodic) winds.\n\nStatements I and II are correct. Land heats and cools faster than water. By day low pressure forms over land, so a cool sea breeze blows inland; by night the land is cooler, so the breeze blows out to sea. Valley breezes (up-slope by day) and mountain breezes (down-slope by night) work in a similar way.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q15 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 15,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-016",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.2 Pressure Belts and Winds",
+  "subtopic": "Pressure Belts and Winds",
+  "unit": null,
+  "question": "Consider the following statements about jet streams: I. Jet streams are narrow belts of fast winds in the upper troposphere. II. They generally blow from west to east. III. The sub-tropical westerly jet stream influences the onset of the Indian monsoon. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I, II and III",
+   "I and III only"
+  ],
+  "answerIndex": 2,
+  "explanation": "All three statements are correct. Jet streams flow at about 9–14 km height at speeds that can reach 300 km per hour, mostly from west to east.\n\nIn winter the sub-tropical westerly jet lies south of the Himalaya over north India and brings western disturbances. When it shifts north of the Himalaya in early June, and the tropical easterly jet develops over the peninsula, the south-west monsoon sets in suddenly.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q16 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.2 Pressure Belts and Winds",
+   "chapterNo": 2,
+   "part": "Pressure Belts and Winds",
+   "no": 16,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-017",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "subtopic": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "unit": null,
+  "question": "Match the following: List-I (Clouds): A. Cirrus B. Cirrostratus C. Cirrocumulus D. Cumulus List-II (Description): I. Milky appearance II. Silky appearance III. Cauliflower structure IV. Small globular masses",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "answerIndex": 1,
+  "explanation": "The correct matching is A-II, B-I, C-IV, D-III. Cirrus clouds are high, thin and feathery with a silky look; cirrostratus form a milky white sheet that often makes a halo round the Sun or Moon; cirrocumulus are small white globular masses (a \"mackerel sky\").\n\nCumulus clouds look like heaps of cotton wool or cauliflower and form on fine days by convection.\n\nNimbus clouds are dark rain clouds; cumulonimbus are tall thunderstorm clouds. The cloud families are high (cirrus), middle (alto-) and low (stratus).",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q17 · PYQ APPSC G1 2024 · Q95",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "chapterNo": 3,
+   "part": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "no": 17,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-018",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "subtopic": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "unit": null,
+  "question": "Identify the incorrect statement on extra-tropical cyclones:",
+  "options": [
+   "These develop in the mid and high latitudes.",
+   "They do not have a clear frontal system.",
+   "They affect a large area as compared to the tropical cyclones.",
+   "They can originate over the land and sea."
+  ],
+  "answerIndex": 1,
+  "explanation": "The second statement is incorrect. Extra-tropical (temperate) cyclones do have a clear frontal system: they form along the polar front, where warm and cold air masses meet, and have warm and cold fronts.\n\nTropical cyclones are the ones with no fronts. Extra-tropical cyclones form in the mid and high latitudes (35°–65°), cover a larger area, can form over land and sea, and move from west to east with the westerlies.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q18 · PYQ APPSC G1 2024 · Q97",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "chapterNo": 3,
+   "part": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "no": 18,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-019",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "subtopic": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "unit": null,
+  "question": "Consider the following statements: I. Dew point is the temperature at which air becomes saturated with water vapour. II. Relative humidity increases when air cools, even if the amount of moisture stays the same. III. Fog is a cloud formed at or very near the ground. IV. Warm air can hold less water vapour than cold air. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "I and II only",
+   "II, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement IV is wrong. Warm air can hold more water vapour than cold air. That is why cooling air brings it to saturation and causes condensation.\n\nStatements I, II and III are correct. When air cools to its dew point, it becomes saturated (relative humidity 100 per cent) and the vapour condenses into dew, frost, fog or clouds. Fog is a cloud at ground level; mist has more moisture but visibility is better than in fog.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q19 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "chapterNo": 3,
+   "part": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "no": 19,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-020",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "subtopic": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "unit": null,
+  "question": "Match the types of rainfall with their causes or examples: List-I a. Convectional rainfall b. Orographic (relief) rainfall c. Cyclonic (frontal) rainfall d. Rain-shadow area List-II i. Warm air lifted over cold air along a front ii. Leeward side of mountains, such as Pune or Bengaluru side of the Western Ghats iii. Moist winds forced up a mountain; windward side of the Western Ghats iv. Heated air rises; afternoon thunderstorms in equatorial regions",
+  "options": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-ii, b-i, c-iii, d-iv",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-i, b-iii, c-iv, d-ii"
+  ],
+  "answerIndex": 0,
+  "explanation": "Convectional rain falls when strong heating makes moist air rise, cool and condense; it is typical of equatorial regions in the afternoon. Orographic rain falls when a mountain forces moist air to rise; most rainfall of India is of this type.\n\nCyclonic or frontal rain falls when warm air is lifted along a front in temperate cyclones. On the leeward side of a mountain the descending air warms and dries, forming a rain-shadow area.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q20 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "chapterNo": 3,
+   "part": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "no": 20,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-021",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "subtopic": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "unit": null,
+  "question": "Consider the following statements about tropical cyclones: I. They form over warm seas with surface temperature above about 27 °C. II. They do not form at the Equator because the Coriolis force there is zero. III. The eye of the cyclone is the area of the heaviest rain and strongest winds. IV. They weaken after landfall because they lose their supply of moisture. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, II, III and IV",
+   "I, II and IV only"
+  ],
+  "answerIndex": 3,
+  "explanation": "Statement III is wrong. The eye at the centre of a tropical cyclone is a calm area with light winds, sinking air and clear sky. The heaviest rain and strongest winds are in the eye wall that surrounds it.\n\nStatements I, II and IV are correct. Tropical cyclones need warm seas (above 27 °C), a Coriolis force (so they form between about 5° and 20° latitude), low wind shear and an existing low-pressure disturbance.\n\nOver land their energy (latent heat from moisture) is cut off.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q21 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "chapterNo": 3,
+   "part": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "no": 21,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-022",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "subtopic": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "unit": null,
+  "question": "Match the local names of tropical cyclones with their regions: List-I a. Hurricanes b. Typhoons c. Willy-willies d. Cyclones List-II i. West Pacific (China Sea) ii. North-west Australia iii. Indian Ocean iv. Atlantic Ocean and Caribbean Sea",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-i, b-iii, c-ii, d-iv",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tropical cyclones are called hurricanes in the Atlantic, typhoons in the western Pacific, willy-willies in north-west Australia and cyclones in the Indian Ocean. Tornadoes are small, very violent whirlwinds over land, common in the USA (\"Tornado Alley\").\n\nTornado strength is measured on the (Enhanced) Fujita scale; hurricane strength on the Saffir–Simpson scale. Names for cyclones in the north Indian Ocean are chosen in turn from a list given by the member countries of WMO/ESCAP; cyclone Montha (Oct 2025), which struck the Andhra Pradesh coast, was named by Thailand.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q22 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "chapterNo": 3,
+   "part": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "no": 22,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-023",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "subtopic": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+  "unit": null,
+  "question": "Consider the following statements about air masses and fronts: I. An air mass is a large body of air with almost the same temperature and humidity throughout. II. A cold front moves faster than a warm front. III. An occluded front forms when a cold front overtakes a warm front. IV. A stationary front is one where neither air mass advances. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "All four statements are correct. Air masses take on the properties of their source regions (for example, maritime tropical or continental polar). Cold fronts are steeper and move faster, bringing short, heavy showers; warm fronts bring long, light rain.\n\nWhen a fast cold front catches up with a warm front and lifts the warm air off the ground, an occluded front forms. When neither air mass moves, the front is stationary.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q23 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.3 Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "chapterNo": 3,
+   "part": "Humidity, Clouds, Rainfall, Fronts and Cyclones",
+   "no": 23,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-024",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.4 World Climates and Biomes",
+  "subtopic": "World Climates and Biomes",
+  "unit": null,
+  "question": "Consider the following: I. Dry winter season II. No dry season III. Dry hot summer IV. Dry and very severe winter Which of the above are not the characteristic features of Mediterranean Climate?",
+  "options": [
+   "I, II and III",
+   "I, II and IV",
+   "II, III and IV",
+   "I, III and IV"
+  ],
+  "answerIndex": 1,
+  "explanation": "I, II and IV are not features of the Mediterranean climate. Its winters are mild and rainy (not dry, not severe), so it does have a dry season, namely the summer.\n\nThe Mediterranean climate (Köppen Cs) has hot, dry summers and mild, wet winters, because the belts shift: in summer the sub-tropical high brings dry, sinking air; in winter the westerlies bring rain. It is found on the west sides of continents at 30°–40° latitude: the Mediterranean lands, central California, central Chile, south-west Australia and south-western South Africa. It is famous for citrus fruits and grapes (\"orchard lands of the world\").",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q24 · PYQ APPSC G1 2024 · Q98",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.4 World Climates and Biomes",
+   "chapterNo": 4,
+   "part": "World Climates and Biomes",
+   "no": 24,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-025",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.4 World Climates and Biomes",
+  "subtopic": "World Climates and Biomes",
+  "unit": null,
+  "question": "Identify the incorrect statement:",
+  "options": [
+   "Taiga is the largest land biome in the world.",
+   "This cold biome stretches across the northern portion of North America, Europe and Asia.",
+   "Within this biome, there is a narrow range of temperatures between the winter and summer seasons.",
+   "Precipitation in this biome is moderately high throughout the year with snow occurring during the winter months."
+  ],
+  "answerIndex": 2,
+  "explanation": "The final key accepted both options (3) and (4). Option (3) is clearly wrong: the taiga has one of the widest annual ranges of temperature in the world, with very cold winters and short, mild summers; Verkhoyansk in Siberia has a range of over 60 °C.\n\nOption (4) was also accepted because precipitation in the taiga is low to moderate (often 300–900 mm), falling mostly in summer, with snow in winter, so \"moderately high throughout the year\" is doubtful.\n\nOptions (1) and (2) are correct: the taiga (boreal coniferous forest) is the largest land biome and stretches across northern North America, Europe and Asia. Its trees are pine, fir, spruce and larch, used for softwood and pulp.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q25 · PYQ APPSC G1 2024 · Q103",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.4 World Climates and Biomes",
+   "chapterNo": 4,
+   "part": "World Climates and Biomes",
+   "no": 25,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-026",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.4 World Climates and Biomes",
+  "subtopic": "World Climates and Biomes",
+  "unit": null,
+  "question": "The greatest variety (diversity) of animal and plant species can be found in",
+  "options": [
+   "Tropical Moist Forests",
+   "Temperate Deciduous Forests",
+   "Tropical Grasslands",
+   "Coniferous Forests"
+  ],
+  "answerIndex": 0,
+  "explanation": "Tropical moist (rain) forests have the greatest biodiversity on land. Constant heat, heavy rain all year and a long, stable history allow huge numbers of species to live in their many layers (canopy, understorey and forest floor).\n\nTropical rain forests cover only about 6–7 per cent of the land but hold more than half of the world's plant and animal species. The Amazon basin is the largest.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q26 · PYQ APPSC G1 2022 · Q116",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.4 World Climates and Biomes",
+   "chapterNo": 4,
+   "part": "World Climates and Biomes",
+   "no": 26,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-027",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.4 World Climates and Biomes",
+  "subtopic": "World Climates and Biomes",
+  "unit": null,
+  "question": "Match the Köppen climate symbols with their meanings: List-I a. Af b. Aw c. BWh d. Cs List-II i. Hot desert ii. Tropical wet (no dry season) iii. Mediterranean (dry summer) iv. Tropical wet and dry (savanna)",
+  "options": [
+   "a-i, b-iv, c-ii, d-iii",
+   "a-ii, b-iv, c-i, d-iii",
+   "a-iii, b-iv, c-ii, d-i",
+   "a-i, b-ii, c-iv, d-iii"
+  ],
+  "answerIndex": 1,
+  "explanation": "In Köppen's scheme capital letters give the main groups: A tropical, B dry, C warm temperate, D cold snow-forest, E polar, and H highland. Small letters add details: f = no dry season, w = dry winter, s = dry summer, m = monsoon.\n\nSo Af is tropical wet, Aw tropical savanna, BWh hot desert (W = desert, h = hot), BS steppe, and Cs the Mediterranean climate. Köppen based his scheme on temperature, rainfall and vegetation.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q27 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.4 World Climates and Biomes",
+   "chapterNo": 4,
+   "part": "World Climates and Biomes",
+   "no": 27,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-028",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.4 World Climates and Biomes",
+  "subtopic": "World Climates and Biomes",
+  "unit": null,
+  "question": "Match the natural regions with the typical natural vegetation or animals: List-I a. Equatorial b. Savanna c. Tundra d. Steppe List-II i. Short grass; temperate grassland of Eurasia ii. Mosses and lichens; reindeer iii. Tall grass with scattered trees; big herbivores iv. Evergreen rain forest (mahogany, ebony)",
+  "options": [
+   "a-iii, b-i, c-ii, d-iv",
+   "a-i, b-ii, c-iii, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "answerIndex": 3,
+  "explanation": "Equatorial regions have dense evergreen forests of hardwoods such as mahogany, ebony and rosewood.\n\nSavannas (tropical grasslands, as in East Africa) have tall grass and scattered trees and are home to large herbivores such as zebras and giraffes.\n\nThe tundra has a very short summer, so only mosses, lichens and dwarf shrubs grow; reindeer and caribou graze there. The steppe is the short-grass temperate grassland of Eurasia. G1 2022 asked which grassland separates \"Cold Asia\" from \"Dry Asia\": the answer is the steppe.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q28 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.4 World Climates and Biomes",
+   "chapterNo": 4,
+   "part": "World Climates and Biomes",
+   "no": 28,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-029",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.4 World Climates and Biomes",
+  "subtopic": "World Climates and Biomes",
+  "unit": null,
+  "question": "Which one of the following is NOT a feature of the hot desert climate?",
+  "options": [
+   "Very low and unreliable rainfall",
+   "Small daily (diurnal) range of temperature",
+   "Clear skies and high evaporation",
+   "Location on the western sides of continents between about 15° and 30° latitude"
+  ],
+  "answerIndex": 1,
+  "explanation": "Hot deserts have a very large daily range of temperature, not a small one. Clear skies let the ground heat up strongly by day and lose heat quickly at night.\n\nThe other features are correct. Hot deserts lie on the western sides of continents in the trade-wind belt (15°–30°), often next to cold ocean currents that stop rain: the Atacama (Humboldt current), the Namib (Benguela current), and the Sahara and Thar.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q29 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.4 World Climates and Biomes",
+   "chapterNo": 4,
+   "part": "World Climates and Biomes",
+   "no": 29,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-030",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.5 El Niño, ENSO and Climate Change",
+  "subtopic": "El Niño, ENSO and Climate Change",
+  "unit": null,
+  "question": "El-Nino is a complex weather system that appears once every three to seven years. Consider the following statements in this regard: A. The appearance of warm currents off the Coast of Peru in the Eastern Pacific. B. The word El-Nino means Christ Child because the current appears around Christmas in December. C. El-Nino was one of the reasons for the deficit rainfall in India (2014). Which of the statements given above is/are correct?",
+  "options": [
+   "A, B and C",
+   "A and B only",
+   "B and C only",
+   "A and C only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All three statements are correct. El Niño is the abnormal warming of the sea surface off Peru and Ecuador in the eastern Pacific, when the cold Humboldt (Peru) current weakens. The name means \"the Christ Child\" in Spanish because it appears around Christmas.\n\nEl Niño years are usually linked with weak monsoons and droughts in India, as in 2014 and 2015. La Niña is the opposite, a cooling of the eastern Pacific, and often brings good monsoons.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q30 · PYQ APPSC G1 2018 · Q114",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.5 El Niño, ENSO and Climate Change",
+   "chapterNo": 5,
+   "part": "El Niño, ENSO and Climate Change",
+   "no": 30,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-031",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.5 El Niño, ENSO and Climate Change",
+  "subtopic": "El Niño, ENSO and Climate Change",
+  "unit": null,
+  "question": "Consider the following statements: I. The Southern Oscillation is a see-saw of air pressure between the eastern and western tropical Pacific. II. A positive Indian Ocean Dipole (IOD), with warmer water in the western Indian Ocean, is generally good for the Indian monsoon. III. La Niña conditions generally bring drought to India. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. La Niña (cooling of the eastern Pacific) generally favours a normal or above\u0002normal Indian monsoon; it is El Niño that is linked with drought.\n\nStatements I and II are correct. El Niño and the Southern Oscillation together are called ENSO; the Walker circulation links them. A positive IOD (warm west, cool east Indian Ocean) can offset a weak El Niño, as happened in 1997 and 2019.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q31 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.5 El Niño, ENSO and Climate Change",
+   "chapterNo": 5,
+   "part": "El Niño, ENSO and Climate Change",
+   "no": 31,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-032",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.5 El Niño, ENSO and Climate Change",
+  "subtopic": "El Niño, ENSO and Climate Change",
+  "unit": null,
+  "question": "Arrange the following greenhouse gases in increasing order of their Global Warming Potential (GWP) over 100 years: I. Methane II. Carbon dioxide III. Nitrous oxide IV. Sulphur hexafluoride Select the correct answer using the codes given below:",
+  "options": [
+   "I, II, III, IV",
+   "II, III, I, IV",
+   "IV, III, I, II",
+   "II, I, III, IV"
+  ],
+  "answerIndex": 3,
+  "explanation": "Carbon dioxide has a GWP of 1 by definition. Methane has about 28, nitrous oxide about 265–273, and sulphur hexafluoride about 23,500, the highest of the Kyoto gases.\n\nCarbon dioxide is still the largest cause of warming because of the huge amounts emitted. Water vapour is the most abundant natural greenhouse gas.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q32 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.5 El Niño, ENSO and Climate Change",
+   "chapterNo": 5,
+   "part": "El Niño, ENSO and Climate Change",
+   "no": 32,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-033",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.5 El Niño, ENSO and Climate Change",
+  "subtopic": "El Niño, ENSO and Climate Change",
+  "unit": null,
+  "question": "Consider the following statements about UN climate conferences: I. The Paris Agreement (COP21, 2015) aims to hold warming well below 2 °C and to pursue efforts to limit it to 1.5 °C. II. COP29 at Baku (2024) agreed on a new climate finance goal of at least 300 billion US dollars a year by 2035. III. COP30 was held in Belém, Brazil, in 2025. IV. COP31 was held in Antalya, Türkiye, in November 2026. Which of the above statements are correct?",
+  "options": [
+   "I, II, III and IV",
+   "I, II and III only",
+   "II, III and IV only",
+   "I and IV only"
+  ],
+  "answerIndex": 0,
+  "explanation": "All four statements are correct. COP29 at Baku (Azerbaijan) agreed the New Collective Quantified Goal (NCQG) of at least 300 billion dollars a year by 2035. COP30 at Belém, at the edge of the Amazon, was held in November 2025.\n\nCOP31 met at Antalya, Türkiye, from 9 to 22 November 2026, with Türkiye's Murat Kurum as COP President and Australia's Chris Bowen as \"president of the negotiations\". Its proposed overall decision, the \"Antalya Pact\", was not adopted. The Paris Agreement now has 194 Parties after the US withdrawal took effect in 2026.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q33 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.5 El Niño, ENSO and Climate Change",
+   "chapterNo": 5,
+   "part": "El Niño, ENSO and Climate Change",
+   "no": 33,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-034",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Consider the following statements about the heat budget of the Earth: I. Out of 100 units of incoming solar radiation, about 35 units are reflected back to space before heating the Earth. II. The Earth as a whole neither gains nor loses heat over time. III. Low latitudes have a surplus of heat and high latitudes a deficit, and winds and ocean currents carry heat poleward. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "I, II and III",
+   "II and III only",
+   "I and III only"
+  ],
+  "answerIndex": 1,
+  "explanation": "All three statements are correct. The 35 units reflected form the Earth's albedo; the remaining 65 units are absorbed (14 by the atmosphere, 51 by the surface) and finally sent back as terrestrial radiation, so the Earth keeps a constant average temperature.\n\nBetween about 40° N and 40° S there is a surplus of energy, and towards the poles a deficit; this imbalance drives the general circulation of the atmosphere and the oceans.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q34 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 34,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-035",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Consider the following statements about the factors controlling temperature: I. Temperature generally decreases from the Equator towards the poles. II. Places on the coast have a larger annual range of temperature than places in the interior of continents. III. Warm ocean currents raise the temperature of coastal areas. IV. Temperature decreases with altitude. Which of the above statements are correct?",
+  "options": [
+   "I, II and III only",
+   "II, III and IV only",
+   "I, III and IV only",
+   "I, II, III and IV"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement II is wrong. Coastal places have a small annual range because the sea warms and cools slowly (maritime influence). The interiors of continents have a large range (continentality); Delhi, far from the sea, has a much larger range than Mumbai.\n\nStatements I, III and IV are correct. Latitude, altitude, distance from the sea, ocean currents, air masses and local relief all affect temperature.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q35 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 35,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-036",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "In January, the isotherms over the continents of the Northern Hemisphere bend",
+  "options": [
+   "Towards the north, because land is warmer than the sea",
+   "Towards the south (Equator), because land is colder than the sea",
+   "Towards the east",
+   "They do not bend at all"
+  ],
+  "answerIndex": 1,
+  "explanation": "In January (northern winter) the land is much colder than the sea at the same latitude, so the isotherms bend towards the Equator over the continents and towards the pole over the oceans.\n\nIn July the pattern reverses. In the Southern Hemisphere, which is mostly ocean, the isotherms run nearly parallel to the lines of latitude.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q36 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 36,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-037",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Consider the following statements about cyclones and anticyclones: I. In a cyclone, winds blow anticlockwise around a low-pressure centre in the Northern Hemisphere. II. In an anticyclone, winds blow outward from a high-pressure centre, and weather is generally fair. III. In the Southern Hemisphere, cyclonic winds blow clockwise. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three statements are correct. Because of the Coriolis force, air flowing into a low turns anticlockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere.\n\nIn an anticyclone the air sinks and spreads out from a high-pressure centre (clockwise in the north), so skies are clear and weather is calm and dry.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q37 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 37,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-038",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Match the forms of precipitation or condensation with their descriptions: List-I a. Sleet b. Hail d. Frost List-II i. Hard pellets of ice from cumulonimbus clouds ii. Water droplets formed on cool surfaces above freezing point c. Dew iii. Ice crystals formed on surfaces below freezing point iv. Frozen raindrops or refrozen melted snow",
+  "options": [
+   "a-iv, b-i, c-ii, d-iii",
+   "a-iii, b-i, c-iv, d-ii",
+   "a-i, b-iii, c-ii, d-iv",
+   "a-ii, b-iii, c-iv, d-i"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sleet is rain that freezes, or snow that melts and refreezes, as it falls through cold air. Hailstones form in tall cumulonimbus clouds when raindrops are carried up and down through freezing layers, adding layers of ice.\n\nDew forms when moisture condenses on cool surfaces when the dew point is above freezing. If the dew point is below freezing, the moisture turns directly into ice crystals as frost.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q38 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 38,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-039",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Consider the following statements about thunderstorms: I. They develop from cumulonimbus clouds. II. They need strong upward movement of warm, moist air. III. They are most common in polar regions. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 0,
+  "explanation": "Statement III is wrong. Thunderstorms are most common in the tropics and in warm seasons, where strong heating makes moist air rise quickly. Polar regions are too cold and dry for them.\n\nStatements I and II are correct. Thunderstorms grow in tall cumulonimbus clouds with strong updrafts; they bring lightning, thunder, heavy rain, gusty winds and sometimes hail. In India, pre-monsoon thunderstorms include the Kalbaisakhi (Nor'westers) of West Bengal and Assam.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q39 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 39,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-040",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Match the temperate grasslands with their regions: List-I a. Prairies b. Pampas c. Veld d. Downs List-II i. Argentina ii. North America (USA and Canada) iii. Australia iv. South Africa",
+  "options": [
+   "a-iii, b-iv, c-i, d-ii",
+   "a-ii, b-i, c-iv, d-iii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i"
+  ],
+  "answerIndex": 1,
+  "explanation": "The temperate grasslands have different local names: Prairies in North America, Pampas in Argentina and Uruguay, Veld in South Africa, Downs in Australia, Steppes in Eurasia and Canterbury in New Zealand.\n\nG2 2024 (Q41) asked where the Prairies are found; the answer was the USA and Canada. These grasslands are now great wheat and cattle regions.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q40 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 40,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-041",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Match the climate types with their alternative names or regions: List-I a. China type (humid sub-tropical) b. British type (west European) d. Laurentian type List-II i. Cool temperate east coasts (north-east USA, Canada) ii. East coasts of continents at 25°–35° latitude c. Monsoon type iii. West coasts at 45°–60° latitude, rain throughout the year iv. South and South-East Asia, summer rain",
+  "options": [
+   "a-iii, b-ii, c-iv, d-i",
+   "a-i, b-iv, c-iii, d-ii",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-ii, b-iii, c-i, d-iv"
+  ],
+  "answerIndex": 2,
+  "explanation": "The China type (humid sub-tropical) occurs on the east sides of continents in the warm temperate belt (southern China, south-east USA). The British type (cool temperate western margin) has rain all the year round from the westerlies and mild winters.\n\nThe monsoon type has a seasonal reversal of winds and summer rain. The Laurentian type is the cool temperate east-margin climate of eastern Canada and the north-east USA.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q41 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 41,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-042",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Which one of the following is NOT a greenhouse gas?",
+  "options": [
+   "Water vapour",
+   "Methane",
+   "Nitrogen",
+   "Nitrous oxide"
+  ],
+  "answerIndex": 2,
+  "explanation": "Nitrogen, though it is the most abundant gas, does not absorb long-wave (infrared) radiation, so it is not a greenhouse gas. Oxygen and argon also are not greenhouse gases.\n\nThe main greenhouse gases are water vapour, carbon dioxide, methane, nitrous oxide, ozone and the fluorinated gases (CFCs, HFCs, PFCs, SF6).",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q42 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 42,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-043",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Consider the following statements about India's climate commitments: I. India announced a target of net-zero emissions by 2070 at COP26 in Glasgow (2021). II. India's updated NDC aims to reduce the emissions intensity of its GDP by 45 per cent by 2030 from the 2005 level. III. India aims to have about 50 per cent of its installed electricity capacity from non-fossil sources by 2030. Which of the above statements are correct?",
+  "options": [
+   "I and II only",
+   "II and III only",
+   "I and III only",
+   "I, II and III"
+  ],
+  "answerIndex": 3,
+  "explanation": "All three statements are correct. At Glasgow, India gave the \"Panchamrit\" (five-point) pledge, including net zero by 2070. Its updated Nationally Determined Contribution (August 2022) set the 45 per cent emissions-intensity target and the 50 per cent non-fossil capacity target for 2030.\n\nIndia reported in mid-2025 that non-fossil sources had already crossed 50 per cent of its installed power capacity, five years ahead of the target.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q43 · expected ★★★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 43,
+   "pyq": false,
+   "stars": 3
+  }
+ },
+ {
+  "id": "QB-geography-unit3-044",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Arrange the following climate-change agreements in chronological order: I. Kyoto Protocol II. Paris Agreement III. UNFCCC adopted at the Rio Earth Summit IV. Montreal Protocol Select the correct answer using the codes given below:",
+  "options": [
+   "III, IV, I, II",
+   "IV, III, I, II",
+   "IV, I, III, II",
+   "III, I, IV, II"
+  ],
+  "answerIndex": 1,
+  "explanation": "The order is: Montreal Protocol (1987), UNFCCC at the Rio Earth Summit (1992), Kyoto Protocol (1997) and Paris Agreement (2015).\n\nThe Kyoto Protocol set binding emission cuts only for developed countries; the Paris Agreement asks all countries to give national pledges (NDCs). The Loss and Damage Fund was agreed at COP27 (Sharm el\u0002Sheikh, 2022) and made operational at COP28 (Dubai, 2023), which also completed the first Global Stocktake.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q44 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 44,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-045",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Assertion (A): Hot deserts are found on the western margins of continents between 15° and 30° latitude. Reason (R): The trade winds lose their moisture before reaching the western margins, and cold ocean currents and descending air of the sub-tropical high discourage rain there.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+   "(A) is true but (R) is false",
+   "(A) is false but (R) is true"
+  ],
+  "answerIndex": 0,
+  "explanation": "Both statements are true and R explains A. The trade winds blow from the east, so they drop their rain on the eastern sides of continents. On the western sides, dry sinking air of the sub-tropical high and cold currents (Canaries, Benguela, Humboldt, California, West Australian) keep the air stable and dry.\n\nExamples: the Sahara, Kalahari and Namib (Africa), the Atacama (South America), the Sonoran (North America), the Great Australian Desert and the Thar (India).",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q45 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 45,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-046",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "Consider the following statements about the tundra climate: I. It has long, very cold winters and very short, cool summers. II. The subsoil remains permanently frozen (permafrost). III. Tall coniferous trees are the main vegetation. Which of the above statements are correct?",
+  "options": [
+   "II and III only",
+   "I and III only",
+   "I and II only",
+   "I, II and III"
+  ],
+  "answerIndex": 2,
+  "explanation": "Statement III is wrong. Trees cannot grow in the tundra because of the short summer and permafrost; vegetation consists of mosses, lichens, sedges and dwarf shrubs. Coniferous forests belong to the taiga, south of the tundra.\n\nStatements I and II are correct. The tundra lies along the Arctic coasts of North America, Europe and Asia. Its people include the Inuit (Eskimos) in Canada and Greenland, and the Lapps (Sami) in Scandinavia, who herd reindeer.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q46 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 46,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-047",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.6 More G1-Pattern Statement and Match Questions",
+  "subtopic": "More G1-Pattern Statement and Match Questions",
+  "unit": null,
+  "question": "The Mediterranean climate region is often called the \"orchard land of the world\" because of the cultivation of",
+  "options": [
+   "Citrus fruits and grapes",
+   "Rubber and cocoa",
+   "Wheat and maize",
+   "Tea and coffee"
+  ],
+  "answerIndex": 0,
+  "explanation": "Mediterranean lands grow citrus fruits (oranges, lemons), grapes (for wine), olives and figs. The hot, dry, sunny summers ripen fruit well, and the plants have adapted to summer drought.\n\nRubber and cocoa need equatorial climates; tea and coffee need tropical highlands with rain; wheat and maize are grown mainly in temperate grasslands.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q47 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.6 More G1-Pattern Statement and Match Questions",
+   "chapterNo": 6,
+   "part": "More G1-Pattern Statement and Match Questions",
+   "no": 47,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-048",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Out of the below, identify the process which is not part of the hydrological cycle.",
+  "options": [
+   "Evaporation",
+   "Precipitation",
+   "Hydration",
+   "Condensation"
+  ],
+  "answerIndex": 2,
+  "explanation": "Hydration, the chemical combining of water with minerals (a kind of chemical weathering), is not part of the hydrological cycle.\n\nThe water cycle includes evaporation, transpiration, condensation, precipitation, infiltration, run-off and groundwater flow. About 97 per cent of the Earth's water is in the oceans; most fresh water is locked in ice caps and glaciers.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q48 · PYQ APPSC G1 2017 (7 May 2017)",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "official-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 48,
+   "pyq": true,
+   "stars": 0
+  }
+ },
+ {
+  "id": "QB-geography-unit3-049",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The lowest layer of the atmosphere, the troposphere, is thickest at the",
+  "options": [
+   "Poles (about 18 km)",
+   "Tropics of Cancer and Capricorn",
+   "Equator (about 18 km)",
+   "Arctic Circle"
+  ],
+  "answerIndex": 2,
+  "explanation": "The troposphere is about 18 km thick at the Equator and about 8 km at the poles, because strong heating and convection at the Equator carry air higher.\n\nThe average thickness is about 13 km. Temperature falls with height in this layer at about 6.5 °C per km.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q49 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 49,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-050",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which wind is called \"the doctor\" because it brings relief from hot, humid weather?",
+  "options": [
+   "Sirocco",
+   "Harmattan",
+   "Mistral",
+   "Loo"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Harmattan, a dry wind from the Sahara blowing over West Africa (such as the Guinea coast), is called \"the doctor\" because its dryness relieves the humid heat.\n\nThe Sirocco is a hot, dusty wind to southern Europe; the Mistral is a cold wind of the Rhône valley; the Loo is a hot, dry wind of the north Indian plains in May–June.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q50 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 50,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-051",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The \"horse latitudes\" refer to",
+  "options": [
+   "The sub-tropical high pressure belts (about 30°–35° N and S)",
+   "The equatorial calm belt",
+   "The sub-polar low pressure belts",
+   "The polar high pressure belts"
+  ],
+  "answerIndex": 0,
+  "explanation": "The horse latitudes are the calm, high-pressure belts of descending air at about 30°–35° N and S. The story goes that sailing ships stuck there threw horses overboard to save water.\n\nThese belts are high-pressure zones, not low-pressure. The equatorial calm belt is the doldrums.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q51 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 51,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-052",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Which one of the following scales is used to measure the strength of tornadoes?",
+  "options": [
+   "Mercalli scale",
+   "Saffir–Simpson scale",
+   "Richter scale",
+   "Fujita scale"
+  ],
+  "answerIndex": 3,
+  "explanation": "Tornado strength is rated on the (Enhanced) Fujita scale, from EF0 to EF5, based on the damage caused.\n\nThe Saffir–Simpson scale is for hurricanes, the Mercalli scale for earthquake intensity and the Richter scale for earthquake magnitude. The Beaufort scale measures wind speed at sea.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q52 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 52,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-053",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "An isotherm is a line on a map joining places of equal",
+  "options": [
+   "Pressure",
+   "Temperature",
+   "Rainfall",
+   "Sunshine"
+  ],
+  "answerIndex": 1,
+  "explanation": "Isotherms join places with the same temperature. In January the isotherms bend southwards over continents in the Northern Hemisphere (cold land) and northwards over oceans; in July the opposite happens.\n\nIsobars join equal pressure, isohyets equal rainfall, and isohels equal sunshine.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q53 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 53,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-054",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The process in which the Earth's surface absorbs sunlight and then gives off heat as long-wave radiation is called",
+  "options": [
+   "Insolation",
+   "Advection",
+   "Albedo",
+   "Terrestrial radiation"
+  ],
+  "answerIndex": 3,
+  "explanation": "After the ground is heated by short-wave sunlight (insolation), it gives off long-wave (infrared) radiation called terrestrial radiation. Greenhouse gases absorb this long-wave radiation and so heat the atmosphere from below.\n\nAlbedo is the share of sunlight reflected, and advection is horizontal transfer of heat by winds.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q54 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 54,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-055",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "Sea breezes blow during the",
+  "options": [
+   "Day, from sea to land",
+   "Night, from sea to land",
+   "Day, from land to sea",
+   "Night, from land to sea"
+  ],
+  "answerIndex": 0,
+  "explanation": "Sea breezes blow during the day from the sea to the land, because the land heats faster and forms lower pressure. At night the land cools faster and the land breeze blows from land to sea.\n\nThese daily winds keep coastal cities such as Chennai and Mumbai cooler in the afternoon.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q55 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 55,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-056",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The Inter-Tropical Convergence Zone (ITCZ) is a zone of",
+  "options": [
+   "High pressure where westerlies meet",
+   "Calm high pressure at 30° latitude",
+   "Low pressure where the trade winds of both hemispheres meet",
+   "Polar front where cold and warm air meet"
+  ],
+  "answerIndex": 2,
+  "explanation": "The ITCZ is a belt of low pressure near the Equator where the north-east and south-east trade winds meet and rise, causing heavy convectional rain.\n\nIn July the ITCZ shifts north to about 20°–25° N over the Ganga plain (the monsoon trough), which draws the south-west monsoon winds into India.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q56 · expected ★★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 56,
+   "pyq": false,
+   "stars": 2
+  }
+ },
+ {
+  "id": "QB-geography-unit3-057",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.7 Single-fact drill (one-liners)",
+  "subtopic": "Single-Fact Drill (G2 one-liners)",
+  "unit": null,
+  "question": "The \"Roaring Forties\" are",
+  "options": [
+   "Trade winds near 40° N",
+   "Strong westerly winds of the Southern Hemisphere at about 40°–50° S",
+   "Hurricanes of the Atlantic in the 1940s",
+   "Monsoon winds of the Indian Ocean"
+  ],
+  "answerIndex": 1,
+  "explanation": "The Roaring Forties are strong, steady westerly winds between about 40° and 50° S. The Southern Hemisphere is mostly ocean, so there is little land to slow them.\n\nThey are followed further south by the \"Furious Fifties\" and the \"Shrieking Sixties\".",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q57 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.7 Single-fact drill (one-liners)",
+   "chapterNo": 7,
+   "part": "Single-Fact Drill (G2 one-liners)",
+   "no": 57,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-058",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The layer of the atmosphere that contains the ozone layer is the",
+  "options": [
+   "Stratosphere",
+   "Troposphere",
+   "Mesosphere",
+   "Thermosphere"
+  ],
+  "answerIndex": 0,
+  "explanation": "Ozone is concentrated at about 15–35 km in the stratosphere and absorbs ultraviolet rays.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q58 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 58,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-059",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which gas is the most abundant inert (noble) gas in the atmosphere?",
+  "options": [
+   "Neon",
+   "Helium",
+   "Argon",
+   "Krypton"
+  ],
+  "answerIndex": 2,
+  "explanation": "Argon makes up about 0.93 per cent of dry air, more than all other noble gases.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q59 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 59,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-060",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The normal lapse rate of temperature in the troposphere is about",
+  "options": [
+   "1 °C per km",
+   "10 °C per 100 m",
+   "3 °C per km",
+   "6.5 °C per km"
+  ],
+  "answerIndex": 3,
+  "explanation": "Temperature falls about 6.5 °C for every kilometre of height (about 1 °C per 165 m).",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q60 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 60,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-061",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The instrument used to measure atmospheric pressure is the",
+  "options": [
+   "Hygrometer",
+   "Barometer",
+   "Anemometer",
+   "Thermometer"
+  ],
+  "answerIndex": 1,
+  "explanation": "A barometer measures pressure; a hygrometer humidity; an anemometer wind speed.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q61 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 61,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-062",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Standard sea-level atmospheric pressure is about",
+  "options": [
+   "1000 millibars",
+   "760 millibars",
+   "1013.25 millibars",
+   "1050 millibars"
+  ],
+  "answerIndex": 2,
+  "explanation": "Average sea-level pressure is 1013.25 mb (hPa), equal to 760 mm of mercury.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q62 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 62,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-063",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Air moves from areas of",
+  "options": [
+   "High pressure to low pressure",
+   "Low pressure to high pressure",
+   "Low temperature to lower temperature",
+   "Land to sea only"
+  ],
+  "answerIndex": 0,
+  "explanation": "The pressure gradient force drives air from high to low pressure; the Coriolis force deflects it.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q63 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 63,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-064",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"Chinook\" wind is known as the",
+  "options": [
+   "Doctor",
+   "Blood rain",
+   "Brickfielder",
+   "Snow eater"
+  ],
+  "answerIndex": 3,
+  "explanation": "The warm, dry Chinook on the eastern slopes of the Rockies melts snow quickly.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q64 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 64,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-065",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Cumulonimbus clouds are associated with",
+  "options": [
+   "Fair weather only",
+   "Halos around the Sun",
+   "Thunderstorms",
+   "Drizzle only"
+  ],
+  "answerIndex": 2,
+  "explanation": "Tall, dark cumulonimbus clouds bring thunder, lightning, heavy rain and hail.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q65 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 65,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-066",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The eye of a tropical cyclone is",
+  "options": [
+   "The zone of the strongest winds",
+   "The heaviest rain area",
+   "The coldest part",
+   "Calm, with light winds and clear skies"
+  ],
+  "answerIndex": 3,
+  "explanation": "The eye is calm; the eye wall around it has the strongest winds and heaviest rain.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q66 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 66,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-067",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Typhoons occur in the",
+  "options": [
+   "Atlantic Ocean",
+   "West Pacific Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "answerIndex": 1,
+  "explanation": "Tropical cyclones are called typhoons in the western Pacific (China Sea, Philippines, Japan).",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q67 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 67,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-068",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The \"Brickfielder\" is a hot, dry wind of",
+  "options": [
+   "Australia",
+   "North Africa",
+   "India",
+   "Argentina"
+  ],
+  "answerIndex": 0,
+  "explanation": "The Brickfielder blows from the interior deserts over south-eastern Australia in summer.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q68 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 68,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-069",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Mediterranean climate receives most of its rain in",
+  "options": [
+   "Summer",
+   "Spring only",
+   "Winter",
+   "Throughout the year equally"
+  ],
+  "answerIndex": 2,
+  "explanation": "Winter westerlies bring rain; summers are hot and dry under the sub-tropical high.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q69 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "C",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 69,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-070",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Equatorial climate is characterised by",
+  "options": [
+   "Dry winters and wet summers",
+   "Wet winters and dry summers",
+   "Very low temperatures",
+   "Rain throughout the year and high temperature"
+  ],
+  "answerIndex": 3,
+  "explanation": "Equatorial regions (Amazon, Congo, Indonesia) have daily convectional rain and temperatures around 27 °C all year.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q70 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "D",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 70,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-071",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "Which climatic region is called the \"bread basket of the world\"?",
+  "options": [
+   "Temperate grasslands",
+   "Equatorial region",
+   "Tundra",
+   "Hot deserts"
+  ],
+  "answerIndex": 0,
+  "explanation": "Temperate grasslands such as the Prairies, Pampas, Steppes and Downs are the great wheat-growing regions.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q71 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "A",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 71,
+   "pyq": false,
+   "stars": 1
+  }
+ },
+ {
+  "id": "QB-geography-unit3-072",
+  "exam": [
+   "group2",
+   "group1"
+  ],
+  "subject": "Geography",
+  "topic": "3.8 Extra single-fact drill (one-liners)",
+  "subtopic": "Extra single-fact drill (one-liners)",
+  "unit": null,
+  "question": "The Global Warming Potential (GWP) of carbon dioxide is taken as",
+  "options": [
+   "10",
+   "1",
+   "28",
+   "100"
+  ],
+  "answerIndex": 1,
+  "explanation": "CO2 is the reference gas with a GWP of 1; methane is about 28 and nitrous oxide about 273 over 100 years.",
+  "source": "YUDDAM 2027 Geography QB · Unit 3 Atmosphere and Climate · Q72 · expected ★",
+  "sourcePage": 0,
+  "sourceKey": "B",
+  "keyCheck": "qb-key",
+  "qb": {
+   "subject": "Geography",
+   "unit": "Unit 3 · Atmosphere and Climate",
+   "chapter": "3.8 Extra single-fact drill (one-liners)",
+   "chapterNo": 8,
+   "part": "Extra single-fact drill (one-liners)",
+   "no": 72,
+   "pyq": false,
+   "stars": 1
+  }
+ }
+]

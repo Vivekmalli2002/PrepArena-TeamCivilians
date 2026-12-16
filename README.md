@@ -228,3 +228,18 @@ Questions asked in two units sit under one chapter (Centre–State relations has
 wrong unit moves to its own chapter (CAT / NGT asked in Unit 8 sit in "Ch 39 · Tribunals"). Re-run with
 `python3 -I scripts/extract/qb_unit.py <pdf> polity-unit6` (etc.) after editing the keywords. Every question is checked: four options, a key
 that agrees with its explanation, an explanation.
+
+## Geography question bank (YUDDAM 2027 Complete Practice Book)
+
+The Geography Complete Practice Book (11 units + a "Places in the News 2025–26" annex: 817 questions, 188 of them real APPSC G1/G2/CBRT
+previous-year questions) is imported as `data/questions/qb-geography-unit1.json` … `unit12.json` by
+`python3 -I scripts/extract/qb_geo.py <book.txt>` (the text of the PDF; `--report` prints the counts without writing). The book is one text, so the
+reader splits it at each unit's "COMPLETE UNIT" banner and checks every question: four options, the key on the unit's Answer Key page,
+the "Correct answer: (X) <option>" line of the explanation (letter *and* option text), and the cover table's question and PYQ counts. The run
+that imported the book found no problem in any of the 817 questions.
+
+Filing: the **unit is the chapter group** ("Unit 6 · India Physiography and Drainage" in Tests, custom tests, Learn and CBRT practice) and the
+**part is the topic** (`6.2 The Himalaya`), numbered `unit.part` so they sort in the book's order; the one-liner drills at the end of a unit follow
+its last part. "Match the following" tables are rebuilt as List-I / List-II. Previous-year questions show the "PYQ" badge and name their paper
+in the source. The old Geography questions are still live: `python3 -I scripts/extract/concept_repeats.py geography` reports how many of
+them repeat a question of the book (they are not hidden until a replacement is agreed, see `data/retired.json`).
