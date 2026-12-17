@@ -1,53 +1,48 @@
 import { describe, expect, it } from "vitest";
-import type { TopicInfo } from "@/lib/bank";
-import { dayTotal, sleepKey, sleepQuiz, slotQuiz, slotState } from "@/lib/slots";
+import type { CbrtItem } from "@/lib/cbrt";
+import { BLOCK_SIZE, blockQuiz, DAY_TARGET, dayTotal, SLOTS, slotState } from "@/lib/slots";
 import type { Attempt } from "@/lib/types";
 
-const topic: TopicInfo = { name: "Beams", subject: "som", unit: 1, file: "x", qids: Array.from({ length: 25 }, (_, i) => i + 1), all: [], subtopics: [], count: 25 };
-const DAY = "2026-11-02";
+const DAY = "2026-12-17";
+const item = (id: number, subject: string, pyq = false): CbrtItem => ({ id, subject, unit: "Unit 1", chapter: "c", part: "p", no: id, pyq, stars: 1, chapterNo: 1 });
+const items: CbrtItem[] = [
+  ...Array.from({ length: 80 }, (_, i) => item(i + 1, "Polity")),
+  ...Array.from({ length: 40 }, (_, i) => item(1000 + i, "Economy")),
+  item(5000, "Polity", true),
+];
+const attempt = (key: string, qids: number[], responses: (number | null)[], answers: number[]): Attempt =>
+  ({ id: key, finishedAt: Date.now(), config: { kind: "slot", key, title: "t", mode: "practice", schemeId: "appsc", durationSec: 0, qids }, responses, key: answers }) as unknown as Attempt;
 
-function attempt(key: string, qids: number[], responses: (number | null)[], keyAns: number[], topicName = "Beams"): Attempt {
-  return {
-    id: key, finishedAt: Date.now(),
-    config: { kind: "slot", key, title: "t", mode: "practice", schemeId: "appsc", durationSec: 0, qids, topic: topicName },
-    responses, marked: [], qTimeMs: [], elapsedMs: 0, key: keyAns, topics: qids.map(() => topicName),
-  };
-}
+describe("practice blocks", () => {
+  it("is six blocks of 30, two per subject", () => {
+    expect(SLOTS).toHaveLength(6);
+    expect(DAY_TARGET).toBe(180);
+    expect(SLOTS.map((s) => s.subject)).toEqual(["Polity", "Economy", "Geography", "Polity", "Economy", "Geography"]);
+  });
 
-describe("study slots", () => {
-  it("serves 10 questions before study, then 10 fresh ones from the same topic after study", () => {
-    const first = slotQuiz(topic, [], {}, DAY, 1, "appsc")!;
-    expect(first.qids).toHaveLength(10);
-    expect(first.key).toBe(`slot:${DAY}:1:1`);
-    expect(first.topic).toBe("Beams");
-    expect(first.title).toContain("Before study");
+  it("draws 30 expected questions of the block's subject, never PYQs", () => {
+    const cfg = blockQuiz(items, [], {}, DAY, 1, "appsc")!;
+    expect(cfg.qids).toHaveLength(BLOCK_SIZE);
+    expect(cfg.key).toBe(`slot:${DAY}:1:1`);
+    expect(cfg.qids).not.toContain(5000);
+    expect(cfg.qids.every((id) => id < 1000)).toBe(true);
+  });
+
+  it("does not repeat a question used in another block today", () => {
+    const first = blockQuiz(items, [], {}, DAY, 1, "appsc")!;
     const done = attempt(first.key, first.qids, first.qids.map(() => 0), first.qids.map(() => 0));
-    const more = slotQuiz(topic, [done], {}, DAY, 1, "appsc")!;
-    expect(more.key).toBe(`slot:${DAY}:1:2`);
-    expect(more.title).toContain("After study");
-    expect(more.qids).toHaveLength(10);
-    expect(more.qids.filter((q) => first.qids.includes(q))).toHaveLength(0);
+    const second = blockQuiz(items, [done], {}, DAY, 4, "appsc")!;
+    expect(second.qids.filter((id) => first.qids.includes(id))).toEqual([]);
+    expect(second.qids).toHaveLength(BLOCK_SIZE);
   });
 
-  it("tracks asked and correct per slot and the day total", () => {
+  it("returns null when a subject has no questions", () => {
+    expect(blockQuiz(items, [], {}, DAY, 3, "appsc")).toBeNull();
+  });
+
+  it("counts the day's questions and tracks block scores", () => {
     const a = attempt(`slot:${DAY}:2:1`, [1, 2, 3], [0, 1, null], [0, 0, 0]);
-    const st = slotState([a], DAY, 2);
-    expect(st.asked).toBe(3);
-    expect(st.correct).toBe(1);
-    expect(st.topic).toBe("Beams");
-    expect(st.nextRound).toBe(2);
-    expect(st.scores).toEqual([{ correct: 1, asked: 3 }]);
-    expect(dayTotal([a], DAY)).toBe(3);
-    expect(dayTotal([a], "2026-11-03")).toBe(0);
-  });
-
-  it("builds the bedtime round from the day's wrong and blank answers only", () => {
-    const a = attempt(`slot:${DAY}:1:1`, [1, 2, 3, 4], [0, 1, null, 0], [0, 0, 0, 0]);
-    const b = attempt(`slot:${DAY}:3:1`, [5, 2], [1, 1], [0, 0]);
-    const old = attempt(`slot:2026-11-01:1:1`, [9], [1], [0]);
-    const cfg = sleepQuiz([a, b, old], DAY, "appsc", (id) => id !== 5)!;
-    expect(cfg.key).toBe(sleepKey(DAY));
-    expect(cfg.qids).toEqual([2, 3]);
-    expect(sleepQuiz([attempt(`slot:${DAY}:1:1`, [1], [0], [0])], DAY, "appsc", () => true)).toBeNull();
+    expect(dayTotal([a, attempt(`slot:2026-11-01:2:1`, [9], [0], [0])], DAY)).toBe(3);
+    expect(slotState([a], DAY, 2).last?.asked).toBe(3);
   });
 });
