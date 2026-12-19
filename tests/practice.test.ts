@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { CbrtItem } from "@/lib/cbrt";
-import { chaptersByUnit, pendingDays, practiceChapters, practicePool, practiceSubjects } from "@/lib/practice";
+import { chaptersByUnit, pendingDays, practiceChapters, practicePool, practicePoolMany, practiceSubjects } from "@/lib/practice";
 
 const it_ = (id: number, subject: string, unit: string, chapter: string, chapterNo: number, pyq = false): CbrtItem => ({ id, subject, unit, chapter, part: "", no: id, pyq, stars: 1, chapterNo });
 const items = [
@@ -23,6 +23,11 @@ describe("practice index", () => {
   it("pools a chapter or the whole subject", () => {
     expect(practicePool(items, "Polity", "Ch 5").map((x) => x.id)).toEqual([2, 3]);
     expect(practicePool(items, "Polity", "")).toHaveLength(4);
+  });
+
+  it("pools several chapters at once", () => {
+    expect(practicePoolMany(items, "Polity", ["Ch 4", "Ch 92"]).map((x) => x.id)).toEqual([1, 4]);
+    expect(practicePoolMany(items, "Polity", [])).toHaveLength(4);
   });
 
   it("finds past days not marked complete, never today", () => {

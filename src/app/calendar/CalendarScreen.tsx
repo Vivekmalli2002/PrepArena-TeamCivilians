@@ -3,6 +3,7 @@
 import { CalendarClock, Check, Flag } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { PendingDays } from "@/components/PendingDays";
 import { Button, Card, PageSkeleton, Sheet, cx } from "@/components/ui";
 import { dayProgress, itemKeys } from "@/lib/schedule";
 import {
@@ -50,6 +51,8 @@ export function CalendarScreen() {
           <CountdownCard key={c.id} c={c} mine={c.exams.some((e) => e.examId === myExam)} />
         ))}
       </div>
+
+      <PendingDays />
 
       <Card className="mt-3 p-4">
         <div className="flex items-center gap-2 text-sm font-semibold">

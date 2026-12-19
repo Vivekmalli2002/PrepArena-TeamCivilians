@@ -10,7 +10,6 @@ import { AnalysisCard } from "@/components/AnalysisCard";
 import { ErrorCards } from "@/components/ErrorCards";
 import { Onboarding } from "@/components/Onboarding";
 import { PracticePicker } from "@/components/PracticePicker";
-import { StudyCalendar } from "@/components/StudyCalendar";
 import { TodayPlan } from "@/components/TodayPlan";
 import { useCbrtItems } from "@/lib/useCbrt";
 import { useStartTest } from "@/components/useStartTest";
@@ -29,7 +28,7 @@ export function HomeScreen() {
   return <Dashboard />;
 }
 
-/** Home is the tester: today's tests, chapter and subject tests, analysis, error log with flash cards, study calendar. */
+/** Home is the tester: today's tests, chapter and subject tests, analysis, error log (learn or practise again). */
 function Dashboard() {
   const profile = useApp((s) => s.profile)!;
   const qstats = useApp((s) => s.qstats);
@@ -78,10 +77,7 @@ function Dashboard() {
         <AnalysisCard items={items} attempts={attempts} />
       </motion.div>
       <motion.div variants={enter.item}>
-        <ErrorCards />
-      </motion.div>
-      <motion.div variants={enter.item}>
-        <StudyCalendar />
+        <ErrorCards schemeId={schemeId} start={start} />
       </motion.div>
     </motion.div>
   );

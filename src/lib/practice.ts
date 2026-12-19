@@ -42,6 +42,10 @@ export function chaptersByUnit(chapters: ChapterInfo[]): { unit: string; chapter
 export const practicePool = (items: CbrtItem[], subject: string, chapter: string) =>
   items.filter((x) => x.subject === subject && (!chapter || x.chapter === chapter));
 
+/** Questions of several chapters of a subject (the whole subject when none is chosen). */
+export const practicePoolMany = (items: CbrtItem[], subject: string, chapters: string[]) =>
+  items.filter((x) => x.subject === subject && (!chapters.length || chapters.includes(x.chapter)));
+
 /** Past days (before today, from the day tracking began) that are not marked complete. */
 export function pendingDays(from: string, today: string, isDone: (d: string) => boolean): string[] {
   const out: string[] = [];
