@@ -6,10 +6,13 @@ import { examById } from "@/content/catalog";
 import { fmtClock } from "@/lib/format";
 import { dayKey } from "@/lib/random";
 import { useApp, useHydrated, useSession } from "@/lib/store";
+import { AnalysisCard } from "@/components/AnalysisCard";
 import { ErrorCards } from "@/components/ErrorCards";
 import { Onboarding } from "@/components/Onboarding";
 import { PracticePicker } from "@/components/PracticePicker";
 import { StudyCalendar } from "@/components/StudyCalendar";
+import { TodayPlan } from "@/components/TodayPlan";
+import { useCbrtItems } from "@/lib/useCbrt";
 import { useStartTest } from "@/components/useStartTest";
 import { ButtonLink, Card, PageSkeleton, enter } from "@/components/ui";
 
@@ -26,10 +29,12 @@ export function HomeScreen() {
   return <Dashboard />;
 }
 
-/** Home: 1) practice block, 2) error log with flash cards, 3) study calendar. Everything else lives under Tests, Learn and the other tabs. */
+/** Home is the tester: today's tests, chapter and subject tests, analysis, error log with flash cards, study calendar. */
 function Dashboard() {
   const profile = useApp((s) => s.profile)!;
   const qstats = useApp((s) => s.qstats);
+  const attempts = useApp((s) => s.attempts);
+  const { items } = useCbrtItems();
   const session = useSession((s) => s.session);
   const { start, dialog } = useStartTest();
   const schemeId = examById(profile.examId)?.schemeId ?? "appsc";
@@ -64,7 +69,13 @@ function Dashboard() {
       )}
 
       <motion.div variants={enter.item}>
-        <PracticePicker qstats={qstats} day={today} schemeId={schemeId} start={start} />
+        <TodayPlan items={items} attempts={attempts} qstats={qstats} day={today} schemeId={schemeId} start={start} />
+      </motion.div>
+      <motion.div variants={enter.item}>
+        <PracticePicker items={items} attempts={attempts} qstats={qstats} day={today} schemeId={schemeId} start={start} />
+      </motion.div>
+      <motion.div variants={enter.item}>
+        <AnalysisCard items={items} attempts={attempts} />
       </motion.div>
       <motion.div variants={enter.item}>
         <ErrorCards />

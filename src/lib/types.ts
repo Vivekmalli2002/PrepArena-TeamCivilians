@@ -42,6 +42,8 @@ export interface TestConfig {
   durationSec: number;
   qids: number[];
   topic?: string;
+  /** Subject of a chapter or subject test (with `topic` = the chapter, empty for a whole-subject test). */
+  subject?: string;
   /** Answer on a bubble sheet (OMR) beside the printed paper instead of the one-question-at-a-time CBT screen. */
   omr?: boolean;
 }

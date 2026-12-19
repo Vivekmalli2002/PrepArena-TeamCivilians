@@ -21,6 +21,7 @@ import { useQuestions } from "@/lib/bank";
 import { fmtDuration, pct } from "@/lib/format";
 import { optionOrder } from "@/lib/random";
 import { schemeById, scoreAttempt } from "@/lib/scoring";
+import { answerQuality } from "@/lib/tester";
 import { useApp, useHydrated } from "@/lib/store";
 import { revisionTest } from "@/lib/tests";
 import type { Attempt } from "@/lib/types";
@@ -184,6 +185,8 @@ function Result({ attempt: a, attempts }: { attempt: Attempt; attempts: Attempt[
         </ButtonLink>
       </div>
 
+      <Quality a={a} />
+
       {byTopic.length > 1 && (
         <>
           <SectionTitle>By topic</SectionTitle>
@@ -304,5 +307,34 @@ function Tile({ icon, label, value, tone }: { icon: React.ReactNode; label: stri
       <div className="mt-2 font-display text-2xl font-bold tabular">{value}</div>
       <div className="text-xs text-muted">{label}</div>
     </Card>
+  );
+}
+
+
+/** Every answer sorted by right/wrong and fast/slow, with what to do about each group. */
+function Quality({ a }: { a: Attempt }) {
+  const q = answerQuality(a);
+  const rows: { label: string; n: number; tip: string; tone: string }[] = [
+    { label: "Right and quick", n: q.fastRight, tip: "Solid. Keep this speed.", tone: "text-good" },
+    { label: "Right but slow", n: q.slowRight, tip: "You know it but lose time. Practise this chapter for speed.", tone: "text-primary" },
+    { label: "Wrong and quick", n: q.fastWrong, tip: "A guess or a careless slip. Read every option before choosing; look for words like only, always, not.", tone: "text-warn" },
+    { label: "Wrong after a long time", n: q.slowWrong, tip: "The concept is unclear or an option trapped you. Revise these in the error log.", tone: "text-bad" },
+    { label: "Skipped", n: q.skipped, tip: "Skip only when you cannot narrow the options to two.", tone: "text-muted" },
+  ];
+  return (
+    <>
+      <SectionTitle>Speed and traps</SectionTitle>
+      <Card className="divide-y divide-hairline p-0">
+        {rows.map((r) => (
+          <div key={r.label} className="flex items-start gap-3 p-3.5">
+            <div className={cx("w-8 shrink-0 text-center font-display text-xl font-bold tabular", r.tone)}>{r.n}</div>
+            <div className="min-w-0">
+              <div className="font-semibold">{r.label}</div>
+              {r.n > 0 && <div className="text-sm text-muted">{r.tip}</div>}
+            </div>
+          </div>
+        ))}
+      </Card>
+    </>
   );
 }
