@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ChevronRight, Play, Search, Timer, Trophy } from "lucide-react";
+import { ChevronRight, GraduationCap, Play, Search, Timer, Trophy } from "lucide-react";
 import { useMemo, useState } from "react";
 import { examById } from "@/content/catalog";
 import { useExamBank } from "@/lib/useExamBank";
@@ -10,7 +10,9 @@ import { bestByKey, bestByTopic } from "@/lib/selectors";
 import { useApp, useHydrated } from "@/lib/store";
 import { FULL_MOCK, fullMock, subtopicTest, TOPIC_MOCK, topicMock, topicSets, topicSetTest } from "@/lib/tests";
 import { CustomBuilder } from "@/components/CustomBuilder";
+import { ExamPicker } from "@/components/ExamPicker";
 import { PatternMocks } from "@/components/PatternMocks";
+import { ToolsCards } from "@/components/ToolsCards";
 import { ProgressRing } from "@/components/ProgressRing";
 import { useStartTest } from "@/components/useStartTest";
 import { Button, Card, Chip, PageSkeleton, Segmented, SectionTitle, Sheet, cx, enter } from "@/components/ui";
@@ -24,6 +26,7 @@ export function CatalogScreen() {
   const [subjectId, setSubjectId] = useState<string>("all");
   const [tab, setTab] = useState<Tab>("topics");
   const [query, setQuery] = useState("");
+  const [examOpen, setExamOpen] = useState(false);
   const [openTopic, setOpenTopic] = useState<TopicInfo | null>(null);
   const attempts = useApp((s) => s.attempts);
   const qstats = useApp((s) => s.qstats);
@@ -46,6 +49,11 @@ export function CatalogScreen() {
     <div>
       {dialog}
       <h1 className="font-display text-[28px] font-extrabold sm:text-4xl">Tests</h1>
+      <button onClick={() => setExamOpen(true)} className="glass mt-2 flex h-10 items-center gap-2 rounded-full pl-3 pr-2 text-sm font-semibold" aria-label={`Target exam: ${examById(examId)?.name}. Change`}>
+        <GraduationCap size={17} className="text-primary" />
+        {examById(examId)?.short}
+        <ChevronRight size={16} className="text-muted" />
+      </button>
       <p className="mt-1 text-sm text-muted">
         {examBank.subjects.length === 1
           ? `${examBank.subjects[0].name} · ${examBank.total.toLocaleString("en-IN")} questions`
@@ -200,6 +208,17 @@ export function CatalogScreen() {
             schemeId={schemeId}
           />
         )}
+      </Sheet>
+      <ToolsCards />
+      <Sheet open={examOpen} onClose={() => setExamOpen(false)} title="Target exam">
+        <ExamPicker
+          value={examId ?? ""}
+          onChange={(id) => {
+            const profile = useApp.getState().profile;
+            if (profile) useApp.getState().setProfile({ ...profile, examId: id });
+            setExamOpen(false);
+          }}
+        />
       </Sheet>
     </div>
   );
