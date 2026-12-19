@@ -14,6 +14,9 @@ export const SLOTS = [
   { id: 6, label: "Block 6", subject: "Geography" },
 ] as const;
 export const DAY_TARGET = SLOTS.length * BLOCK_SIZE;
+/** Speed target: a block is timed at 45 seconds a question (the real paper allows about a minute). */
+export const SECONDS_PER_Q = 45;
+export const REVISION_MAX = 60;
 
 const prefix = (day: string, slot: number) => `slot:${day}:${slot}:`;
 
@@ -75,6 +78,47 @@ export function blockQuiz(
     key: `${prefix(day, slot)}${round}`,
     title: `${def.label} · ${def.subject} · expected questions`,
     subtitle: `${qids.length} questions`,
+    mode: "exam",
+    schemeId,
+    durationSec: qids.length * SECONDS_PER_Q,
+    qids,
+  };
+}
+
+export const revisionPrefix = (day: string) => `rev:${day}:`;
+
+/** Revision rounds finished today, oldest first. */
+export const revisionAttempts = (attempts: Attempt[], day: string) =>
+  attempts.filter((a) => a.config.key.startsWith(revisionPrefix(day))).sort((x, y) => x.finishedAt - y.finishedAt);
+
+/**
+ * Step 2: today's errors. A question missed or left blank in a block stays here until it is answered correctly in a revision round,
+ * the same rule the error log uses.
+ */
+export function missedToday(attempts: Attempt[], day: string, isActive: (id: number) => boolean = () => true): number[] {
+  const todays = attempts
+    .filter((a) => a.config.key.startsWith(`slot:${day}:`) || a.config.key.startsWith(revisionPrefix(day)))
+    .sort((x, y) => x.finishedAt - y.finishedAt);
+  const open = new Set<number>();
+  for (const a of todays) {
+    a.config.qids.forEach((id, i) => {
+      const r = a.responses[i];
+      if (r != null && r === a.key[i]) open.delete(id);
+      else open.add(id);
+    });
+  }
+  return [...open].filter(isActive);
+}
+
+/** Revision round: the open errors of today, explanation shown after each answer. Null when nothing is left to revise. */
+export function revisionQuiz(attempts: Attempt[], day: string, schemeId: string, isActive: (id: number) => boolean = () => true): TestConfig | null {
+  const qids = missedToday(attempts, day, isActive).slice(0, REVISION_MAX);
+  if (!qids.length) return null;
+  return {
+    kind: "revision",
+    key: `${revisionPrefix(day)}${revisionAttempts(attempts, day).length + 1}`,
+    title: "Revise today's errors",
+    subtitle: `${qids.length} questions you missed, with explanations`,
     mode: "practice",
     schemeId,
     durationSec: 0,

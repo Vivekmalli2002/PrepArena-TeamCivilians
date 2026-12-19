@@ -1,8 +1,10 @@
-import { BookX, ChartNoAxesColumn, ListChecks, PenLine } from "lucide-react";
+import { BookX, ChartNoAxesColumn, ClipboardList, ListChecks, PenLine, Timer } from "lucide-react";
 import Link from "next/link";
 import { SectionTitle } from "./ui";
 
 const TOOLS = [
+  { href: "/cbrt", icon: ClipboardList, title: "CBRT practice", text: "TCS-style practice with your own subject, unit and question count" },
+  { href: "/tests", icon: Timer, title: "Mocks and tests", text: "Full mocks, topic tests and the rest of the question bank" },
   { href: "/mistakes", icon: BookX, title: "Error log book", text: "Every wrong answer, why it happened, your notes, retry and export" },
   { href: "/progress", icon: ChartNoAxesColumn, title: "Progress", text: "Scores, accuracy, topic mastery, time management, recent tests and your data backup" },
   { href: "/checklist", icon: ListChecks, title: "Subjects checklist", text: "Every subject of your exam; tick one off and it is struck off in every exam that carries it" },

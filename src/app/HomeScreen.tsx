@@ -4,14 +4,11 @@ import { motion } from "framer-motion";
 import {
   ArrowRight,
   ChevronRight,
-  ClipboardList,
   Flame,
   GraduationCap,
   Layers,
   Play,
-  RotateCcw,
   Target,
-  Timer,
   Trophy,
 } from "lucide-react";
 import Link from "next/link";
@@ -20,18 +17,14 @@ import { examById } from "@/content/catalog";
 import { useExamBank } from "@/lib/useExamBank";
 import { fmtClock, pct } from "@/lib/format";
 import { dayKey } from "@/lib/random";
-import { isDue } from "@/lib/srs";
 import { currentStreak, useApp, useHydrated, useSession } from "@/lib/store";
-import { fullMock, FULL_MOCK } from "@/lib/tests";
 import { ExamPicker } from "@/components/ExamPicker";
-import { PapersSection } from "@/components/PapersSection";
 import { ToolsCards } from "@/components/ToolsCards";
 import { Onboarding } from "@/components/Onboarding";
 import { StudySlots } from "@/components/StudySlots";
-import { CBRT_DAILY } from "@/lib/cbrt";
 import { ProgressRing } from "@/components/ProgressRing";
 import { useStartTest } from "@/components/useStartTest";
-import { Button, ButtonLink, Card, PageSkeleton, SectionTitle, Sheet, enter } from "@/components/ui";
+import { ButtonLink, Card, PageSkeleton, SectionTitle, Sheet, enter } from "@/components/ui";
 
 function greeting() {
   const h = new Date().getHours();
@@ -47,7 +40,7 @@ export function HomeScreen() {
 }
 
 function Dashboard() {
-  const { bank, fullBank } = useExamBank();
+  const { bank } = useExamBank();
   const profile = useApp((s) => s.profile)!;
   const attempts = useApp((s) => s.attempts);
   const qstats = useApp((s) => s.qstats);
@@ -72,8 +65,6 @@ function Dashboard() {
     return { seen, accuracy: n ? c / n : 0, tests: attempts.length };
   }, [qstats, attempts.length]);
 
-  const [now] = useState(() => Date.now());
-  const dueCount = useMemo(() => Object.values(qstats).filter((s) => isDue(s, now)).length, [qstats, now]);
 
   const inProgress = session?.started ? session : null;
   const answered = inProgress?.responses.filter((r) => r != null).length ?? 0;
@@ -99,21 +90,6 @@ function Dashboard() {
         </button>
       </motion.div>
 
-      {/* CBRT practice comes first */}
-      <motion.div variants={enter.item} className="mt-5">
-        <Link href="/cbrt">
-          <Card strong className="flex items-center gap-4 p-4 transition hover:-translate-y-0.5">
-            <div className="grid size-12 shrink-0 place-items-center rounded-2xl bg-primary-soft text-primary">
-              <ClipboardList size={24} />
-            </div>
-            <div className="min-w-0 flex-1">
-              <h3 className="font-display font-bold">CBRT practice</h3>
-              <p className="text-sm text-muted">TCS-style daily practice, {CBRT_DAILY.min}–{CBRT_DAILY.max} questions with explanations. You choose subject, unit and how many.</p>
-            </div>
-            <ChevronRight size={18} className="text-muted" />
-          </Card>
-        </Link>
-      </motion.div>
       {/* Continue */}
       {inProgress && (
       <motion.div variants={enter.item} className="mt-3">
@@ -140,45 +116,10 @@ function Dashboard() {
       </motion.div>
       )}
 
-      {/* Study slots + Mock */}
-      <motion.div variants={enter.item} className="mt-3">
+      {/* The daily loop: practice fast, revise errors, error log */}
+      <motion.div variants={enter.item} className="mt-5">
         <StudySlots bank={bank} attempts={attempts} qstats={qstats} day={today} schemeId={schemeId} start={start} />
       </motion.div>
-      <div className="mt-3 grid gap-3 sm:grid-cols-2">
-        <motion.div variants={enter.item}>
-          <Card className="flex h-full items-center gap-4 p-4">
-            <div className="grid size-12 shrink-0 place-items-center rounded-2xl bg-primary-soft text-primary">
-              <Timer size={24} />
-            </div>
-            <div className="min-w-0 flex-1">
-              <h3 className="font-display font-bold">Full Mock</h3>
-              <p className="text-sm text-muted">
-                {FULL_MOCK.count} Q · {FULL_MOCK.minutes} min · real CBT console
-              </p>
-            </div>
-            <Button size="sm" variant="soft" disabled={!bank} onClick={() => bank && start(fullMock(bank, schemeId, undefined, undefined, qstats))}>
-              Start
-            </Button>
-          </Card>
-        </motion.div>
-      </div>
-
-      {dueCount > 0 && (
-        <motion.div variants={enter.item} className="mt-3">
-          <Link href="/learn">
-            <Card className="flex items-center gap-4 p-4 transition hover:-translate-y-0.5">
-              <div className="grid size-12 shrink-0 place-items-center rounded-2xl bg-bad-soft text-bad">
-                <RotateCcw size={22} />
-              </div>
-              <div className="min-w-0 flex-1">
-                <h3 className="font-display font-bold">{dueCount} due for revision</h3>
-                <p className="text-sm text-muted">Questions you missed, back on schedule — a few minutes now saves marks later.</p>
-              </div>
-              <ChevronRight size={18} className="text-muted" />
-            </Card>
-          </Link>
-        </motion.div>
-      )}
 
       {/* Quick stats */}
       <SectionTitle
@@ -208,20 +149,6 @@ function Dashboard() {
             <div className="text-xs text-muted">of {bank?.total ?? "…"} practised</div>
           </div>
         </Card>
-      </motion.div>
-
-      {/* Papers for this exam */}
-      <SectionTitle
-        action={
-          <Link href={`/exams/${profile.examId}`} className="flex items-center gap-1 text-sm font-semibold text-primary">
-            Notification <ArrowRight size={15} />
-          </Link>
-        }
-      >
-        Your papers · {exam?.short}
-      </SectionTitle>
-      <motion.div variants={enter.item}>
-        <PapersSection examId={profile.examId} counts={fullBank ? Object.fromEntries(fullBank.subjects.map((s) => [s.id, s.total])) : {}} />
       </motion.div>
 
       <ToolsCards />
