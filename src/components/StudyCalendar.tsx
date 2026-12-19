@@ -8,7 +8,7 @@ import { dayKey } from "@/lib/random";
 import { useApp } from "@/lib/store";
 import { Button, Card, cx } from "./ui";
 
-/** Step 3. Mark each study day complete; days that passed without being marked show as pending. */
+/** Mark each study day complete; days that passed without being marked show as pending. */
 export function StudyCalendar() {
   const today = dayKey();
   const profile = useApp((s) => s.profile);
@@ -40,7 +40,6 @@ export function StudyCalendar() {
   return (
     <Card className="p-4">
       <div className="flex items-start gap-3">
-        <div className="grid size-9 shrink-0 place-items-center rounded-2xl bg-primary text-sm font-bold text-white">3</div>
         <div className="min-w-0 flex-1">
           <h2 className="font-display font-bold">Study calendar</h2>
           <p className="text-sm text-muted">Mark a day complete when you have finished it. Missed days stay pending.</p>

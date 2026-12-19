@@ -76,6 +76,9 @@ export interface CbrtOptions {
   schemeId: string;
   day: string;
   title: string;
+  /** Set for a chapter or subject test, so its score is kept per chapter. */
+  subject?: string;
+  chapter?: string;
 }
 
 /** The questions a set of choices leaves available. */
@@ -83,7 +86,7 @@ export const available = (pool: CbrtItem[], pyq: boolean, expected: boolean) => 
 
 export const cbrtKeyPrefix = (day: string) => `cbrt:${day}:`;
 
-export function cbrtTest(o: CbrtOptions, qstats: Record<number, QStat>, nonce = Date.now()): TestConfig | null {
+export function cbrtTest(o: CbrtOptions, qstats: Record<number, QStat>, nonce: number | string = Date.now()): TestConfig | null {
   const pool = available(o.pool, o.pyq, o.expected);
   if (!pool.length) return null;
   const n = Math.max(1, Math.min(o.count, pool.length));
@@ -100,6 +103,7 @@ export function cbrtTest(o: CbrtOptions, qstats: Record<number, QStat>, nonce = 
     schemeId: o.schemeId,
     durationSec: o.mode === "exam" ? o.minutes * 60 : 0,
     qids,
+    ...(o.subject ? { subject: o.subject, topic: o.chapter ?? "" } : {}),
   };
 }
 

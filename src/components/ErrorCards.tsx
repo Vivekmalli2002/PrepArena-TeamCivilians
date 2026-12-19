@@ -12,7 +12,7 @@ import { Button, Card } from "./ui";
 import { QuestionText } from "./QuestionView";
 
 /**
- * Step 2. Every question answered wrong or left blank is in the error log. Revise them here as flash cards: flip for the answer and the
+ * Every question answered wrong or left blank is in the error log. Revise them here as flash cards: flip for the answer and the
  * explanation, "Got it" takes the card out of the log, "Review again" sends it to the back of the deck.
  */
 export function ErrorCards() {
@@ -49,7 +49,6 @@ export function ErrorCards() {
   return (
     <Card className="p-4">
       <div className="flex items-start gap-3">
-        <div className="grid size-9 shrink-0 place-items-center rounded-2xl bg-primary text-sm font-bold text-white">2</div>
         <div className="min-w-0 flex-1">
           <h2 className="flex items-center gap-1.5 font-display font-bold">
             <BookX size={16} className="text-primary" /> Error log
