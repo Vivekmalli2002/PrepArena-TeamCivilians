@@ -1,21 +1,23 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { BookX, Check, ChevronRight, Eye, RotateCcw } from "lucide-react";
+import { BookX, Check, ChevronRight, Eye, Play, RotateCcw } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { useQuestions } from "@/lib/bank";
 import { LETTERS } from "@/lib/format";
 import { collectMistakes, isMastered } from "@/lib/mistakes";
 import { useApp } from "@/lib/store";
+import { revisionTest } from "@/lib/tests";
+import type { TestConfig } from "@/lib/types";
 import { Button, Card } from "./ui";
 import { QuestionText } from "./QuestionView";
 
 /**
- * Every question answered wrong or left blank is in the error log. Revise them here as flash cards: flip for the answer and the
- * explanation, "Got it" takes the card out of the log, "Review again" sends it to the back of the deck.
+ * Every question answered wrong or left blank is in the error log. Two things to do with it: Learn (flash cards: flip for the answer and the
+ * explanation, "Got it" takes the card out of the log, "Review again" sends it to the back of the deck) or Practice again (a test of the open errors).
  */
-export function ErrorCards() {
+export function ErrorCards({ schemeId, start }: { schemeId: string; start: (c: TestConfig | null) => void }) {
   const attempts = useApp((s) => s.attempts);
   const done = useApp((s) => s.mistakeDone ?? {});
   const markDone = useApp((s) => s.toggleMistakeDone);
@@ -53,7 +55,7 @@ export function ErrorCards() {
           <h2 className="flex items-center gap-1.5 font-display font-bold">
             <BookX size={16} className="text-primary" /> Error log
           </h2>
-          <p className="text-sm text-muted">{open.length ? `${open.length} wrong answers to revise with flash cards.` : "No errors yet. Whatever you get wrong in the practice block is saved here."}</p>
+          <p className="text-sm text-muted">{open.length ? `${open.length} wrong answers. Learn them with flash cards, or practise them again.` : "No errors yet. Whatever you get wrong in the practice block is saved here."}</p>
         </div>
         <Link href="/mistakes" className="flex shrink-0 items-center gap-0.5 pt-1 text-sm font-semibold text-primary">
           Full log <ChevronRight size={15} />
@@ -61,9 +63,14 @@ export function ErrorCards() {
       </div>
 
       {deck === null ? (
-        <Button className="mt-4 w-full" disabled={!open.length} onClick={begin}>
-          <RotateCcw size={16} /> {open.length ? `Revise ${open.length} with flash cards` : "Nothing to revise"}
-        </Button>
+        <div className="mt-4 grid grid-cols-2 gap-3">
+          <Button disabled={!open.length} onClick={begin}>
+            <RotateCcw size={16} /> Learn
+          </Button>
+          <Button variant="outline" disabled={!open.length} onClick={() => start(revisionTest(open.map((m) => m.id), "Practice again · error log", schemeId))}>
+            <Play size={16} /> Practice again
+          </Button>
+        </div>
       ) : !deck.length ? (
         <div className="mt-4 rounded-2xl bg-good-soft p-5 text-center">
           <p className="font-display text-lg font-bold text-good">Log cleared</p>

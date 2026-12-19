@@ -3,21 +3,16 @@
 import { Activity, RotateCcw } from "lucide-react";
 import { useMemo } from "react";
 import type { CbrtItem } from "@/lib/cbrt";
-import { MISTAKE_REASONS } from "@/lib/extras";
 import { pct } from "@/lib/format";
-import { collectMistakes, isMastered, mistakeStats } from "@/lib/mistakes";
 import { scoreAttempt } from "@/lib/scoring";
 import { subjectStats, weakChapters } from "@/lib/tester";
-import { useApp } from "@/lib/store";
 import type { Attempt } from "@/lib/types";
 import { ButtonLink, Card, cx } from "./ui";
 
 const tone = (v: number) => (v >= 0.6 ? "var(--good)" : v >= 0.35 ? "var(--warn)" : "var(--bad)");
 
-/** Where you stand: tested chapters and score per subject, the weakest chapters to retest, why answers go wrong, and your speed. */
+/** Where you stand: tested chapters and score per subject, the weakest chapters to retest, and your speed. */
 export function AnalysisCard({ items, attempts }: { items: CbrtItem[] | null; attempts: Attempt[] }) {
-  const tags = useApp((s) => s.mistakeTags);
-  const done = useApp((s) => s.mistakeDone ?? {});
   const stats = useMemo(() => (items ? subjectStats(items, attempts) : []), [items, attempts]);
   const weak = useMemo(() => weakChapters(attempts), [attempts]);
   const timed = useMemo(() => attempts.filter((a) => a.config.mode === "exam" && a.config.subject), [attempts]);
@@ -33,19 +28,13 @@ export function AnalysisCard({ items, attempts }: { items: CbrtItem[] | null; at
     }
     return { sec: ms / q / 1000, avg: acc / timed.length, tests: timed.length };
   }, [timed]);
-  const reasons = useMemo(() => {
-    const open = collectMistakes(attempts).filter((m) => !isMastered(m, done));
-    return mistakeStats(open, (m) => tags[m.id] ?? m.auto).byReason;
-  }, [attempts, done, tags]);
-  const reasonTotal = Object.values(reasons).reduce((x, y) => x + y, 0);
-
   return (
     <Card className="p-4">
       <h2 className="flex items-center gap-1.5 font-display font-bold">
         <Activity size={16} className="text-primary" /> Analysis
       </h2>
       {!speed ? (
-        <p className="mt-1 text-sm text-muted">Take your first chapter test and your analysis appears here: score by subject, weak chapters, speed and why answers go wrong.</p>
+        <p className="mt-1 text-sm text-muted">Take your first chapter test and your analysis appears here: score by subject, weak chapters and speed.</p>
       ) : (
         <>
           <div className="mt-3 grid grid-cols-3 gap-2 text-center">
@@ -92,18 +81,6 @@ export function AnalysisCard({ items, attempts }: { items: CbrtItem[] | null; at
         </div>
       )}
 
-      {reasonTotal > 0 && (
-        <div className="mt-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-faint">Why open errors happened</p>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {MISTAKE_REASONS.filter((r) => reasons[r.id]).map((r) => (
-              <span key={r.id} className={cx("rounded-full border border-hairline px-3 py-1 text-sm")} title={r.hint}>
-                {r.label} <b className="tabular">{reasons[r.id]}</b>
-              </span>
-            ))}
-          </div>
-        </div>
-      )}
       <ButtonLink href="/progress" variant="soft" size="sm" className="mt-4">
         <RotateCcw size={14} /> Full progress report
       </ButtonLink>
